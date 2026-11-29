@@ -124,10 +124,10 @@ The tools never change your original games, and only remove them if you choose t
 - **Patch a ROM**: applies a romhack or translation patch (IPS, UPS, BPS, PPF, APS, xdelta). You name the new file and choose to save it next to the original or in Downloads. Tick **Save compressed** to get a zip (or CHD/RVZ/ZCCI) instead of the raw file
 - **Generate .m3u playlists**: turns multi-disc games into one playlist each, so each game shows once. Can be undone
 - **Compress ROMs**: zips cartridge games and converts discs to CHD, GameCube/Wii to RVZ, 3DS to ZCCI and full Xbox disc images to XISO (games already in XISO are left alone). Can be undone
-- **RetroAchievements romhacks**: finds hacks and translations with achievements for the games you own, and creates the patched game for you. For a game with a patch per disk, **Patch all disks** does them in one go
+- **RetroAchievements romhacks**: finds hacks and translations with achievements for the games you own, and creates the patched game for you. Only the versions RetroAchievements gives achievements for are listed. **Search** finds a game or a hack by name. For a game with a patch per disk, **Patch all disks** does them in one go
 - **ScreenScraper account** (optional): game manuals download from ScreenScraper without an account. Sign in with your own (free at screenscraper.fr) for a higher daily limit, and for when ScreenScraper is only open to its members. It's checked with ScreenScraper before it's saved, kept encrypted, and never backed up
 - **Android ports**: finds Android ports of games, with Search and a Games I own filter. Installs one in a click, or opens its release page if it has no APK. Emulators aren't listed here (set those up in **Settings → Emulators**). List based on the Quiver Launcher catalog
-- **Check for updates** and **Share log** (send this to me if something goes wrong). The log is also saved in **Internal storage › JoeyOS**
+- **Check for updates** and **Share log** (send this to me if something goes wrong). Share log makes a zip file you can save with Files or attach to an email or a Discord message. The log is also saved in **Internal storage › JoeyOS**
 
 ---
 
@@ -157,9 +157,9 @@ The games the Play Retro Games Club community is playing right now: Game of the 
 
 - **On the dock**: a club icon after Recently Played. Press **A** for the list. A game you have shows its console in blue and **A** starts it with your emulator for that console. One you don't have is greyed out and says why (not in your games, or no emulator for it)
 - **Romhack of the Month**: if you don't have the hack yet but you do have the game it's built on, **A** takes you to the RetroAchievements romhack tool to make it
-- **On the second screen**: a **Club** tab with each game's rating out of 10, about how long it takes to beat, how many club members beat or mastered it, and its description. It's information only
-- Each game shows when the next one starts or when voting opens. Game of the Week changes every Sunday
-- The last row opens the club's Discord, where you can join in and vote
+- **On the second screen**: a **Club** tab with each game's rating out of 10, about how long it takes to beat, how many club members beat or mastered it. It's information only
+- Each game shows when the next one starts, when voting opens, or that voting is open and when it closes. Game of the Week changes every Sunday
+- A special event, like the Christmas Special, shows once its game starts
 - Opening the club gets the latest list (at most once every 15 minutes), and the last one still shows when you're offline
 
 ## Second screen (dual-screen handhelds like the AYN Thor)
