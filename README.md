@@ -45,6 +45,7 @@ The home screen with your own wallpaper and the dock along the bottom: your favo
 ## Things you really should know
 - This assumes you are using ES-DE (EmulationStations) ROM folders naming - folder named ROMs on your internal storage or SD card, with the ES-DE system folders inside (see here: https://github.com/JoeysRetroHandhelds/joeys-rom-folders)
 - For RetroArch to work, you must have a RetroArch folder on your internal storage, and saves/states inside
+- Quit a RetroArch game in RetroArch's menu before starting another one. If a game is still open in RetroArch, even in the background, RetroArch may crash when JoeyOS starts the next one. JoeyOS asks **Is RetroArch still open?** when you start a RetroArch game after another one
 - For PPSSPP to work, you must have a folder called PPSSPP exactly on your internal storage or SD card
 - For MelonDualDS to work, you must have a folder called MelonDS or MelonDualDS exactly on your internal storage or SD card
 - For Dolphin to work, your device must be able to access Android/data storage
@@ -157,7 +158,7 @@ The games the Play Retro Games Club community is playing right now: Game of the 
 
 - **On the dock**: a club icon after Recently Played. Press **A** for the list. A game you have shows its console in blue and **A** starts it with your emulator for that console. One you don't have is greyed out and says why (not in your games, or no emulator for it)
 - **Romhack of the Month**: if you don't have the hack yet but you do have the game it's built on, **A** takes you to the RetroAchievements romhack tool to make it
-- **On the second screen**: a **Club** tab with each game's rating out of 10, about how long it takes to beat, how many club members beat or mastered it. It's information only
+- **On the second screen**: a **Club** tab with each game's rating out of 10, about how long it takes to beat, how many club members beat or mastered it. Tap a game or press **A** and it does what **A** does on the dock, with the game opening on the main screen. If a game is already running, it asks before switching
 - Each game shows when the next one starts, when voting opens, or that voting is open and when it closes. Game of the Week changes every Sunday
 - A special event, like the Christmas Special, shows once its game starts
 - Opening the club gets the latest list (at most once every 15 minutes), and the last one still shows when you're offline
