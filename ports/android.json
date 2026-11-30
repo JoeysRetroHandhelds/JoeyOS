@@ -136,8 +136,8 @@
    "games": [],
    "description": "Azahar is a Nintendo 3DS emulator for Windows, Linux, macOS, and Android that offers improvements over original hardware like higher resolutions and save states.",
    "artwork": "https://raw.githubusercontent.com/azahar-emu/azahar/9c38437daad90a2f05f55a047d04d4073a476456/dist/qt_themes/default/icons_light/256x256/azahar.png",
-   "version": "2127.1-rc1",
-   "released": 1795814345000,
+   "version": "2127.1",
+   "released": 1795988319000,
    "repository": "azahar-emu/azahar",
    "provider": "github",
    "releasesUrl": "https://github.com/azahar-emu/azahar/releases/latest",
@@ -159,14 +159,14 @@
    "games": [],
    "description": "99Managers Futsal Edition is a sports management game port with a real-time 2D match engine and an in-game editor.",
    "artwork": "https://codeberg.org/dulvui/99managers-futsal-edition/raw/commit/304d934445add85497e933782184735ff45e0cd2/game/99managers-futsal-edition-windows-icon.ico",
-   "version": "v0.9.3",
-   "released": 1792009575000,
+   "version": "v0.10.0",
+   "released": 1796062590000,
    "repository": "dulvui/99managers-futsal-edition",
    "provider": "gitea",
    "releasesUrl": "https://github.com/dulvui/99managers-futsal-edition/releases/latest",
    "apkName": "99managers-futsal-edition-android.apk",
    "apkUrl": "https://codeberg.org/dulvui/99managers-futsal-edition/releases/download/v0.9.3/99managers-futsal-edition-android.apk",
-   "sha256": null,
+   "sha256": "02ffd4074a1387f2307eb60ae6c030bbe0d1d201926987df5e7d73e9ac2dcd30",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -458,14 +458,14 @@
    ],
    "description": "Asura's Wrath Recompiled is a PC port of Asura's Wrath for Windows, Linux, and Android, rendered by the Vulkan renderer mantra.",
    "artwork": "https://raw.githubusercontent.com/PauloUbirajara/asuras-wrath-recomp/891672177d1aabc6a9336bfe0d08174e6fce6d6a/assets/ui/icon.png",
-   "version": "v0.4.4",
-   "released": 1795891146000,
+   "version": "v0.4.5",
+   "released": 1795982586000,
    "repository": "PauloUbirajara/asuras-wrath-recomp",
    "provider": "github",
    "releasesUrl": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/latest",
-   "apkName": "asuras-wrath-recomp-8916721-android-arm64-v8a.apk",
-   "apkUrl": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/download/v0.4.3/asuras-wrath-recomp-8916721-android-arm64-v8a.apk",
-   "sha256": "170c5d4746d2bd2435689b072002186fc95f6df599c1cec7bf1be7dbeadb2a36",
+   "apkName": "asuras-wrath-recomp-3e57888-android-arm64-v8a.apk",
+   "apkUrl": "https://github.com/PauloUbirajara/asuras-wrath-recomp/releases/download/v0.4.4/asuras-wrath-recomp-3e57888-android-arm64-v8a.apk",
+   "sha256": "f45ccf8eccb253be3069b088464a0e0bce01e3f36ac10a0a9f82cb7286ac580d",
    "verified": true,
    "recommended": 1,
    "issues": 1,
@@ -518,6 +518,31 @@
    "sha256": "cf6047efe1dd019fb15c6b2cbdc2bcdc92330f3975f500fe42361745dcdba8c6",
    "verified": true,
    "recommended": 1,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "banjo-kazooie-banjo-recompiled-2",
+   "name": "Banjo-Kazooie",
+   "type": "port",
+   "consoles": [
+    "n64"
+   ],
+   "games": [
+    "Banjo-Kazooie"
+   ],
+   "description": "Banjo: Recompiled is a native Android port of Banjo-Kazooie that offers graphical enhancements, high framerate support, and extensive mod support.",
+   "artwork": "https://raw.githubusercontent.com/douglasjv/BanjoRecomp/d24da07c6c9dcb957d1d61e5f002dce8fd7eda77/icons/appb.ico",
+   "version": "android-port-v1.0.3",
+   "released": 1774271277000,
+   "repository": "douglasjv/BanjoRecomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/douglasjv/BanjoRecomp/releases/latest",
+   "apkName": "BanjoRecomp-android-v1.0.3-release.apk",
+   "apkUrl": "https://github.com/douglasjv/BanjoRecomp/releases/download/android-port-v1.0.3/BanjoRecomp-android-v1.0.3-release.apk",
+   "sha256": "5e172e57f282f0ccec4f76fac362aa1d16eeede50e44f4062e4fd812649d96bd",
+   "verified": true,
+   "recommended": 0,
    "issues": 0,
    "broken": 0
   },
@@ -633,8 +658,8 @@
    ],
    "description": "BaK-Again is a PC port of Betrayal at Krondor.",
    "artwork": "https://raw.githubusercontent.com/stellargames/bakagain/5e4e4fde38262bd2a4bf5c5f85dc665dc91360b4/unity/Assets/Custom/Icons/Icon.png",
-   "version": "v0.8.3-beta",
-   "released": 1795966995000,
+   "version": "v0.8.4-beta",
+   "released": 1796037764000,
    "repository": "stellargames/bakagain",
    "provider": "github",
    "releasesUrl": "https://github.com/stellargames/bakagain/releases/latest",
@@ -658,14 +683,14 @@
    ],
    "description": "Big Red Report is a fan-made port of Big Red Racing for modern computers with modern graphics, split-screen, LAN and online multiplayer.",
    "artwork": "https://raw.githubusercontent.com/BigRedReport/bigredreport/0318d38bbcf3f66a1406fa81d3de73f684253539/escritorio/icon.ico",
-   "version": "v1.2.3",
-   "released": 1795959725000,
+   "version": "v1.2.7",
+   "released": 1796031160000,
    "repository": "BigRedReport/bigredreport",
    "provider": "github",
    "releasesUrl": "https://github.com/BigRedReport/bigredreport/releases/latest",
    "apkName": "BigRedReport-Android.apk",
-   "apkUrl": "https://github.com/BigRedReport/bigredreport/releases/download/v1.2.1/BigRedReport-Android.apk",
-   "sha256": "55c997757fd3818fd3b8ceb3ed97ecbbcff5180f7f85ef437f0d6ca138ae166f",
+   "apkUrl": "https://github.com/BigRedReport/bigredreport/releases/download/v1.2.2/BigRedReport-Android.apk",
+   "sha256": "c0aa445db62f91c6a70b588597ea917fa86fd3f0e82fd44c877bcff132e3f655",
    "verified": true,
    "recommended": 5,
    "issues": 0,
@@ -1009,14 +1034,14 @@
    ],
    "description": "MW2 Recompiled is a native Android port of Modern Warfare 2 that includes the campaign, Special Ops, and multiplayer.",
    "artwork": "https://raw.githubusercontent.com/yassinsolim/mw2-recomp/09f8e5d2245a0fc5d5d23d3b4389e4b37c3a7baf/launcher/icon/launcher.ico",
-   "version": "v0.1.15",
-   "released": 1795891208000,
+   "version": "v0.1.18",
+   "released": 1796060643000,
    "repository": "yassinsolim/mw2-recomp",
    "provider": "github",
    "releasesUrl": "https://github.com/yassinsolim/mw2-recomp/releases/latest",
-   "apkName": "mw2-recomp-v0.1.10.apk",
-   "apkUrl": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.10/mw2-recomp-v0.1.10.apk",
-   "sha256": "0bd06e5b835dc607aeb9fd7f857ccbf0baa1af9359556ed51211ee73be88d89f",
+   "apkName": "mw2-recomp-v0.1.15.apk",
+   "apkUrl": "https://github.com/yassinsolim/mw2-recomp/releases/download/v0.1.15/mw2-recomp-v0.1.15.apk",
+   "sha256": "c9fa68787e7fe10b240d35b53a4ac8db42173356cbccbf7d075166988ace8219",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -1046,6 +1071,56 @@
    "recommended": 0,
    "issues": 0,
    "broken": 1
+  },
+  {
+   "slug": "castlevania-belmont-s-curse-castlevania-belmont-s-curse-port-for-retroid-pocket-",
+   "name": "Castlevania: Belmont's Curse",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Castlevania: Belmont's Curse"
+   ],
+   "description": "Castlevania: Belmont's Curse port for Retroid Pocket 5 & Flip 2 is a native Android port of the console version of Castlevania: Belmont's Curse that runs the game's ARM64 code natively.",
+   "artwork": "https://raw.githubusercontent.com/IamWilmar/castlevania-recomp/565aa1e8d4565c22836f3f1e1240055c174a6bc6/docs/icon.png",
+   "version": "v0.5.0",
+   "released": 1795056282000,
+   "repository": "IamWilmar/castlevania-recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/IamWilmar/castlevania-recomp/releases/latest",
+   "apkName": "castlevaniaport-v0.5.0.apk",
+   "apkUrl": "https://github.com/IamWilmar/castlevania-recomp/releases/download/v0.5.0/castlevaniaport-v0.5.0.apk",
+   "sha256": "f13b086a826d675c314275b8d1b1851f30229b105fec0280ce0fcc1991fc34fd",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "castlevania-curse-of-darkness-castlevania-curse-of-darkness-android-port",
+   "name": "Castlevania: Curse of Darkness",
+   "type": "port",
+   "consoles": [
+    "og xbox"
+   ],
+   "games": [
+    "Castlevania: Curse of Darkness"
+   ],
+   "description": "Castlevania: Curse of Darkness \u2014 Android Port is an Android port of Castlevania: Curse of Darkness that allows adjusting render resolution and touch controls within the game.",
+   "artwork": "https://raw.githubusercontent.com/Akanetfs/Castlevania-Cod-Android/aed5adc8fa660ba5ec09eaa31b7b2c77d1a6959a/app/src/main/icon_512.png",
+   "version": "last-version",
+   "released": 1795371031000,
+   "repository": "Akanetfs/Castlevania-Cod-Android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Akanetfs/Castlevania-Cod-Android/releases/latest",
+   "apkName": "Castlevania.Cod.1.3.apk",
+   "apkUrl": "https://github.com/Akanetfs/Castlevania-Cod-Android/releases/download/last-version/Castlevania.Cod.1.3.apk",
+   "sha256": "f56e7b96d69ffb60fc9ae1c44d43b0f8534e00fec1d41f5ba8ea77157cc5d177",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
   },
   {
    "slug": "castlevania-curse-of-darkness-noble-archimedes",
@@ -1183,8 +1258,8 @@
    "games": [],
    "description": "Cataclysm: Bright Nights is a roguelike game with sci-fi elements set in a post-apocalyptic world where players struggle to survive.",
    "artwork": "https://raw.githubusercontent.com/cataclysmbn/Cataclysm-BN/b4a6341b169b1e45f479134fe7f92d1986201b3c/data/cataicon.ico",
-   "version": "2026-11-29",
-   "released": 1795927510000,
+   "version": "2026-11-30",
+   "released": 1796015968000,
    "repository": "cataclysmbn/Cataclysm-BN",
    "provider": "github",
    "releasesUrl": "https://github.com/cataclysmbn/Cataclysm-BN/releases/latest",
@@ -1206,8 +1281,8 @@
    "games": [],
    "description": "Cataclysm: Dark Days Ahead is a turn-based survival game set in a post-apocalyptic world where players struggle to survive by scavenging and fighting monsters.",
    "artwork": "https://raw.githubusercontent.com/CleverRaven/Cataclysm-DDA/b3f0e1223b803ff09a8242a3224f28f5fafe7827/build-data/osx/AppIcon.iconset/icon_128x128%402x.png",
-   "version": "cdda-experimental-2026-11-29-1456",
-   "released": 1795964194000,
+   "version": "cdda-experimental-2026-11-30-0629",
+   "released": 1796020189000,
    "repository": "CleverRaven/Cataclysm-DDA",
    "provider": "github",
    "releasesUrl": "https://github.com/CleverRaven/Cataclysm-DDA/releases/latest",
@@ -1229,14 +1304,14 @@
    "games": [],
    "description": "Cataclysm: The Last Generation is a postapocalyptic survival game based on Cataclysm: Dark Days Ahead with refined progression and immersive life simulation.",
    "artwork": "https://raw.githubusercontent.com/Cataclysm-TLG/Cataclysm-TLG/8b4418d94fa870eaff61541109f4e16210de46fb/build-data/osx/AppIcon.iconset/icon_128x128%402x.png",
-   "version": "cataclysm-tlg-1.0-2026-11-29-0622",
-   "released": 1795933349000,
+   "version": "cataclysm-tlg-1.0-2026-11-30-1218",
+   "released": 1796041145000,
    "repository": "Cataclysm-TLG/Cataclysm-TLG",
    "provider": "github",
    "releasesUrl": "https://github.com/Cataclysm-TLG/Cataclysm-TLG/releases/latest",
-   "apkName": "ctlg-android-x32-2026-11-23-2005.apk",
-   "apkUrl": "https://github.com/Cataclysm-TLG/Cataclysm-TLG/releases/download/cataclysm-tlg-1.0-2026-11-23-2005/ctlg-android-x32-2026-11-23-2005.apk",
-   "sha256": "96dff6776ad81d1aa0adcb9ba209a72388258e015682d39d5fa166d630baf88f",
+   "apkName": "ctlg-android-x32-2026-11-27-2335.apk",
+   "apkUrl": "https://github.com/Cataclysm-TLG/Cataclysm-TLG/releases/download/cataclysm-tlg-1.0-2026-11-27-2335/ctlg-android-x32-2026-11-27-2335.apk",
+   "sha256": "2098bce71b2e63d64cf7a331303f81658573bb7cc46618ccb376d29b80776dae",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -1443,6 +1518,32 @@
    "broken": 0
   },
   {
+   "slug": "conker-s-bad-fur-day-conker-s-bad-fur-day-recompiled",
+   "name": "Conker's Bad Fur Day",
+   "type": "port",
+   "consoles": [
+    "n64",
+    "mobile"
+   ],
+   "games": [
+    "Conker's Bad Fur Day"
+   ],
+   "description": "Conker's Bad Fur Day Recompiled is a native PC port of Conker's Bad Fur Day for Windows, Linux, and macOS with higher resolutions and mod support.",
+   "artwork": "https://raw.githubusercontent.com/codepdbh/CBFD-Recompiled-Android-Evolved/ad26357947f62f5cfc6f5fa9c6eef4c14fc38ddb/ICONO/ICON.png",
+   "version": "android-v0.2.16",
+   "released": 1793824702000,
+   "repository": "codepdbh/CBFD-Recompiled-Android-Evolved",
+   "provider": "github",
+   "releasesUrl": "https://github.com/codepdbh/CBFD-Recompiled-Android-Evolved/releases/latest",
+   "apkName": "ConkerRecompiled-Android-v0.2.16-arm64-v8a.apk",
+   "apkUrl": "https://github.com/codepdbh/CBFD-Recompiled-Android-Evolved/releases/download/android-v0.2.16/ConkerRecompiled-Android-v0.2.16-arm64-v8a.apk",
+   "sha256": "64f9a604923f4a44fbdbfa0f3cdb803e2ad77ff57313c9e16692cafdb9e80043",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "corridor-7-alien-invasion-ec7wolf",
    "name": "Corridor 7: Alien Invasion",
    "type": "port",
@@ -1553,8 +1654,8 @@
    ],
    "description": "crash_bash_decomp is a native PC port and decompilation of Crash Bash for PlayStation that supports higher resolutions and frame rates.",
    "artwork": "https://cdn2.steamgriddb.com/icon/ed0c2babc7172df86564dd21fd047184.ico",
-   "version": "v1.6.0",
-   "released": 1795899314000,
+   "version": "v1.7.0",
+   "released": 1796063316000,
    "repository": "jake-r-r-w/crash_bash_decomp",
    "provider": "github",
    "releasesUrl": "https://github.com/jake-r-r-w/crash_bash_decomp/releases/latest",
@@ -1692,6 +1793,31 @@
    "broken": 0
   },
   {
+   "slug": "dark-souls-remastered-dark-souls-remastered-android-port",
+   "name": "Dark Souls Remastered",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Dark Souls Remastered"
+   ],
+   "description": "Dark Souls Remastered Android Port is a port of Dark Souls Remastered for Android with a custom launcher and modified host, supporting physical controllers and on-screen touch overlays.",
+   "artwork": "https://cdn2.steamgriddb.com/icon_thumb/8b75ff55edfc02f5ff0d447e5921e21f.png",
+   "version": "v0.1",
+   "released": 1794240677000,
+   "repository": "CowKillers/dark-souls-remastered-android-port",
+   "provider": "github",
+   "releasesUrl": "https://github.com/CowKillers/dark-souls-remastered-android-port/releases/latest",
+   "apkName": "DarkSoulsRemastered-launcher-v8.apk",
+   "apkUrl": "https://github.com/CowKillers/dark-souls-remastered-android-port/releases/download/v0.1/DarkSoulsRemastered-launcher-v8.apk",
+   "sha256": "24ef1a5da7086f4e3baaec3cbb1e322fb94e8d98a173d69d9480822880fa1809",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "dark-souls-remastered-dsr-native",
    "name": "Dark Souls Remastered",
    "type": "port",
@@ -1712,7 +1838,7 @@
    "apkUrl": "https://github.com/kvse/dsr-native/releases/download/v0.5.0/dsr-loader-v0.5.0.apk",
    "sha256": "3d63464c483b401487d3bfc277a5cba46335cdd52de825a0384a1bcc64994c78",
    "verified": true,
-   "recommended": 0,
+   "recommended": 1,
    "issues": 0,
    "broken": 0
   },
@@ -1809,6 +1935,56 @@
    "apkName": "abyssal-engine-1.30.0-android.apk",
    "apkUrl": "https://github.com/TheWWWorm/abyssal/releases/download/v1.30.0/abyssal-engine-1.30.0-android.apk",
    "sha256": "cc16deeb4ede7d09b5a5e18d58abfa032c16477294effa1c6a414d36e118e9d3",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "def-jam-fight-for-ny-def-jam-android-native-port",
+   "name": "Def Jam: Fight for NY",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Def Jam: Fight for NY"
+   ],
+   "description": "Def Jam Android Native Port is an unofficial Android ARM64 port of Def Jam: Fight for NY with online multiplayer, rollback, and custom touch controls.",
+   "artwork": "https://cdn2.steamgriddb.com/grid/1238ba07b840cfe748a6e6fe2339f7ff.jpg",
+   "version": "v1.5-build138",
+   "released": 1794907264000,
+   "repository": "contatg/Def-Jam-Android-Native-Port",
+   "provider": "github",
+   "releasesUrl": "https://github.com/contatg/Def-Jam-Android-Native-Port/releases/latest",
+   "apkName": "Def-Jam-v1.5-Android-ARM64-Build138.apk",
+   "apkUrl": "https://github.com/contatg/Def-Jam-Android-Native-Port/releases/download/v1.5-build138/Def-Jam-v1.5-Android-ARM64-Build138.apk",
+   "sha256": "aba44f842505510714a378aaaf71fcb097b6a4ffbc4b0d27566c8925bb552b42",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "destroy-all-humans-path-of-the-furon-redahm-android-port",
+   "name": "Destroy All Humans! Path of the Furon",
+   "type": "port",
+   "consoles": [
+    "x360"
+   ],
+   "games": [
+    "Destroy All Humans! Path of the Furon"
+   ],
+   "description": "ReDAHM is an Android port of a recompilation of Destroy All Humans! Path of the Furon for Xbox 360.",
+   "artwork": "https://cdn2.steamgriddb.com/grid/ebaba2c9861586319f00447a7f72e74e.png",
+   "version": "v0.1.0",
+   "released": 1787162976000,
+   "repository": "deivid22srk/redahm-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/deivid22srk/redahm-android/releases/latest",
+   "apkName": "redahm-android-release-v0.1.0.apk",
+   "apkUrl": "https://github.com/deivid22srk/redahm-android/releases/download/v0.1.0/redahm-android-release-v0.1.0.apk",
+   "sha256": "b1631cde10810442d329fd6581e279aaf1c249c9472259a3df0abb6d2df21cd9",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -1940,6 +2116,31 @@
    "broken": 0
   },
   {
+   "slug": "diablo-iii-eternal-collection-diablo-iii-mobile",
+   "name": "Diablo III: Eternal Collection",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Diablo III: Eternal Collection"
+   ],
+   "description": "Diablo III Mobile is a native Android port of Diablo III: Eternal Collection for Nintendo Switch that runs the game natively on your phone with touch controls and widescreen support.",
+   "artwork": "https://raw.githubusercontent.com/Desm0nt/diablo3-port/11d5dbd42ec38b6ea431f2785dadf4e216ac1369/dm/android/d3/icon.png",
+   "version": "v0.2.27",
+   "released": 1796010968000,
+   "repository": "Desm0nt/diablo3-port",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Desm0nt/diablo3-port/releases/latest",
+   "apkName": "Diablo3-Mobile-v0.2.26-arm64-android10.apk",
+   "apkUrl": "https://github.com/Desm0nt/diablo3-port/releases/download/v0.2.26/Diablo3-Mobile-v0.2.26-arm64-android10.apk",
+   "sha256": "df4e34edb1b72d2aaeaad664c9e52e294463f1d74ab287ffd92209c9237ee8b0",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "diddykongracing-dkrr",
    "name": "Diddy Kong Racing",
    "type": "port",
@@ -1965,6 +2166,31 @@
    "broken": 0
   },
   {
+   "slug": "digimon-world-digimon-world-android",
+   "name": "Digimon World",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Digimon World"
+   ],
+   "description": "Digimon World (Android) is a native Android port of Digimon World for PlayStation, translating the game's MIPS code to native ARM64 with widescreen support and on-screen controls.",
+   "artwork": "https://raw.githubusercontent.com/Cogential/digimon-world-android/808120e6f9f2c7b092f023988ff2a61cf7507b65/android/res/mipmap-xxhdpi/ic_launcher_foreground.png",
+   "version": "v1.1.3",
+   "released": 1790646184000,
+   "repository": "Cogential/digimon-world-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Cogential/digimon-world-android/releases/latest",
+   "apkName": "DigimonWorld-1.1.3.apk",
+   "apkUrl": "https://github.com/Cogential/digimon-world-android/releases/download/v1.1.3/DigimonWorld-1.1.3.apk",
+   "sha256": "8fdf815a656cb6d1c29c395ddecfbb6a07dc8af07c6b2521c557ad4655b480dd",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "discord-times-razdor",
    "name": "Discord Times",
    "type": "port",
@@ -1976,8 +2202,8 @@
    ],
    "description": "Razdor is a Rust port of Discord Times for Windows, macOS, and Android that features turn-based tactical combat and kingdom exploration.",
    "artwork": "https://raw.githubusercontent.com/indicozy/razdor/08fec3509cf7df6a7ccf83ed2ffe5122dd6b6071/data/icon/razdor.ico",
-   "version": "site-art",
-   "released": 1795775942000,
+   "version": "test-studio-8346b5e2",
+   "released": 1796040466000,
    "repository": "indicozy/razdor",
    "provider": "github",
    "releasesUrl": "https://github.com/indicozy/razdor/releases/latest",
@@ -2166,6 +2392,56 @@
    "broken": 0
   },
   {
+   "slug": "dragon-ball-z-burst-limit-dragon-burst",
+   "name": "Dragon Ball Z: Burst Limit",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Dragon Ball Z: Burst Limit"
+   ],
+   "description": "Dragon Burst is an Android port of Dragon Ball Z: Burst Limit featuring widescreen support and 60 FPS gameplay.",
+   "artwork": "https://cdn2.steamgriddb.com/icon_thumb/29ad35cc34dbeb1796cc55e2dbe7dc13.png",
+   "version": "v0.2.2",
+   "released": 1794315642000,
+   "repository": "dfdx047/Dragon-Burst",
+   "provider": "github",
+   "releasesUrl": "https://github.com/dfdx047/Dragon-Burst/releases/latest",
+   "apkName": "DragonBurst-v0.2.2.apk",
+   "apkUrl": "https://github.com/dfdx047/Dragon-Burst/releases/download/v0.2.2/DragonBurst-v0.2.2.apk",
+   "sha256": "c3e2fef8cd135a9b302a23b4a8c10fac3ad4035c4b7ee699456be93c3eff6051",
+   "verified": true,
+   "recommended": 1,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "dragon-ball-raging-blast-2-dragonblast",
+   "name": "Dragon Ball: Raging Blast 2",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Dragon Ball: Raging Blast 2"
+   ],
+   "description": "Dragon Blast is a native Android port of Dragon Ball Raging Blast 2 that runs the game's code directly on the device.",
+   "artwork": "https://raw.githubusercontent.com/dfdx047/DragonBlast/0176b6f8f25e2af98c424d9cd73361e62be272d3/docs/art/icon-512.png",
+   "version": "v0.3.2",
+   "released": 1795846363000,
+   "repository": "dfdx047/DragonBlast",
+   "provider": "github",
+   "releasesUrl": "https://github.com/dfdx047/DragonBlast/releases/latest",
+   "apkName": "DragonBlast.apk",
+   "apkUrl": "https://github.com/dfdx047/DragonBlast/releases/download/v0.3.2/DragonBlast.apk",
+   "sha256": "5bf525ed06ef058887c49c33ea71765e1a799383ef2a443a656a700c659815a7",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "dragon-ball-raging-blast-2-rb2-android",
    "name": "Dragon Ball: Raging Blast 2",
    "type": "port",
@@ -2252,8 +2528,8 @@
    ],
    "description": "OpenD2K is a native port of Dune 2000 for Windows, Linux, macOS, and Android with optional modern graphics and a 3D battlefield.",
    "artwork": "https://raw.githubusercontent.com/OpenD2K/opend2k/32d9d6a68ead8e62c39cabb5dd76192ed24fca62/assets/icon/png/opend2k-square-1024.png",
-   "version": "v0.0.3",
-   "released": 1795280589000,
+   "version": "v0.0.4",
+   "released": 1795964820000,
    "repository": "OpenD2K/opend2k",
    "provider": "github",
    "releasesUrl": "https://github.com/OpenD2K/opend2k/releases/latest",
@@ -2261,7 +2537,7 @@
    "apkUrl": "https://github.com/OpenD2K/opend2k/releases/download/v0.0.3/OpenD2K-0.0.3-android.apk",
    "sha256": "a5233eb664f74b89ece9b38b85833097d395abb7482025baf0d6975998485d23",
    "verified": true,
-   "recommended": 0,
+   "recommended": 1,
    "issues": 0,
    "broken": 0
   },
@@ -2277,8 +2553,8 @@
    ],
    "description": "A Dune II RTS engine fork with the Tornie Mod integrated \u2014 a 16-phase Micropolis-style city simulation, 8th house faction, custom campaign bundle, custom units, and a per-house color tint system.",
    "artwork": "https://github.com/dunecity-project/dunecity/blob/main/dunecity.png?raw=true",
-   "version": "staging-4172763b85d2fa20c0f7ce549203fc8c0c17dc32-d0e18e69bd4a",
-   "released": 1795965944000,
+   "version": "staging-02133c36f4a30f6854cbb6b41fb743e8953d9b60-bb0af28c9b5c",
+   "released": 1796021762000,
    "repository": "dunecity-project/dunecity",
    "provider": "github",
    "releasesUrl": "https://github.com/dunecity-project/dunecity/releases/latest",
@@ -2377,8 +2653,8 @@
    ],
    "description": "EarthBound Companion is a native Windows port of EarthBound with widescreen support and MSU music.",
    "artwork": "https://raw.githubusercontent.com/rages4calm/earthbound-companion/68978c9e15fd0116128d248b23041729038773a9/Companion/Assets/earthbound-companion.ico",
-   "version": "v1.0.30",
-   "released": 1795932463000,
+   "version": "v1.0.33",
+   "released": 1796045326000,
    "repository": "rages4calm/earthbound-companion",
    "provider": "github",
    "releasesUrl": "https://github.com/rages4calm/earthbound-companion/releases/latest",
@@ -2386,7 +2662,7 @@
    "apkUrl": null,
    "sha256": null,
    "verified": true,
-   "recommended": 2,
+   "recommended": 3,
    "issues": 1,
    "broken": 0
   },
@@ -2560,6 +2836,31 @@
    "broken": 1
   },
   {
+   "slug": "fable-ii-fabledroid",
+   "name": "Fable II",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Fable II"
+   ],
+   "description": "FableDroid is a native Android port of Fable II, recompiling its Xbox 360 code to C++ and translating GPU commands to Vulkan.",
+   "artwork": "https://raw.githubusercontent.com/hardsilinder/FableDroid/c10d5f4bb466e25b90b4f957496bf2c35a1eeebe/assets/app-icon.ico",
+   "version": "v0.9.0",
+   "released": 1795634666000,
+   "repository": "hardsilinder/FableDroid",
+   "provider": "github",
+   "releasesUrl": "https://github.com/hardsilinder/FableDroid/releases/latest",
+   "apkName": "FableDroid-0.9.0.apk",
+   "apkUrl": "https://github.com/hardsilinder/FableDroid/releases/download/v0.9.0/FableDroid-0.9.0.apk",
+   "sha256": "fed486bae071f47457a5f9f6fb32fd6859d25cb2528bc3a69daa85e4a72770bd",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "factorio-pocket-foundry",
    "name": "Factorio",
    "type": "port",
@@ -2571,14 +2872,14 @@
    ],
    "description": "Pocket Foundry is a port of Factorio to Android that runs the official Linux build directly on the phone.",
    "artwork": "https://github.com/JulioFerrero/pocket-foundry/blob/dev/fastlane/metadata/android/en-US/images/icon.png?raw=true",
-   "version": "v0.9.5-beta.11",
-   "released": 1795950695000,
+   "version": "v0.9.5",
+   "released": 1796036348000,
    "repository": "JulioFerrero/pocket-foundry",
    "provider": "github",
    "releasesUrl": "https://github.com/JulioFerrero/pocket-foundry/releases/latest",
-   "apkName": "pocket-foundry-0.9.3.apk",
-   "apkUrl": "https://github.com/JulioFerrero/pocket-foundry/releases/download/v0.9.3/pocket-foundry-0.9.3.apk",
-   "sha256": "80cf53301c401ee744989b3e3024353ee4f4a535164bffebc42e19f095f2e362",
+   "apkName": "pocket-foundry-0.9.4.apk",
+   "apkUrl": "https://github.com/JulioFerrero/pocket-foundry/releases/download/v0.9.4/pocket-foundry-0.9.4.apk",
+   "sha256": "e8491193df2001b882510d8720b2fa1656f7d9c65637ec030a60a87b03ebcbe8",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -2706,6 +3007,31 @@
    "broken": 0
   },
   {
+   "slug": "final-fantasy-resonance-resonance-recomp",
+   "name": "Final Fantasy Resonance",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Final Fantasy Resonance"
+   ],
+   "description": "Resonance Recomp is a native Android port of Final Fantasy Resonance for the Retroid Pocket 5 and Flip 2, running the game's ARM64 code natively and reimplementing the console SDK and NVN graphics API.",
+   "artwork": "https://raw.githubusercontent.com/IamWilmar/resonance-recomp/d9aa849869d12da572b79f4646b64f85cf7b0463/docs/icon.png",
+   "version": "v0.4.0",
+   "released": 1795056293000,
+   "repository": "IamWilmar/resonance-recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/IamWilmar/resonance-recomp/releases/latest",
+   "apkName": "resonanceport-v0.4.0.apk",
+   "apkUrl": "https://github.com/IamWilmar/resonance-recomp/releases/download/v0.4.0/resonanceport-v0.4.0.apk",
+   "sha256": "fc18a82cece5cd3c4c17fa90455e7d4e71f836883f84571b0945ee72a56ef759",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "final-fantasy-tactics-advance-ffta-recomp",
    "name": "Final Fantasy Tactics Advance",
    "type": "port",
@@ -2742,14 +3068,14 @@
    ],
    "description": "FFTA DE-ReBuild is a native recompilation project for Final Fantasy Tactics Advance with widescreen options and zoom.",
    "artwork": "https://raw.githubusercontent.com/DragonautMk/FFTA-DE-ReBuild/8d276a06ec6f5f43e660557a51ffca7c15eb3fc0/crates/installer/assets/icon.ico",
-   "version": "v1.2.0",
-   "released": 1795189730000,
+   "version": "v1.2.1",
+   "released": 1796042613000,
    "repository": "DragonautMk/FFTA-DE-ReBuild",
    "provider": "github",
    "releasesUrl": "https://github.com/DragonautMk/FFTA-DE-ReBuild/releases/latest",
    "apkName": "FFTARecomp-android-arm64-preview.apk",
-   "apkUrl": "https://github.com/DragonautMk/FFTA-DE-ReBuild/releases/download/v1.1.2/FFTARecomp-android-arm64-preview.apk",
-   "sha256": "83d13e525d61a638edaab54e56c8367a6a35d7517d4f622c11804fee043e2ea2",
+   "apkUrl": "https://github.com/DragonautMk/FFTA-DE-ReBuild/releases/download/v1.2.0/FFTARecomp-android-arm64-preview.apk",
+   "sha256": "2bf75d8f350c62af00bf94b8d1f0eddac21fc0c3f102f5826d8b9b8cdf26806e",
    "verified": true,
    "recommended": 1,
    "issues": 0,
@@ -2929,6 +3255,32 @@
    "broken": 4
   },
   {
+   "slug": "forza-horizon-2-fh2-recompiled-2",
+   "name": "Forza Horizon 2",
+   "type": "port",
+   "consoles": [
+    "x360",
+    "mobile"
+   ],
+   "games": [
+    "Forza Horizon 2"
+   ],
+   "description": "FH2 Recompiled is an unofficial static recompilation of Forza Horizon 2 for Android and Linux with an Android launcher that includes graphics and performance settings.",
+   "artwork": "https://raw.githubusercontent.com/Gabrick75/fh2-recompiled/ff062497da83f0c9ca8f9da924e90feab55ac416/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png",
+   "version": "v0.4.5.1",
+   "released": 1794781278000,
+   "repository": "Gabrick75/fh2-recompiled",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Gabrick75/fh2-recompiled/releases/latest",
+   "apkName": "FH2-Recompiled-0.4.5.1.apk",
+   "apkUrl": "https://github.com/Gabrick75/fh2-recompiled/releases/download/v0.4.5.1/FH2-Recompiled-0.4.5.1.apk",
+   "sha256": "cddfb912cf540127e936a424599672aa31bd9b777253e10cf895bd86288f2272",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "forza-horizon-2-fh2-recompiled",
    "name": "Forza Horizon 2",
    "type": "port",
@@ -3052,6 +3404,57 @@
    "broken": 0
   },
   {
+   "slug": "futurama-futurama-android",
+   "name": "Futurama",
+   "type": "port",
+   "consoles": [
+    "og xbox"
+   ],
+   "games": [
+    "Futurama"
+   ],
+   "description": "Futurama Android is an experimental Android port of Futurama The Game The Recomp with touch controls and OpenGL ES 3 rendering.",
+   "artwork": "https://cdn2.steamgriddb.com/icon/16e58d932f3bf986116b9802a7bfeb19.png",
+   "version": "v0.3.0",
+   "released": 1793885811000,
+   "repository": "GenissonEmilio/Futurama-Android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/GenissonEmilio/Futurama-Android/releases/latest",
+   "apkName": "Futurama-Android-0.3.0-arm64.apk",
+   "apkUrl": "https://github.com/GenissonEmilio/Futurama-Android/releases/download/v0.3.0/Futurama-Android-0.3.0-arm64.apk",
+   "sha256": "8809c5273d4c0f594d5a7f89fb3a8c399989cf6988f047f8019c28b459a86577",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "gears-of-war-gearsrecomp",
+   "name": "Gears of War",
+   "type": "port",
+   "consoles": [
+    "x360",
+    "mobile"
+   ],
+   "games": [
+    "Gears of War"
+   ],
+   "description": "GearsRecomp is a native PC port of Gears of War for Android and PC that recompiles the game's PowerPC code to C++ with a native Vulkan renderer.",
+   "artwork": "https://cdn2.steamgriddb.com/icon_thumb/3f006806e0d860271f42f3c1c5946bb4.png",
+   "version": "v1.1.1",
+   "released": 1794350876000,
+   "repository": "Jauidev/GearsRecomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Jauidev/GearsRecomp/releases/latest",
+   "apkName": "GearsRecomp-1.1.1.apk",
+   "apkUrl": "https://github.com/Jauidev/GearsRecomp/releases/download/v1.1.1/GearsRecomp-1.1.1.apk",
+   "sha256": "a76c174253dbbbfea79ce07d84a096fb7a1ec8920600ca20ef173186b4abda5e",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "gears-of-war-2-gears-of-war-2-pc-port",
    "name": "Gears of War 2",
    "type": "port",
@@ -3074,6 +3477,57 @@
    "verified": true,
    "recommended": 1,
    "issues": 2,
+   "broken": 0
+  },
+  {
+   "slug": "gears-of-war-3-gears3recomp",
+   "name": "Gears of War 3",
+   "type": "port",
+   "consoles": [
+    "x360",
+    "mobile"
+   ],
+   "games": [
+    "Gears of War 3"
+   ],
+   "description": "Gears3Recomp is a native PC port of Gears of War 3 for Android and PC that translates PowerPC code to C++ with a native Vulkan renderer.",
+   "artwork": "https://cdn2.steamgriddb.com/icon_thumb/94c866819f4f97382d11255390b330d3.png",
+   "version": "v1.1.1",
+   "released": 1795451191000,
+   "repository": "Jauidev/Gears3Recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Jauidev/Gears3Recomp/releases/latest",
+   "apkName": "Gears3Recomp-1.1.1.apk",
+   "apkUrl": "https://github.com/Jauidev/Gears3Recomp/releases/download/v1.1.1/Gears3Recomp-1.1.1.apk",
+   "sha256": "7c9cd82ae1ea48e33e6c66b212589fe2dc5ba30079f256b865601277f2414f41",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "genma-onimusha-genma-recomp-android",
+   "name": "Genma Onimusha",
+   "type": "port",
+   "consoles": [
+    "og xbox"
+   ],
+   "games": [
+    "Genma Onimusha"
+   ],
+   "description": "Genma Recomp Android is a native ARM64 port of Genma Onimusha for Android with Vulkan support and built-in touch controls.",
+   "artwork": "https://cdn2.steamgriddb.com/grid/585e0f0ceb5a8e1ee1b0d430a93a9c8e.png",
+   "version": "v0.8.15-android",
+   "released": 1795526280000,
+   "repository": "EkoSaputro14/genma-recomp-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/EkoSaputro14/genma-recomp-android/releases/latest",
+   "apkName": "GenmaOnimusha-v0.8.15-android-arm64-v8a.apk",
+   "apkUrl": "https://github.com/EkoSaputro14/genma-recomp-android/releases/download/v0.8.15-android/GenmaOnimusha-v0.8.15-android-arm64-v8a.apk",
+   "sha256": "b51aeb0b8ebf854445b7c19827394b9d610370c5d90593d50592106fb96b0767",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
    "broken": 0
   },
   {
@@ -3174,7 +3628,7 @@
    "sha256": "f0a43e55dd61d06c689cd07834b74fbb3818e24d636ece31ee95bc56f09db992",
    "verified": true,
    "recommended": 0,
-   "issues": 0,
+   "issues": 1,
    "broken": 0
   },
   {
@@ -3326,6 +3780,31 @@
    "broken": 0
   },
   {
+   "slug": "golden-sun-gsrecomp",
+   "name": "Golden Sun",
+   "type": "port",
+   "consoles": [
+    "gba"
+   ],
+   "games": [
+    "Golden Sun"
+   ],
+   "description": "GSRecomp is a native PC port of Golden Sun for Windows and Linux that translates the game's code ahead of time into C++.",
+   "artwork": "https://cdn2.steamgriddb.com/icon/ac8a9143597891fc2fc2ded41a9a9ec7.png",
+   "version": "0.9.2",
+   "released": 1795868975000,
+   "repository": "Shmargus/GSRecomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Shmargus/GSRecomp/releases/latest",
+   "apkName": "GoldenSunRecompiled-0.9.2-android.apk",
+   "apkUrl": "https://github.com/Shmargus/GSRecomp/releases/download/0.9.2/GoldenSunRecompiled-0.9.2-android.apk",
+   "sha256": "895e8b4b884eb48853d329915ec2519b8a64be93387a697dbe92e43b2478cd4b",
+   "verified": true,
+   "recommended": 2,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "gothic-regoth",
    "name": "Gothic",
    "type": "port",
@@ -3412,8 +3891,8 @@
    ],
    "description": "GT4 Revisited is a PC port of Gran Turismo 4 that supports any resolution and allows for online races.",
    "artwork": "https://raw.githubusercontent.com/matt-pulsipher/GT4-revisited/11517d3ac7933a924e607c08e1dfa6e72af9bbf8/packaging/icon.ico",
-   "version": "v0.1.0",
-   "released": 1795837767000,
+   "version": "v0.1.2",
+   "released": 1796032400000,
    "repository": "matt-pulsipher/GT4-revisited",
    "provider": "github",
    "releasesUrl": "https://github.com/matt-pulsipher/GT4-revisited/releases/latest",
@@ -3421,7 +3900,7 @@
    "apkUrl": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.1.0/gt4r-android.apk",
    "sha256": "3c9a4d488d890f9570b72c76f853ef840b9094d91f3299cac9f4ca45ab65f3b5",
    "verified": true,
-   "recommended": 1,
+   "recommended": 4,
    "issues": 0,
    "broken": 0
   },
@@ -3451,6 +3930,57 @@
    "broken": 0
   },
   {
+   "slug": "grand-theft-auto-iii-re3-android-port-evolved",
+   "name": "Grand Theft Auto III",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Grand Theft Auto III"
+   ],
+   "description": "re3 Android Evolved is a playable Android port of Grand Theft Auto III with touch controls and a repositioned radar.",
+   "artwork": "https://raw.githubusercontent.com/codepdbh/re3-android-port-evolved/0219ec7dfc9a823afeab8a7cca6a7e1c6899e8cd/icono/icono.png",
+   "version": "v1.0.7",
+   "released": 1789479521000,
+   "repository": "codepdbh/re3-android-port-evolved",
+   "provider": "github",
+   "releasesUrl": "https://github.com/codepdbh/re3-android-port-evolved/releases/latest",
+   "apkName": "RE3-Android-Evolved-v1.0.7.apk",
+   "apkUrl": "https://github.com/codepdbh/re3-android-port-evolved/releases/download/v1.0.7/RE3-Android-Evolved-v1.0.7.apk",
+   "sha256": "cc64da853e3cef38f6998907b1af058b832f6fb13e852788984fa09fd75e98f5",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "grand-theft-auto-liberty-city-stories-psprecomp",
+   "name": "Grand Theft Auto: Liberty City Stories",
+   "type": "port",
+   "consoles": [
+    "psp",
+    "mobile"
+   ],
+   "games": [
+    "Grand Theft Auto: Liberty City Stories"
+   ],
+   "description": "PSPRecomp is a native port of Grand Theft Auto: Liberty City Stories for Android and Windows, featuring GPU rendering, widescreen support, and save state functionality.",
+   "artwork": "https://raw.githubusercontent.com/codepdbh/PSPRecomp-LCS-Android/16b6677f6e7670e11245555a46cbd3f6f0c672e1/assets/ICONOLCS.png",
+   "version": "v0.1.2-beta",
+   "released": 1790784589000,
+   "repository": "codepdbh/PSPRecomp-LCS-Android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/codepdbh/PSPRecomp-LCS-Android/releases/latest",
+   "apkName": "LCS-Android-0.1.2-beta-arm64.apk",
+   "apkUrl": "https://github.com/codepdbh/PSPRecomp-LCS-Android/releases/download/v0.1.2-beta/LCS-Android-0.1.2-beta-arm64.apk",
+   "sha256": "2680be7f2a511745d8bd35ddd06304f05d1b736bc8f89358349d5d61009ff109",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "grand-theft-auto-san-andreas-sanandreasunity",
    "name": "Grand Theft Auto: San Andreas",
    "type": "port",
@@ -3470,6 +4000,57 @@
    "apkName": "SanAndreasUnity-4.0-android.apk",
    "apkUrl": "https://github.com/in0finite/SanAndreasUnity/releases/download/v4.0/SanAndreasUnity-4.0-android.apk",
    "sha256": "3e738d87fdc1c495eb5355198bc12733ee694d110520b0a58f4e33eac3c887cf",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "grand-theft-auto-vice-city-revc",
+   "name": "Grand Theft Auto: Vice City",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Grand Theft Auto: Vice City"
+   ],
+   "description": "reVC is a Grand Theft Auto Vice City PC port that is playable on Android with touch controls and a customizable layout.",
+   "artwork": "https://raw.githubusercontent.com/codepdbh/revc-android-port-evolved/e1229d046146843f6f3c78710f7fecb88a796dc5/res/images/logo_1024.png",
+   "version": "v1.0.11",
+   "released": 1789567375000,
+   "repository": "codepdbh/revc-android-port-evolved",
+   "provider": "github",
+   "releasesUrl": "https://github.com/codepdbh/revc-android-port-evolved/releases/latest",
+   "apkName": "app-standard-release.apk",
+   "apkUrl": "https://github.com/codepdbh/revc-android-port-evolved/releases/download/v1.0.11/app-standard-release.apk",
+   "sha256": "3a520384b7e5d45eb7f1274335de7702b188c698ac07d732a31c3bf5cae19169",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 1
+  },
+  {
+   "slug": "grand-theft-auto-vice-city-stories-vcs-psprecomp",
+   "name": "Grand Theft Auto: Vice City Stories",
+   "type": "port",
+   "consoles": [
+    "psp",
+    "mobile"
+   ],
+   "games": [
+    "Grand Theft Auto: Vice City Stories"
+   ],
+   "description": "PSPRecomp is a port of Grand Theft Auto: Vice City Stories for Android and Windows, built from a static recompilation of the PSP code, featuring GPU rendering and save states.",
+   "artwork": "https://raw.githubusercontent.com/codepdbh/PSPRecomp-VCS-Android/9fd696f8d85f11ba36292c0c0fbe5403e8067359/assets/branding/icono.png",
+   "version": "v0.3.0-beta",
+   "released": 1790607229000,
+   "repository": "codepdbh/PSPRecomp-VCS-Android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/codepdbh/PSPRecomp-VCS-Android/releases/latest",
+   "apkName": "VCS-Android-0.3.0-beta-arm64.apk",
+   "apkUrl": "https://github.com/codepdbh/PSPRecomp-VCS-Android/releases/download/v0.3.0-beta/VCS-Android-0.3.0-beta-arm64.apk",
+   "sha256": "3907fc5a274a37169e3863ea74c059125a33f782dadc0f62b1190526aafa877a",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -3538,14 +4119,14 @@
    ],
    "description": "A reimplementation of all major Guitar Hero and Rock Band engines.",
    "artwork": "https://raw.githubusercontent.com/mbracali/prj-gd-engine/a66559e87c920d5a0e5e26eadad5ee6a24238e2b/gd-engine-launcher/res/gdul_icon_512.png",
-   "version": "gdul/v1.1.17",
-   "released": 1795256509000,
+   "version": "gdul/v1.1.18",
+   "released": 1795976155000,
    "repository": "mbracali/prj-gd-engine",
    "provider": "github",
    "releasesUrl": "https://github.com/mbracali/prj-gd-engine/releases/latest",
-   "apkName": "gdul-1.1.16-android-arm64.apk",
-   "apkUrl": "https://github.com/mbracali/prj-gd-engine/releases/download/gdul/v1.1.16/gdul-1.1.16-android-arm64.apk",
-   "sha256": "94cd073c20dcc161e209662d5282613661aaef5ad65523cb68901759d64a56ac",
+   "apkName": "gdul-1.1.17-android-arm64.apk",
+   "apkUrl": "https://github.com/mbracali/prj-gd-engine/releases/download/gdul/v1.1.17/gdul-1.1.17-android-arm64.apk",
+   "sha256": "7562f9bfce78adcb3d713e176b77fbdbf2610de7600bd29967317b14a5405e44",
    "verified": true,
    "recommended": 4,
    "issues": 0,
@@ -3584,6 +4165,31 @@
    "broken": 0
   },
   {
+   "slug": "halo-3-halo3recomp",
+   "name": "Halo 3",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Halo 3"
+   ],
+   "description": "halo3recomp is a native PC port of Halo 3 for Android, translating PowerPC code to C++ with a native Vulkan renderer.",
+   "artwork": "https://cdn2.steamgriddb.com/icon_thumb/c6078c876ca28b1c764e7dce3fe86ed5.png",
+   "version": "v1.0.1",
+   "released": 1794420665000,
+   "repository": "Jauidev/halo3recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Jauidev/halo3recomp/releases/latest",
+   "apkName": "halo3recomp-1.0.1.apk",
+   "apkUrl": "https://github.com/Jauidev/halo3recomp/releases/download/v1.0.1/halo3recomp-1.0.1.apk",
+   "sha256": "953b1a030799f5745a609c340678faa4ad5d0e3f4a0c4fde6e3675cea4ba63fa",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "halo-combat-evolved-halo-ce-arena-evolved",
    "name": "Halo: Combat Evolved",
    "type": "port",
@@ -3595,8 +4201,8 @@
    ],
    "description": "Halo CE: Arena Evolved is a native PC port of Halo: Combat Evolved with modern quality of life features and new gameplay options.",
    "artwork": "https://cdn2.steamgriddb.com/icon/335f5352088d7d9bf74191e006d8e24c.png",
-   "version": "v1.0.0-rc9",
-   "released": 1795752086000,
+   "version": "v1.0.0-rc9.1",
+   "released": 1795992841000,
    "repository": "PeterRichardsonGolf/Halo-CE-Arena-Evolved",
    "provider": "github",
    "releasesUrl": "https://github.com/PeterRichardsonGolf/Halo-CE-Arena-Evolved/releases/latest",
@@ -3645,8 +4251,8 @@
    ],
    "description": "OpenCE is a port of Halo: Combat Evolved to Windows, Linux and Android that supports multiplayer across all platforms.",
    "artwork": "https://cdn2.steamgriddb.com/grid/44ffb6f94b5ec5366ba0f896f7f0f680.png",
-   "version": "build-405",
-   "released": 1795765599000,
+   "version": "build-410",
+   "released": 1796036494000,
    "repository": "OpenCommunityEdition/OpenCE",
    "provider": "github",
    "releasesUrl": "https://github.com/OpenCommunityEdition/OpenCE/releases/latest",
@@ -3695,8 +4301,8 @@
    ],
    "description": "Harvest Moon Animal Parade Recomp is a native PC port of Harvest Moon: Animal Parade for Windows, Linux, macOS, and Android with features like wide picture and frame interpolation.",
    "artwork": "https://raw.githubusercontent.com/RodoLy/HarvestMoonAnimalParadeRecomp/4fd3d4dd383753924c23c77a305a703f4b83a21c/packaging/windows/AnimalParade.ico",
-   "version": "v0.2.6",
-   "released": 1795882536000,
+   "version": "v0.2.7",
+   "released": 1796020207000,
    "repository": "RodoLy/HarvestMoonAnimalParadeRecomp",
    "provider": "github",
    "releasesUrl": "https://github.com/RodoLy/HarvestMoonAnimalParadeRecomp/releases/latest",
@@ -3720,8 +4326,8 @@
    ],
    "description": "HMMMGC is a native PC port of Harvest Moon: Magical Melody for GameCube, made by static recompilation. It runs at higher resolutions and frame rates (60 or 120 FPS), in widescreen, with a keyboard, mouse or controller.\n\nOptional mods: marry Jamie, marry anyone (with the Harvest Goddess's adoption scene), a faster character, no slowdown when carrying, and a farther camera.",
    "artwork": "https://raw.githubusercontent.com/RodoLy/HMMMGC/bb8202cd56e14673cb7069d78a5c1f8e0a24c058/launcher/windows/launcher-icon.png",
-   "version": "v0.4.4",
-   "released": 1795584061000,
+   "version": "v0.4.6",
+   "released": 1796018682000,
    "repository": "RodoLy/HMMMGC",
    "provider": "github",
    "releasesUrl": "https://github.com/RodoLy/HMMMGC/releases/latest",
@@ -3872,8 +4478,8 @@
    ],
    "description": "Heroes of Might and Magic V (Android Port) is a port of Heroes of Might and Magic V to Android with native touch controls and a Direct3D 9 to OpenGL ES bridge.",
    "artwork": "https://cdn2.steamgriddb.com/icon/53c6de78244e9f528eb3e1cda69699bb/32/256x256.png",
-   "version": "v0.9-dev",
-   "released": 1795963091000,
+   "version": "v0.9.1-dev",
+   "released": 1796034622000,
    "repository": "phys-winner/pc_decomp_homm5",
    "provider": "github",
    "releasesUrl": "https://github.com/phys-winner/pc_decomp_homm5/releases/latest",
@@ -4181,6 +4787,32 @@
    "recommended": 0,
    "issues": 0,
    "broken": 1
+  },
+  {
+   "slug": "jackie-chan-stuntmaster-rechan",
+   "name": "Jackie Chan Stuntmaster",
+   "type": "port",
+   "consoles": [
+    "ps1",
+    "mobile"
+   ],
+   "games": [
+    "Jackie Chan Stuntmaster"
+   ],
+   "description": "ReChan is a reimplementation of Jackie Chan Stuntmaster for Android with keyboard and mouse support and higher resolution rendering.",
+   "artwork": "https://raw.githubusercontent.com/deivid22srk/ReChan-Android/a8986853b74fc718e49fdb9f6c1c5f8a01d35aba/res/rechanlogo512.png",
+   "version": "build-44",
+   "released": 1787847843000,
+   "repository": "deivid22srk/ReChan-Android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/deivid22srk/ReChan-Android/releases/latest",
+   "apkName": "ReChan-44-release-arm64.apk",
+   "apkUrl": "https://github.com/deivid22srk/ReChan-Android/releases/download/build-44/ReChan-44-release-arm64.apk",
+   "sha256": "06e24735ddc085c7aa6dbbaae778fae9cb04538ba818390d458ceb9fdc19252f",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
   },
   {
    "slug": "jade-cocoon-story-of-the-tamamayu-jade-cocoon-on-bevy",
@@ -4505,7 +5137,7 @@
    "apkUrl": "https://github.com/MatyMeatBoy/ReKHCoM/releases/download/v2.9.1/ReKHCoM-v2.9.1-android-beta.apk",
    "sha256": "552a3cf19d4aedda9992ecb30efc4b2cd609a695b61696a3a8822924e9aca46a",
    "verified": true,
-   "recommended": 2,
+   "recommended": 3,
    "issues": 1,
    "broken": 0
   },
@@ -4735,6 +5367,32 @@
    "broken": 1
   },
   {
+   "slug": "lego-marvel-super-heroes-lego-marvel-super-heroes-usa-blus31161-native-android-a",
+   "name": "LEGO\u00ae Marvel Super Heroes",
+   "type": "port",
+   "consoles": [
+    "ps3",
+    "mobile"
+   ],
+   "games": [
+    "LEGO Marvel Super Heroes"
+   ],
+   "description": "LEGO Marvel Super Heroes is a native Android ARM64 port of the PS3 game with Vulkan, GPU frame generation, and online/LAN co-op.",
+   "artwork": "https://raw.githubusercontent.com/IkehKimci/lego-marvel-ps3-android-obb/085d675ed475a6d723c724bc0740fb3877a60b92/ps3recomp/packaging/macos/icon_1024.png",
+   "version": "v0.2.7-BLUS31161",
+   "released": 1795850033000,
+   "repository": "IkehKimci/lego-marvel-ps3-android-obb",
+   "provider": "github",
+   "releasesUrl": "https://github.com/IkehKimci/lego-marvel-ps3-android-obb/releases/latest",
+   "apkName": "lego-marvel-ps3-arm64.apk",
+   "apkUrl": "https://github.com/IkehKimci/lego-marvel-ps3-android-obb/releases/download/v0.2.7-BLUS31161/lego-marvel-ps3-arm64.apk",
+   "sha256": "78d3739b5b7182ffcd020a97ff771ef23dbe0213a131cc296be090050972d8ac",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "lemuroid",
    "name": "Lemuroid",
    "type": "emulator",
@@ -4878,7 +5536,7 @@
    "apkUrl": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.1.0/LostOdysseyRecomp-android-arm64-v1.1.0.apk",
    "sha256": "41ec5d557cc78fdc72feb00754a48e7b2851730c27344eaa1619f6478850877a",
    "verified": true,
-   "recommended": 21,
+   "recommended": 22,
    "issues": 1,
    "broken": 0
   },
@@ -4966,8 +5624,8 @@
    ],
    "description": "ShandalarGodot is a from-scratch remake of Magic: The Gathering duels and Shandalar adventure for PC and mobile with modern rules and LAN play.",
    "artwork": "https://github.com/b0realis/ShandalarGodot/raw/main/branding/logo-360.png",
-   "version": "v0.70.11",
-   "released": 1795691023000,
+   "version": "v0.70.18",
+   "released": 1795969136000,
    "repository": "b0realis/ShandalarGodot",
    "provider": "github",
    "releasesUrl": "https://github.com/b0realis/ShandalarGodot/releases/latest",
@@ -5066,14 +5724,14 @@
    ],
    "description": "Mario Kart DS for Android is a native Android port of Mario Kart DS that runs the game's compiled C code directly on your phone with high-resolution rendering and local and online multiplayer.",
    "artwork": "https://cdn2.steamgriddb.com/icon/26e359e83860db1d11b6acca57d8ea88.png",
-   "version": "v0.50",
-   "released": 1795560684000,
+   "version": "v0.52",
+   "released": 1795971410000,
    "repository": "RonyxDumb/mkds-android",
    "provider": "github",
    "releasesUrl": "https://github.com/RonyxDumb/mkds-android/releases/latest",
-   "apkName": "mkds-android-0.28.apk",
-   "apkUrl": "https://github.com/RonyxDumb/mkds-android/releases/download/v0.28/mkds-android-0.28.apk",
-   "sha256": "4a3cb63f7c59de56345780b5da8e532975b37da44adb147d875e4b74ce4e987d",
+   "apkName": "mkds-android-v0.50.apk",
+   "apkUrl": "https://github.com/RonyxDumb/mkds-android/releases/download/v0.50/mkds-android-v0.50.apk",
+   "sha256": "646fc2a1de5113cbbbc791fe51438d59ec9409d36d8575de19c548f9e272534f",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -5331,6 +5989,31 @@
    "broken": 2
   },
   {
+   "slug": "mega-man-star-force-leo-mega-man-star-force-recomp",
+   "name": "Mega Man Star Force - Leo",
+   "type": "port",
+   "consoles": [
+    "nds"
+   ],
+   "games": [
+    "Mega Man Star Force - Leo"
+   ],
+   "description": "Mega Man Star Force Recomp is an Android port of Mega Man Star Force - Leo that allows importing your own ROM to play with on-screen controls, controller support, and a mod loader.",
+   "artwork": "https://cdn2.steamgriddb.com/grid/8950043fb666e3978db75a11b85e8ff0.png",
+   "version": "v0.13.0",
+   "released": 1792460684000,
+   "repository": "Dinzai/Megaman_StarForce_Recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Dinzai/Megaman_StarForce_Recomp/releases/latest",
+   "apkName": "StarForceRecomp-v0.13.0.apk",
+   "apkUrl": "https://github.com/Dinzai/Megaman_StarForce_Recomp/releases/download/v0.13.0/StarForceRecomp-v0.13.0.apk",
+   "sha256": "38197d31f4ad061d242feffc61e7e4138939ba7dff8c1e6f3ce5af02648d288c",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "megabonk-openbonk",
    "name": "Megabonk",
    "type": "port",
@@ -5342,14 +6025,14 @@
    ],
    "description": "OpenBonk is a native Android port of Megabonk that supports touch and controller input with experimental Lua mods.",
    "artwork": "https://raw.githubusercontent.com/martin2844/OpenBonk/a44f88e27d3424df631994279e9eb9c1dbf7c4b7/unity/OpenBonk/Assets/Plugins/Android/OpenBonkArt.androidlib/res/drawable-nodpi/openbonk_mascot.png",
-   "version": "v0.1.34-beta",
-   "released": 1795861990000,
+   "version": "v0.1.36-beta",
+   "released": 1796045218000,
    "repository": "martin2844/OpenBonk",
    "provider": "github",
    "releasesUrl": "https://github.com/martin2844/OpenBonk/releases/latest",
    "apkName": "OpenBonk.apk",
-   "apkUrl": "https://github.com/martin2844/OpenBonk/releases/download/v0.1.27-beta/OpenBonk.apk",
-   "sha256": "be18afcfea4f843f12330182d8752004444dea2b53010d71a71acf02834a8e37",
+   "apkUrl": "https://github.com/martin2844/OpenBonk/releases/download/v0.1.34-beta/OpenBonk.apk",
+   "sha256": "f00ce2620abfe4f45370f0186ac285d19f3534fd3438a0b127cb3dfddbe306d6",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -5455,6 +6138,56 @@
    "broken": 0
   },
   {
+   "slug": "metal-gear-solid-the-twin-snakes-twin-snakes-recomp",
+   "name": "Metal Gear Solid: The Twin Snakes",
+   "type": "port",
+   "consoles": [
+    "gcn"
+   ],
+   "games": [
+    "Metal Gear Solid: The Twin Snakes"
+   ],
+   "description": "Twin Snakes Recomp is static recompilation of Metal Gear Solid: The Twin Snakes (GameCube) for PC. It contains enhancements like true ultrawide support, cheats, and save states.",
+   "artwork": "https://raw.githubusercontent.com/gminustwo/mgs-snakes/dec3ecb732a76b2b77bc17a94c5caa2614cb31f8/res/mgs_snakes.ico",
+   "version": "v1.0.0",
+   "released": 1795940520000,
+   "repository": "gminustwo/mgs-snakes",
+   "provider": "github",
+   "releasesUrl": "https://github.com/gminustwo/mgs-snakes/releases/latest",
+   "apkName": "TwinSnakesRecomp-v1.0.0-android-arm64.apk",
+   "apkUrl": "https://github.com/gminustwo/mgs-snakes/releases/download/v1.0.0/TwinSnakesRecomp-v1.0.0-android-arm64.apk",
+   "sha256": "c0414b62f3fead030257217f765f6d585c3eaecf42389c5ad73753462f58f9fb",
+   "verified": true,
+   "recommended": 2,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "metroid-prime-hunters-hunters-recomp",
+   "name": "Metroid Prime Hunters",
+   "type": "port",
+   "consoles": [
+    "nds"
+   ],
+   "games": [
+    "Metroid Prime Hunters"
+   ],
+   "description": "Hunters Recomp is a native Android port of Metroid Prime Hunters that runs natively on the AYN Thor with true dual-screen and twin-stick controls.",
+   "artwork": "https://raw.githubusercontent.com/aabrole/HuntersRecomp/7482c7013b14b18e17864521ceb1a079c172499c/branding_icon_512.png",
+   "version": "v0.2.5",
+   "released": 1788656053000,
+   "repository": "aabrole/HuntersRecomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/aabrole/HuntersRecomp/releases/latest",
+   "apkName": "HuntersRecomp-v0.2.5-thor-arm64.apk",
+   "apkUrl": "https://github.com/aabrole/HuntersRecomp/releases/download/v0.2.5/HuntersRecomp-v0.2.5-thor-arm64.apk",
+   "sha256": "7eab82284401c9488312a9a22ea87dd54c7667e536711e6cb14a934698889ffb",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "metroid-prime-hunters-second-hunt",
    "name": "Metroid Prime Hunters",
    "type": "port",
@@ -5476,6 +6209,31 @@
    "sha256": "89c306d658e2189b64fb5e92093e8418299b1f7a248b26dcc42ceb90e8e5914a",
    "verified": true,
    "recommended": 8,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "metroid-other-m-other-m-recompiled",
+   "name": "Metroid: Other M",
+   "type": "port",
+   "consoles": [
+    "wii"
+   ],
+   "games": [
+    "Metroid: Other M"
+   ],
+   "description": "Other M Recompiled is a native PC port of Metroid: Other M that allows for adjustable resolutions, frame rates, and save states.",
+   "artwork": "https://raw.githubusercontent.com/gminustwo/otherm-recomp/1b5156be332b3c77d7d45bbcbabecdce6459d33d/wiicompiled/runtime/assets/icon/otherm.ico",
+   "version": "v1.0.1",
+   "released": 1795760298000,
+   "repository": "gminustwo/otherm-recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/gminustwo/otherm-recomp/releases/latest",
+   "apkName": "OtherMRecompiled-v1.0.1-android-arm64.apk",
+   "apkUrl": "https://github.com/gminustwo/otherm-recomp/releases/download/v1.0.1/OtherMRecompiled-v1.0.1-android-arm64.apk",
+   "sha256": "20858ee250528fcdee19339a115a5d280a285ec4ef70d61b9f3ab8e6ff09082a",
+   "verified": true,
+   "recommended": 0,
    "issues": 0,
    "broken": 0
   },
@@ -5526,7 +6284,7 @@
    "sha256": "a5e92ea1e5083fed078429b45862bfcf09d7a0c1efa3c0b900cb97e00fd8007e",
    "verified": true,
    "recommended": 0,
-   "issues": 1,
+   "issues": 2,
    "broken": 0
   },
   {
@@ -5682,6 +6440,32 @@
    "broken": 0
   },
   {
+   "slug": "monster-hunter-4-ultimate-4u-native",
+   "name": "Monster Hunter 4 Ultimate",
+   "type": "port",
+   "consoles": [
+    "mobile",
+    "pc"
+   ],
+   "games": [
+    "Monster Hunter 4 Ultimate"
+   ],
+   "description": "4u-native is a native PC port and Android port of Monster Hunter 4 Ultimate that recompiles the game's code for native execution.",
+   "artwork": "https://raw.githubusercontent.com/khorne-hub/4u-native/cd1b36ed502c4a457497ee457ab64ebeae220bb4/mh4n/port/app/icon/mh4u.ico",
+   "version": "v1.0.2",
+   "released": 1795225301000,
+   "repository": "khorne-hub/4u-native",
+   "provider": "github",
+   "releasesUrl": "https://github.com/khorne-hub/4u-native/releases/latest",
+   "apkName": "MH4U-1.0.2.apk",
+   "apkUrl": "https://github.com/khorne-hub/4u-native/releases/download/v1.0.2/MH4U-1.0.2.apk",
+   "sha256": "cec830b501f53359a3661d5646a88d7910373144d5af7d82dd9f4d130aa0b772",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "monster-hunter-4-ultimate-4u-native-arm32",
    "name": "Monster Hunter 4 Ultimate",
    "type": "port",
@@ -5768,14 +6552,14 @@
    ],
    "description": "MHGURecomp is a native PC port of Monster Hunter Generations Ultimate for Windows and Linux that supports higher resolutions and frame rates.",
    "artwork": "https://cdn2.steamgriddb.com/icon/7244e80f78fd5664f0f38f37815be3fa.png",
-   "version": "0.20.6",
-   "released": 1795962114000,
+   "version": "0.20.9",
+   "released": 1795984077000,
    "repository": "morerokk/MHGURecomp",
    "provider": "github",
    "releasesUrl": "https://github.com/morerokk/MHGURecomp/releases/latest",
-   "apkName": "Android-MHGURecomp.0.20.0.apk",
-   "apkUrl": "https://github.com/morerokk/MHGURecomp/releases/download/0.20.0/Android-MHGURecomp.0.20.0.apk",
-   "sha256": "73323adf119ca71edb341ed2a87a4b819f65ec95d24ef2c21455f30a09b087f7",
+   "apkName": null,
+   "apkUrl": null,
+   "sha256": null,
    "verified": true,
    "recommended": 9,
    "issues": 2,
@@ -5804,6 +6588,31 @@
    "verified": true,
    "recommended": 11,
    "issues": 2,
+   "broken": 0
+  },
+  {
+   "slug": "monster-hunter-stories-2-wings-of-ruin-mhs2-recomp",
+   "name": "Monster Hunter Stories 2: Wings of Ruin",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Monster Hunter Stories 2: Wings of Ruin"
+   ],
+   "description": "mhs2-recomp is a native Android port of Monster Hunter Stories 2 Wings of Ruin for the Retroid Pocket 5 and Flip 2.",
+   "artwork": "https://raw.githubusercontent.com/IamWilmar/mhs2-recomp/7e262fab6d395ff7c2f38c1033b35e143d97a77b/docs/icon.png",
+   "version": "v0.1.0",
+   "released": 1795057822000,
+   "repository": "IamWilmar/mhs2-recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/IamWilmar/mhs2-recomp/releases/latest",
+   "apkName": "mhs2port-v0.1.0.apk",
+   "apkUrl": "https://github.com/IamWilmar/mhs2-recomp/releases/download/v0.1.0/mhs2port-v0.1.0.apk",
+   "sha256": "512a22187261b3dfeaf6d8b2281770d32cbeb2516ef297bd9969323f3540778a",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
    "broken": 0
   },
   {
@@ -6056,6 +6865,32 @@
    "broken": 0
   },
   {
+   "slug": "naruto-shippuden-ultimate-ninja-5-narutoultimate-5",
+   "name": "Naruto Shippuden: Ultimate Ninja 5",
+   "type": "port",
+   "consoles": [
+    "ps2",
+    "mobile"
+   ],
+   "games": [
+    "Naruto Shippuden: Ultimate Ninja 5"
+   ],
+   "description": "NarutoUltimate 5 is an Android port of Naruto Shippuden Ultimate Ninja 5 for PlayStation 2, featuring touch controls and gamepad support.",
+   "artwork": "https://raw.githubusercontent.com/aldiianshr-commits/NarutoUltimate-5-Recompile-/57debd98cf4d11223959b0be483bd48e9890ca08/docs/icon-512.png",
+   "version": "v1.0.14",
+   "released": 1792467626000,
+   "repository": "aldiianshr-commits/NarutoUltimate-5-Recompile-",
+   "provider": "github",
+   "releasesUrl": "https://github.com/aldiianshr-commits/NarutoUltimate-5-Recompile-/releases/latest",
+   "apkName": "NarutoUltimate5-1.0.14-arm64-armv8.0-compat.apk",
+   "apkUrl": "https://github.com/aldiianshr-commits/NarutoUltimate-5-Recompile-/releases/download/v1.0.14/NarutoUltimate5-1.0.14-arm64-armv8.0-compat.apk",
+   "sha256": "f9ed8920a85baa932633e43508311c8288d1f9cf5da45b32c0160ab0a360ef0c",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "naruto-shippuden-ultimate-ninja-storm-3-full-burst-naruto-recomp",
    "name": "Naruto Shippuden: Ultimate Ninja Storm 3 Full Burst",
    "type": "port",
@@ -6076,6 +6911,56 @@
    "apkName": "naruto-storm3-recomp-0.1.4-arm64.apk",
    "apkUrl": "https://github.com/wizydeka-lang/naruto-storm3-recomp/releases/download/v0.1.4/naruto-storm3-recomp-0.1.4-arm64.apk",
    "sha256": "ef023a6007cbd53fc0e1213ecb37a114c6402b7c22aedd2a8df8ea154d0dec95",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "naruto-the-broken-bond-naruto-the-broken-bond-android-port",
+   "name": "Naruto: The Broken Bond",
+   "type": "port",
+   "consoles": [
+    "x360"
+   ],
+   "games": [
+    "Naruto: The Broken Bond"
+   ],
+   "description": "Naruto: The Broken Bond \u2014 Android Port is a native Android port of the Xbox 360 game Naruto: The Broken Bond with a Vulkan renderer.",
+   "artwork": "https://cdn2.steamgriddb.com/grid/abc57e0d087f08190f1881954cb6359c.png",
+   "version": "v2.5-android-beta.42",
+   "released": 1794343451000,
+   "repository": "1nsec/Naruto-The-Broken-Bond-Android-Port",
+   "provider": "github",
+   "releasesUrl": "https://github.com/1nsec/Naruto-The-Broken-Bond-Android-Port/releases/latest",
+   "apkName": "NarutoBrokenBond-Android-2.5-android-beta.42.apk",
+   "apkUrl": "https://github.com/1nsec/Naruto-The-Broken-Bond-Android-Port/releases/download/v2.5-android-beta.42/NarutoBrokenBond-Android-2.5-android-beta.42.apk",
+   "sha256": "1b248a91d89dd4ebb8fa8199298874c72010cb24fda90beacb5388eae9ce2cb0",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "naughty-bear-gold-edition-naughty-bear-restuff",
+   "name": "Naughty Bear Gold Edition",
+   "type": "port",
+   "consoles": [
+    "x360"
+   ],
+   "games": [
+    "Naughty Bear Gold Edition"
+   ],
+   "description": "Naughty Bear ReStuff is an Android port of Naughty Bear Gold Edition, featuring a native Vulkan renderer and an unlockable 60 FPS option.",
+   "artwork": "https://raw.githubusercontent.com/deivid22srk/naughtybear-restuff-android/c25b5173b1c998e68faa257e4082bbf7802f37e7/docs/playstore-icon.png",
+   "version": "v1.1.0",
+   "released": 1789338143000,
+   "repository": "deivid22srk/naughtybear-restuff-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/deivid22srk/naughtybear-restuff-android/releases/latest",
+   "apkName": "NaughtyBear-ReStuff-v1.1.0-arm64-release.apk",
+   "apkUrl": "https://github.com/deivid22srk/naughtybear-restuff-android/releases/download/v1.1.0/NaughtyBear-ReStuff-v1.1.0-arm64-release.apk",
+   "sha256": "eb1bd984fc622c1200781c58fea4a562058e451cf25307d9ee11fba16bb38627",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -6107,6 +6992,32 @@
    "broken": 0
   },
   {
+   "slug": "need-for-speed-carbon-nfs-carbon-360-android-recomp",
+   "name": "Need for Speed: Carbon",
+   "type": "port",
+   "consoles": [
+    "x360",
+    "mobile"
+   ],
+   "games": [
+    "Need for Speed: Carbon"
+   ],
+   "description": "NFS-CARBON-360-ANDROID-RECOMP is an experimental Android port of Need for Speed: Carbon for Xbox 360 that renders completely at around 60 FPS.",
+   "artwork": "https://raw.githubusercontent.com/codepdbh/NFS-CARBON-360-ANDROID-RECOMP/d56bf0238a28372ee544422ce951faeaaeb1884b/android/app/src/main/res/mipmap-nodpi/ic_launcher.png",
+   "version": "v0.3.3",
+   "released": 1791813500000,
+   "repository": "codepdbh/NFS-CARBON-360-ANDROID-RECOMP",
+   "provider": "github",
+   "releasesUrl": "https://github.com/codepdbh/NFS-CARBON-360-ANDROID-RECOMP/releases/latest",
+   "apkName": "NFSCarbon-Android-v0.3.3-arm64.apk",
+   "apkUrl": "https://github.com/codepdbh/NFS-CARBON-360-ANDROID-RECOMP/releases/download/v0.3.3/NFSCarbon-Android-v0.3.3-arm64.apk",
+   "sha256": "4380acf277e52e74cd25bdb3c140d29af58f3bdc60a9b8273636f1ed4ba98fd7",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "need-for-speed-most-wanted-mostwanted-android",
    "name": "Need for Speed: Most Wanted",
    "type": "port",
@@ -6128,6 +7039,31 @@
    "sha256": "6df5220be15126c64801f8b87cdaa7868c78dc53ddbb1b630fa8ca088d5def69",
    "verified": true,
    "recommended": 1,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "need-for-speed-most-wanted-nfsmw-android-evolved",
+   "name": "Need for Speed: Most Wanted",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Need for Speed: Most Wanted"
+   ],
+   "description": "NFSMW Android Evolved is a native Android port of Need for Speed: Most Wanted (2005) with Vulkan support and customizable touch controls.",
+   "artwork": "https://raw.githubusercontent.com/codepdbh/nfsmw-android/71b4c8056481fb8652eb0e7433017644e5df54f5/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png",
+   "version": "v0.8.2",
+   "released": 1793109857000,
+   "repository": "codepdbh/nfsmw-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/codepdbh/nfsmw-android/releases/latest",
+   "apkName": "NFSMW-Android-Evolved-v0.8.2-arm64.apk",
+   "apkUrl": "https://github.com/codepdbh/nfsmw-android/releases/download/v0.8.2/NFSMW-Android-Evolved-v0.8.2-arm64.apk",
+   "sha256": "e691e2bb6685f7bf44a1a36d91c2dcad69ed9260daed5a4b24ab1fb43dbb3cd4",
+   "verified": true,
+   "recommended": 0,
    "issues": 0,
    "broken": 0
   },
@@ -6179,6 +7115,31 @@
    "sha256": "517f87f6e949c189f7edd38c7c144f0fa3db916f697aec7380b6e28e17a11aac",
    "verified": true,
    "recommended": 1,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "nethack-amphitere",
+   "name": "NetHack",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "NetHack"
+   ],
+   "description": "Amphitere is a modernized Android port of NetHack 5.0.0 built for touchscreens and gamepads.",
+   "artwork": "https://raw.githubusercontent.com/fancypantalons/Amphitere/4cd10c56a9f2f031f1b8993caaf055c140df3b44/sys/android/app/res/drawable/icon_fg.png",
+   "version": "Amphitere-3.6.7-2",
+   "released": 1782009060000,
+   "repository": "fancypantalons/Amphitere",
+   "provider": "github",
+   "releasesUrl": "https://github.com/fancypantalons/Amphitere/releases/latest",
+   "apkName": "Amphitere-3.6.7-2.apk",
+   "apkUrl": "https://github.com/fancypantalons/Amphitere/releases/download/Amphitere-3.6.7-2/Amphitere-3.6.7-2.apk",
+   "sha256": "c84767b7d3ca968f11e5b7ff9de5fcc1ceb6eb03f90448b4d1b6d7ce3b8be846",
+   "verified": true,
+   "recommended": 0,
    "issues": 0,
    "broken": 0
   },
@@ -6295,17 +7256,17 @@
    ],
    "description": "Ninja Gaiden Black Recompiled is a native PC port of Ninja Gaiden Black for Windows and Linux that offers higher resolutions and smoother frame rates.",
    "artwork": "https://raw.githubusercontent.com/gamboozino/ngbrecomp/2bde5f26deddf7c2e7b0a52903010bebcd0a2872/packaging/windows/ngb.ico",
-   "version": "v1.0.5",
-   "released": 1795886748000,
+   "version": "v1.0.6",
+   "released": 1795969409000,
    "repository": "gamboozino/ngbrecomp",
    "provider": "github",
    "releasesUrl": "https://github.com/gamboozino/ngbrecomp/releases/latest",
    "apkName": "NinjaGaidenBlack-android-arm64.apk",
-   "apkUrl": "https://github.com/gamboozino/ngbrecomp/releases/download/v1.0.3/NinjaGaidenBlack-android-arm64.apk",
-   "sha256": "2c1df692bbccbe17312fc255bf70830a6235901e4b288a49d0b10533ae6a3b3a",
+   "apkUrl": "https://github.com/gamboozino/ngbrecomp/releases/download/v1.0.4/NinjaGaidenBlack-android-arm64.apk",
+   "sha256": "47d5e816a12260a1940353e00d3ade4ad176711edeece02d9b99ca0f3c4d820b",
    "verified": true,
    "recommended": 17,
-   "issues": 1,
+   "issues": 2,
    "broken": 0
   },
   {
@@ -6412,6 +7373,31 @@
    "broken": 0
   },
   {
+   "slug": "outrunners-outrunners-native-port",
+   "name": "OutRunners",
+   "type": "port",
+   "consoles": [
+    "arcade"
+   ],
+   "games": [
+    "OutRunners"
+   ],
+   "description": "OutRunners - Native Port is a native PC port of the arcade game OutRunners, built on its decompilation, allowing for features like two-player split-screen and network play.",
+   "artwork": "https://raw.githubusercontent.com/cheviman/outrunners-port/cbcfb0a25521757bb7e8eee87810b0e9aa4fdc86/ports/sdl2/icon/outrunners.ico",
+   "version": "v1.4.2",
+   "released": 1795780393000,
+   "repository": "cheviman/outrunners-port",
+   "provider": "github",
+   "releasesUrl": "https://github.com/cheviman/outrunners-port/releases/latest",
+   "apkName": null,
+   "apkUrl": null,
+   "sha256": null,
+   "verified": true,
+   "recommended": 1,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "panzer-dragoon-orta-panzer-dragoon-orta-recomp",
    "name": "Panzer Dragoon Orta",
    "type": "port",
@@ -6434,6 +7420,31 @@
    "verified": true,
    "recommended": 5,
    "issues": 1,
+   "broken": 0
+  },
+  {
+   "slug": "paper-mario-64-paperboat",
+   "name": "Paper Mario 64",
+   "type": "port",
+   "consoles": [
+    "n64"
+   ],
+   "games": [
+    "Paper Mario"
+   ],
+   "description": "PaperBoat is a port of Paper Mario 64 to Android, Windows, Linux and macOS.",
+   "artwork": "https://raw.githubusercontent.com/JayElDragon/Paper-Boat-Android-Port/b1c3d91840aaf36d9cc7206283bbd9bbb9ec563e/android/app/src/main/res/drawable-nodpi/paperboat_icon.png",
+   "version": "V1.1",
+   "released": 1794442673000,
+   "repository": "JayElDragon/Paper-Boat-Android-Port",
+   "provider": "github",
+   "releasesUrl": "https://github.com/JayElDragon/Paper-Boat-Android-Port/releases/latest",
+   "apkName": "PaperBoat-AndroidV1.1.VR.apk",
+   "apkUrl": "https://github.com/JayElDragon/Paper-Boat-Android-Port/releases/download/V1.1/PaperBoat-AndroidV1.1.VR.apk",
+   "sha256": "1e18f3ec26f42fff6652a855eb68421ba175b8caaaddb367bbba2922a70993ca",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
    "broken": 0
   },
   {
@@ -6560,6 +7571,132 @@
    "broken": 0
   },
   {
+   "slug": "persona-4-arena-ultimax-p4au-android",
+   "name": "Persona 4 Arena Ultimax",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Persona 4 Arena Ultimax"
+   ],
+   "description": "p4au-android is a native Android port of Persona 4 Arena Ultimax that runs the game directly on your phone.",
+   "artwork": "https://cdn2.steamgriddb.com/grid/2e5038f281ca634adf186f56b42294a4.png",
+   "version": "v0.3.9",
+   "released": 1794836353000,
+   "repository": "Brandon04Gonzalez/p4au-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Brandon04Gonzalez/p4au-android/releases/latest",
+   "apkName": "p4au.apk",
+   "apkUrl": "https://github.com/Brandon04Gonzalez/p4au-android/releases/download/v0.3.9/p4au.apk",
+   "sha256": "49f8688ed3a011c4b152cc75a8de948b32da9bc8f742189503bd95861e564c8b",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "persona-5-royal-p5r-recomp",
+   "name": "Persona 5 Royal",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Persona 5 Royal"
+   ],
+   "description": "p5r-recomp is a native Android port of Persona 5 Royal for the Retroid Pocket 5 and Flip 2, running the game's ARM64 code natively.",
+   "artwork": "https://raw.githubusercontent.com/IamWilmar/p5r-recomp/81ab2be2a3fd44e471166b1f7f264e2698af547a/docs/icon.png",
+   "version": "v0.1.0",
+   "released": 1795401237000,
+   "repository": "IamWilmar/p5r-recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/IamWilmar/p5r-recomp/releases/latest",
+   "apkName": "p5rport-v0.1.0.apk",
+   "apkUrl": "https://github.com/IamWilmar/p5r-recomp/releases/download/v0.1.0/p5rport-v0.1.0.apk",
+   "sha256": "f0d06836d80f801a8d5523ce9e317f54a8dec6147141c70f52f3b75d424bb649",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "persona-5-royal-persona-5-royal-for-android",
+   "name": "Persona 5 Royal",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Persona 5 Royal"
+   ],
+   "description": "Persona 5 Royal for Android is a native port of Persona 5 Royal for Android phones and tablets.",
+   "artwork": "https://raw.githubusercontent.com/Brandon04Gonzalez/p5r-android/6a0a13b9af5df3b5dc45d9d5b61bad7f78e3df4e/games/p5r/icon/res/mipmap-xxhdpi/ic_launcher_layer.png",
+   "version": "v0.5.13",
+   "released": 1794836337000,
+   "repository": "Brandon04Gonzalez/p5r-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Brandon04Gonzalez/p5r-android/releases/latest",
+   "apkName": "p5r.apk",
+   "apkUrl": "https://github.com/Brandon04Gonzalez/p5r-android/releases/download/v0.5.13/p5r.apk",
+   "sha256": "cb01c36238458a457d3b08a0457d2433e5c67da23ad624035dc7dc1be37d170a",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "persona-q2-new-cinema-labyrinth-pq2-android",
+   "name": "Persona Q2: New Cinema Labyrinth",
+   "type": "port",
+   "consoles": [
+    "3ds",
+    "mobile"
+   ],
+   "games": [
+    "Persona Q2: New Cinema Labyrinth"
+   ],
+   "description": "pq2-android is a native port of Persona Q2 New Cinema Labyrinth for Android that translates the game's code to run on your phone.",
+   "artwork": "https://raw.githubusercontent.com/Brandon04Gonzalez/pq2-android/077c7cad9ae316faa6f2f6f844765bef44113a92/android/res/icon.png",
+   "version": "v0.5.0",
+   "released": 1794240769000,
+   "repository": "Brandon04Gonzalez/pq2-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Brandon04Gonzalez/pq2-android/releases/latest",
+   "apkName": "PersonaQ2.apk",
+   "apkUrl": "https://github.com/Brandon04Gonzalez/pq2-android/releases/download/v0.5.0/PersonaQ2.apk",
+   "sha256": "a0f620bd6c8873c801b93347dd9903a097b6f43bc223c11a006b97094949a5b6",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "persona-q-shadow-of-the-labyrinth-pq-android",
+   "name": "Persona Q: Shadow of the Labyrinth",
+   "type": "port",
+   "consoles": [
+    "nds"
+   ],
+   "games": [
+    "Persona Q: Shadow of the Labyrinth"
+   ],
+   "description": "Persona Q for Android is a native port of Persona Q: Shadow of the Labyrinth that translates the game's code to native ARM64 code on your phone.",
+   "artwork": "https://raw.githubusercontent.com/Brandon04Gonzalez/pq-android/b23c33f6a19b34830ca8388e2a97509fec89be43/pq-android/app/res/icon.png",
+   "version": "v0.5.1",
+   "released": 1794244719000,
+   "repository": "Brandon04Gonzalez/pq-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Brandon04Gonzalez/pq-android/releases/latest",
+   "apkName": "PersonaQ.apk",
+   "apkUrl": "https://github.com/Brandon04Gonzalez/pq-android/releases/download/v0.5.1/PersonaQ.apk",
+   "sha256": "2c37370bd1f664719bd3aac0691287868d93570b571e084c5c5f2b148d0eee89",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "phantasy-star-iv-the-end-of-the-millennium-psivrecomp",
    "name": "Phantasy Star IV: The End of the Millennium",
    "type": "port",
@@ -6623,14 +7760,14 @@
    ],
    "description": "Open Nectar brings Pikmin to PC.",
    "artwork": "https://cdn2.steamgriddb.com/thumb/ed02e8478720e5c7c77f780ddd471ab2.jpg",
-   "version": "1.3",
-   "released": 1794435357000,
+   "version": "1.4",
+   "released": 1796035338000,
    "repository": "SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port",
    "provider": "github",
    "releasesUrl": "https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port/releases/latest",
-   "apkName": "open_nectar_1.2.apk",
-   "apkUrl": "https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port/releases/download/1.2/open_nectar_1.2.apk",
-   "sha256": "3fd02feb8e07034ebb1146b000ed53f5c0409026d5aeffccca255c42d0ea2961",
+   "apkName": "open_nectar_1.3.apk",
+   "apkUrl": "https://github.com/SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port/releases/download/1.3/open_nectar_1.3.apk",
+   "sha256": "02c4606d0ffc17a109003452ff0eef6aa82b385ae955e188fe7ef9ad34a550ef",
    "verified": true,
    "recommended": 9,
    "issues": 0,
@@ -6660,6 +7797,31 @@
    "recommended": 5,
    "issues": 0,
    "broken": 1
+  },
+  {
+   "slug": "pilotwings-64-birdman64vr-2",
+   "name": "Pilotwings 64",
+   "type": "port",
+   "consoles": [
+    "n64"
+   ],
+   "games": [
+    "Pilotwings 64"
+   ],
+   "description": "Birdman64VR is a VR port of Pilotwings 64 for Meta Quest 3 and PC VR with stereo 3D and head tracking.",
+   "artwork": "https://raw.githubusercontent.com/CorrieDivitt/Birdman64VR/92579d52d0a52c2edd4ed6815462f4fa0b8e88f2/assets/icon/birdman64.png",
+   "version": "v1.0.0",
+   "released": 1795053224000,
+   "repository": "CorrieDivitt/Birdman64VR",
+   "provider": "github",
+   "releasesUrl": "https://github.com/CorrieDivitt/Birdman64VR/releases/latest",
+   "apkName": "Birdman64VR-quest.apk",
+   "apkUrl": "https://github.com/CorrieDivitt/Birdman64VR/releases/download/v1.0.0/Birdman64VR-quest.apk",
+   "sha256": "f67f5152a52ef54d073917197030720215732018682142de1c92d154418acc67",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
   },
   {
    "slug": "pinball-fantasies-pbfandroid",
@@ -6862,8 +8024,8 @@
    ],
    "description": "Stadion is a native PC and Android port of Pokemon Stadium for the Nintendo 64 with widescreen support and local multiplayer for up to 4 players.",
    "artwork": "https://raw.githubusercontent.com/team-hippodrome/stadion/f371962e4f64d05766a6ed388ee80a1b032869a2/tools/launcher/assets/stadion.ico",
-   "version": "v0.0.18",
-   "released": 1795822313000,
+   "version": "v0.0.19",
+   "released": 1795991277000,
    "repository": "team-hippodrome/stadion",
    "provider": "github",
    "releasesUrl": "https://github.com/team-hippodrome/stadion/releases/latest",
@@ -6958,8 +8120,8 @@
    ],
    "description": "Pokopia Recomp is a native Windows port of Pokopia with multiplayer support.",
    "artwork": "https://cdn2.steamgriddb.com/icon/fc7454d2472f4595c72d2c01e3625cc7.ico",
-   "version": "v0.18.1",
-   "released": 1795839003000,
+   "version": "v0.20.0",
+   "released": 1796061443000,
    "repository": "Dittobyte/Recompia",
    "provider": "github",
    "releasesUrl": "https://github.com/Dittobyte/Recompia/releases/latest",
@@ -6989,6 +8151,31 @@
    "apkName": "DualScreenDex_v2.0.1.apk",
    "apkUrl": "https://github.com/enrique-paulino/DualScreenDex/releases/download/v2.0.1/DualScreenDex_v2.0.1.apk",
    "sha256": "79375f8eebdd174a3c031556ee7bff3e0c7f2dc898e195aee0bc3326fcf74f3d",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "pokemon-emerald-pokeemerald-dualscreen",
+   "name": "Pok\u00e9mon Emerald",
+   "type": "port",
+   "consoles": [
+    "gba"
+   ],
+   "games": [
+    "Pokemon Emerald"
+   ],
+   "description": "pokeemerald-dualscreen is a native Android port of Pokemon Emerald with dual-screen support and widescreen.",
+   "artwork": "https://raw.githubusercontent.com/Goldoire/pokeemerald-dualscreen/c05c7ecca273d7f64734a73ef4e0e4e2e10734a7/resources/pokemon_emerald.ico",
+   "version": "v0.6.0",
+   "released": 1791871782000,
+   "repository": "Goldoire/pokeemerald-dualscreen",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Goldoire/pokeemerald-dualscreen/releases/latest",
+   "apkName": "pokemon-emerald-dualscreen-v0.6.0.apk",
+   "apkUrl": "https://github.com/Goldoire/pokeemerald-dualscreen/releases/download/v0.6.0/pokemon-emerald-dualscreen-v0.6.0.apk",
+   "sha256": "1936be63401608550fb4ce774abd3de603cb52c084973787adea936cbafdb0ca",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -7195,8 +8382,8 @@
    ],
    "description": "WondersBeyondRecomp is a native PC port of Pok\u00e9Park 2: Wonders Beyond that supports up to 120 fps and high resolutions.",
    "artwork": "https://raw.githubusercontent.com/eliasm4r/WondersBeyondRecomp/6306642bdfb571a63f8d3c93217ddebc5140dbd1/game/res/pokepark2.ico",
-   "version": "v0.4.2-alpha",
-   "released": 1795433526000,
+   "version": "v0.5.0-alpha",
+   "released": 1795990513000,
    "repository": "eliasm4r/WondersBeyondRecomp",
    "provider": "github",
    "releasesUrl": "https://github.com/eliasm4r/WondersBeyondRecomp/releases/latest",
@@ -7245,14 +8432,14 @@
    ],
    "description": "Forgotten Sands Android Recomp is a native Android port of Prince of Persia: The Forgotten Sands built with Vulkan and SDL, featuring touch controls and controller support.",
    "artwork": "https://raw.githubusercontent.com/retrogameworld/Forgotten-Sands-Android-Recomp/e051cc51834cd8ff08b5401e008c5a711ee6f52f/source/android/app/res/mipmap-xxhdpi/ic_launcher_foreground.png",
-   "version": "v1.4.3",
-   "released": 1795877700000,
+   "version": "v1.4.4",
+   "released": 1796043574000,
    "repository": "retrogameworld/ForgottenSandsRecomp-Android",
    "provider": "github",
    "releasesUrl": "https://github.com/retrogameworld/ForgottenSandsRecomp-Android/releases/latest",
    "apkName": "ForgottenSandsRecompiled-Android-arm64.apk",
-   "apkUrl": "https://github.com/retrogameworld/ForgottenSandsRecomp-Android/releases/download/v1.4/ForgottenSandsRecompiled-Android-arm64.apk",
-   "sha256": "e4fbbd03cfbd37b3054073eae45b08fb3caf52cfbd5c14a914d7b3bfd74c42ca",
+   "apkUrl": "https://github.com/retrogameworld/ForgottenSandsRecomp-Android/releases/download/v1.4.3/ForgottenSandsRecompiled-Android-arm64.apk",
+   "sha256": "1582daa4bb70a75a67dc178d4d8b511fd372f3f97cb360b914f6419b782cf3ec",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -7302,6 +8489,56 @@
    "apkName": "principia_2026.10.22.apk",
    "apkUrl": "https://github.com/Bithack/principia/releases/download/2026.10.22/principia_2026.10.22.apk",
    "sha256": "5056a1f4ed2f5354468b69117fcf5af64f49f33e48e99a80c517e733704f9ca3",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "pro-evolution-soccer-2017-pes-2017-android",
+   "name": "Pro Evolution Soccer 2017",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Pro Evolution Soccer 2017"
+   ],
+   "description": "PES 2017 Android is a recompilation of Pro Evolution Soccer 2017 for Xbox 360 to native ARM64 code for Android with Vulkan support.",
+   "artwork": "https://raw.githubusercontent.com/dzakyraf/pes2017-recomp/8dd109b38f875774275e259550d066cefd618da0/launcher/icon/launcher.ico",
+   "version": "0.2.0",
+   "released": 1793106101000,
+   "repository": "dzakyraf/pes2017-recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/dzakyraf/pes2017-recomp/releases/latest",
+   "apkName": "pes2017-recomp-0.2.0.apk",
+   "apkUrl": "https://github.com/dzakyraf/pes2017-recomp/releases/download/0.2.0/pes2017-recomp-0.2.0.apk",
+   "sha256": "843e276c2f86adc6057c0ed5288ab64110195342ac6bbeec1e6ce663b83ce1d6",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "pro-evolution-soccer-5-pes5-android",
+   "name": "Pro Evolution Soccer 5",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Pro Evolution Soccer 5"
+   ],
+   "description": "PES5-Android is a port of Pro Evolution Soccer 5 to Android with Vulkan rendering and customizable on-screen controls.",
+   "artwork": "https://cdn2.steamgriddb.com/icon_thumb/02a65d47df8f27c193a5ed0e2f7b55c7.png",
+   "version": "v1.1",
+   "released": 1793279787000,
+   "repository": "datfooldive/PES5-Android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/datfooldive/PES5-Android/releases/latest",
+   "apkName": "PES5-Android-v1.1.apk",
+   "apkUrl": "https://github.com/datfooldive/PES5-Android/releases/download/v1.1/PES5-Android-v1.1.apk",
+   "sha256": "bc23970424aceb01889e3c0c2ef7293990a16d1d94e2f95acc0f604a28d0d369",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -7419,8 +8656,8 @@
    ],
    "description": "OpenRAC is a PC port of Ratchet & Clank that decompiles the game into C and rebuilds it for Windows, macOS, and Linux.",
    "artwork": "https://raw.githubusercontent.com/OpenRAC/OpenRAC/07c23356bfe6da8cc7b24377d3b7c61f39517fd0/launcher/src-tauri/icons/icon.ico",
-   "version": "sdk-v1.42.1",
-   "released": 1795909078000,
+   "version": "sdk-v1.42.2",
+   "released": 1796043497000,
    "repository": "OpenRAC/OpenRAC",
    "provider": "github",
    "releasesUrl": "https://github.com/OpenRAC/OpenRAC/releases/latest",
@@ -7845,8 +9082,8 @@
    ],
    "description": "Evertopia is a native PC recompilation port of Secret of Evermore for Windows, Linux, and Android with smooth frame pacing and improved performance.",
    "artwork": "https://cdn2.steamgriddb.com/icon_thumb/b06b36e5c15986014d978248c6a8720b.png",
-   "version": "v1.1.1",
-   "released": 1795924930000,
+   "version": "v1.1.2",
+   "released": 1795973167000,
    "repository": "PoultryTumor/Evertopia",
    "provider": "github",
    "releasesUrl": "https://github.com/PoultryTumor/Evertopia/releases/latest",
@@ -8281,6 +9518,31 @@
    "broken": 0
   },
   {
+   "slug": "skate-3-skate3-android",
+   "name": "Skate 3",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Skate 3"
+   ],
+   "description": "skate3-android is a native port of Skate 3 to Android, allowing the game's code to run natively with a Vulkan renderer.",
+   "artwork": "https://raw.githubusercontent.com/andrewnakas/skate3-android/af641a6b0abeacc482b27a00a2a0c0b2248a4858/release/icon-512.png",
+   "version": "v0.2.0",
+   "released": 1790220560000,
+   "repository": "andrewnakas/skate3-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/andrewnakas/skate3-android/releases/latest",
+   "apkName": "Skate3-Android-v0.2.0.apk",
+   "apkUrl": "https://github.com/andrewnakas/skate3-android/releases/download/v0.2.0/Skate3-Android-v0.2.0.apk",
+   "sha256": "1200045412f4acf6b4128d2fcd19647d775160990b0dbd3cf7594b85fa5320d3",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "skate-3-skate3-mobile",
    "name": "Skate 3",
    "type": "port",
@@ -8304,6 +9566,31 @@
    "recommended": 2,
    "issues": 0,
    "broken": 1
+  },
+  {
+   "slug": "skate-3-skate3-port",
+   "name": "Skate 3",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Skate 3"
+   ],
+   "description": "Skate3-Port is a native Android port of Skate 3 that recompiles Xbox 360 code to ARM64, offering extensive graphics options and performance metrics.",
+   "artwork": "https://cdn2.steamgriddb.com/icon/815385d061174fc9042e51c7f8b23277.png",
+   "version": "v1.3.4-rc1",
+   "released": 1790108550000,
+   "repository": "darchap/Skate3-Port",
+   "provider": "github",
+   "releasesUrl": "https://github.com/darchap/Skate3-Port/releases/latest",
+   "apkName": "Skate3-Port-1.3.3.apk",
+   "apkUrl": "https://github.com/darchap/Skate3-Port/releases/download/v1.3.3/Skate3-Port-1.3.3.apk",
+   "sha256": "8a23cc590ec2ca6e8ea7ec21069debe726c4e1875b175f97dfe6586796a5bd1a",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
   },
   {
    "slug": "skies-of-arcadia-legends-skies-of-arcadia-legends-recompiled",
@@ -8343,8 +9630,8 @@
    ],
    "description": "SSARecomp-Android is an Android port of Skylanders: Spyro's Adventure featuring touch controls and a Vulkan driver for Adreno GPUs.",
    "artwork": "https://cdn2.steamgriddb.com/grid/79686d18c1305755faca7da585b16f8b.png",
-   "version": "v0.3.1-beta",
-   "released": 1794136916000,
+   "version": "v0.3.2-beta",
+   "released": 1795967741000,
    "repository": "PixDel/SSARecomp-Android",
    "provider": "github",
    "releasesUrl": "https://github.com/PixDel/SSARecomp-Android/releases/latest",
@@ -8370,8 +9657,8 @@
    ],
    "description": "SafeHouse is a native PC port of the Sly Cooper games for Windows, Linux, and macOS, allowing play from disc images.",
    "artwork": "https://raw.githubusercontent.com/FridiNaTor1/SafeHouse/e06bcc5f42328ce874782c91a41f5d8918f1d587/launcher/assets/safehouse-logo.png",
-   "version": "v0.3.157",
-   "released": 1795716763000,
+   "version": "v0.4.165",
+   "released": 1795993324000,
    "repository": "FridiNaTor1/SafeHouse",
    "provider": "github",
    "releasesUrl": "https://github.com/FridiNaTor1/SafeHouse/releases/latest",
@@ -8420,8 +9707,8 @@
    ],
    "description": "Sonic 3 & Knuckles Recompiled is a PC port of Sonic 3 & Knuckles that adds optional mods for extra campaigns and characters.",
    "artwork": "https://cdn2.steamgriddb.com/icon/56ef56c13e86786f099fa183b1a3be52/32/256x256.png",
-   "version": "v0.8.21",
-   "released": 1795761332000,
+   "version": "v0.8.22",
+   "released": 1796063610000,
    "repository": "mstan/Sonic3AndKnucklesRecomp",
    "provider": "github",
    "releasesUrl": "https://github.com/mstan/Sonic3AndKnucklesRecomp/releases/latest",
@@ -8570,14 +9857,14 @@
    ],
    "description": "MarathonRecomp-Android is an Android port of MarathonRecomp, a recompilation of Sonic the Hedgehog 2006, featuring Vulkan rendering and on-screen touch controls.",
    "artwork": "https://raw.githubusercontent.com/SansNope/MarathonRecomp-Android/093392945eebd5cad03f49ddc03a0715d38d698a/android-apk/icon-source/sonic06-icon-gsnreboot.jpg",
-   "version": "v0.3.6",
-   "released": 1795900083000,
+   "version": "v0.3.7",
+   "released": 1795969892000,
    "repository": "SansNope/MarathonRecomp-Android",
    "provider": "github",
    "releasesUrl": "https://github.com/SansNope/MarathonRecomp-Android/releases/latest",
-   "apkName": "MarathonRecomp-Android-v0.3.4.1-arm64-v8a.apk",
-   "apkUrl": "https://github.com/SansNope/MarathonRecomp-Android/releases/download/v0.3.4.1/MarathonRecomp-Android-v0.3.4.1-arm64-v8a.apk",
-   "sha256": "2b198f02c52b18a39ab1c4f4e52cdbc5f8cc32646d28bfe318a40afc5e952bd8",
+   "apkName": "MarathonRecomp-Android-v0.3.5.1-arm64-v8a.apk",
+   "apkUrl": "https://github.com/SansNope/MarathonRecomp-Android/releases/download/v0.3.5.1/MarathonRecomp-Android-v0.3.5.1-arm64-v8a.apk",
+   "sha256": "f62228378e7db5ea10ae38f70448966fdf9ed39f426fd3c4238c435173f394a3",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -8646,8 +9933,8 @@
    ],
    "description": "Play Soul Sacrifice Delta at 60 FPS on Windows, Linux and Steam Deck, Apple Silicon macOS, and Android. This native port uses static recompilation and adds higher rendering resolutions, remappable controls, mouse camera on desktop, and mod support. Play solo or team up with up to four players through Ad Hoc Play over a LAN or VPN.\n\nOn first launch, the port builds locally from your own Soul Sacrifice Delta v1.30 dump. Both the US and EU releases are supported. Android can build on the device itself.",
    "artwork": "https://raw.githubusercontent.com/vita-recomps/ss-delta/main/assets/ss-delta-icon.png",
-   "version": "v0.6.1",
-   "released": 1795898602000,
+   "version": "v0.7.1",
+   "released": 1796041316000,
    "repository": "vita-recomps/ss-delta",
    "provider": "github",
    "releasesUrl": "https://github.com/vita-recomps/ss-delta/releases/latest",
@@ -8910,6 +10197,31 @@
    "broken": 0
   },
   {
+   "slug": "star-wars-rogue-squadron-rogue-squadron-64-recompiled",
+   "name": "Star Wars: Rogue Squadron",
+   "type": "port",
+   "consoles": [
+    "n64"
+   ],
+   "games": [
+    "Star Wars: Rogue Squadron"
+   ],
+   "description": "Rogue Squadron 64 Recompiled is a port of Star Wars: Rogue Squadron for Windows, Linux, Android, and macOS with high resolutions, widescreen support, and ray tracing.",
+   "artwork": "https://raw.githubusercontent.com/MikeSemicolonD/RogueSquadron64Recomp/8fb49a0f66b7f2cc3511158bf0787ff72fe86bbb/favicon_debug.ico",
+   "version": "v1.0.1",
+   "released": 1795987389000,
+   "repository": "MikeSemicolonD/RogueSquadron64Recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/latest",
+   "apkName": "RogueSquadron64Recomp-android-arm64-v1.0.0.apk",
+   "apkUrl": "https://github.com/MikeSemicolonD/RogueSquadron64Recomp/releases/download/v1.0.0/RogueSquadron64Recomp-android-arm64-v1.0.0.apk",
+   "sha256": "740b5c30a9b15a297758bfb50288eaaa223276c7c933f249cea8ddae42c9e496",
+   "verified": true,
+   "recommended": 4,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "starbound-openstarbound-mobile",
    "name": "Starbound",
    "type": "port",
@@ -9022,14 +10334,14 @@
    ],
    "description": "CPS-2 Recomp provides native PC ports of CPS-2 arcade games like Street Fighter Alpha 2, featuring a training mode and widescreen support.",
    "artwork": "https://cdn2.steamgriddb.com/grid/be844109b265805796c506a9701aff34.png",
-   "version": "test-2026-11-28-windows",
-   "released": 1795913820000,
+   "version": "v2.0.0",
+   "released": 1796018902000,
    "repository": "tmcleroy/cps2recomp",
    "provider": "github",
    "releasesUrl": "https://github.com/tmcleroy/cps2recomp/releases/latest",
-   "apkName": null,
-   "apkUrl": null,
-   "sha256": null,
+   "apkName": "CPS2Recomp-android.apk",
+   "apkUrl": "https://github.com/tmcleroy/cps2recomp/releases/download/v1.6.0-beta.7/CPS2Recomp-android.apk",
+   "sha256": "c629fd1a907281049b8e1fb5fdf41ccdf93a14018a76364e0c69341daa7735c6",
    "verified": true,
    "recommended": 4,
    "issues": 2,
@@ -9185,6 +10497,31 @@
    "broken": 1
   },
   {
+   "slug": "super-mario-bros-35-bros35",
+   "name": "Super Mario Bros. 35",
+   "type": "port",
+   "consoles": [
+    "switch"
+   ],
+   "games": [
+    "Super Mario Bros. 35"
+   ],
+   "description": "bros35 is a native PC port of Super Mario Bros. 35 for Windows, macOS, and Linux that brings back 35-player battles and offline course practice.",
+   "artwork": "https://raw.githubusercontent.com/gminustwo/bros35/0664e4be54ee3dbde898912b5d1306e340152461/docs/icon/icon.ico",
+   "version": "v1.0.3",
+   "released": 1796014583000,
+   "repository": "gminustwo/bros35",
+   "provider": "github",
+   "releasesUrl": "https://github.com/gminustwo/bros35/releases/latest",
+   "apkName": "bros35-v1.0.0-android.apk",
+   "apkUrl": "https://github.com/gminustwo/bros35/releases/download/v1.0.0/bros35-v1.0.0-android.apk",
+   "sha256": "622dc4d8c81b7ff50fad12ab9e00cbaebc4ff84c97a15402074cbd68a490ca10",
+   "verified": true,
+   "recommended": 1,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "super-mario-bros-x",
    "name": "Super Mario Bros. X",
    "type": "port",
@@ -9233,6 +10570,31 @@
    "broken": 2
   },
   {
+   "slug": "super-mario-odyssey-smo-android-port",
+   "name": "Super Mario Odyssey",
+   "type": "port",
+   "consoles": [
+    "switch"
+   ],
+   "games": [
+    "Super Mario Odyssey"
+   ],
+   "description": "SMO Android Port is a native Android port of Super Mario Odyssey built on a static recompilation, featuring Vulkan graphics and optional frame generation.",
+   "artwork": "https://cdn2.steamgriddb.com/icon/5a6a5cdb24ec6da85d4fd8352cb4a9f4.png",
+   "version": "b0.6",
+   "released": 1795704367000,
+   "repository": "Deez-coder/SMO-android-port",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Deez-coder/SMO-android-port/releases/latest",
+   "apkName": "odyssey-0.6-armv8.0.apk",
+   "apkUrl": "https://github.com/Deez-coder/SMO-android-port/releases/download/b0.6/odyssey-0.6-armv8.0.apk",
+   "sha256": "0d8ad4b40a30400338eb587010d5e3b41491efbb054feb41d27f12457d166ea3",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "super-mario-odyssey-smo-recomp-android",
    "name": "Super Mario Odyssey",
    "type": "port",
@@ -9255,6 +10617,31 @@
    "verified": true,
    "recommended": 0,
    "issues": 1,
+   "broken": 0
+  },
+  {
+   "slug": "super-mario-rpg-smrpg-recomp-for-android",
+   "name": "Super Mario RPG",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Super Mario RPG"
+   ],
+   "description": "SMRPG Recomp for Android is an unofficial port of Super Mario RPG to Android through static recompilation, featuring upscaling and HD textures.",
+   "artwork": "https://raw.githubusercontent.com/ElKiro1311/smrpg-recompiled-android/0ae72c08512e0269a49f65506a7d3da7c14b6542/docs/icon/icon.ico",
+   "version": "0.10.0-alpha",
+   "released": 1795445143000,
+   "repository": "ElKiro1311/smrpg-recompiled-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/ElKiro1311/smrpg-recompiled-android/releases/latest",
+   "apkName": "smrpg-recomp-android-0.10.0-alpha.apk",
+   "apkUrl": "https://github.com/ElKiro1311/smrpg-recompiled-android/releases/download/0.10.0-alpha/smrpg-recomp-android-0.10.0-alpha.apk",
+   "sha256": "0266e21c492041fba575b5e86081d209bf6cc64ae8a9ca6af2e3560545d560f9",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
    "broken": 0
   },
   {
@@ -9354,6 +10741,32 @@
    "sha256": null,
    "verified": false,
    "recommended": 1,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "super-mario-sunshine-sms-android",
+   "name": "Super Mario Sunshine",
+   "type": "port",
+   "consoles": [
+    "gcn",
+    "mobile"
+   ],
+   "games": [
+    "Super Mario Sunshine"
+   ],
+   "description": "sms-android is an Android port of Super Mario Sunshine with customizable on-screen touch controls and physical gamepad support.",
+   "artwork": "https://raw.githubusercontent.com/jbcgames/sms-android/cb8208c47e9a93a8fd994bab0714251b9c4075f9/packaging/icon.png",
+   "version": "v1.0.0",
+   "released": 1791351276000,
+   "repository": "jbcgames/sms-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/jbcgames/sms-android/releases/latest",
+   "apkName": "SuperMarioSunshine-v1.0.0-Android.apk",
+   "apkUrl": "https://github.com/jbcgames/sms-android/releases/download/v1.0.0/SuperMarioSunshine-v1.0.0-Android.apk",
+   "sha256": "4c6860edf03970f8e15934ed5497b5493b80ffc7cc2a2a7626151b8d2850937a",
+   "verified": true,
+   "recommended": 0,
    "issues": 0,
    "broken": 0
   },
@@ -9467,16 +10880,16 @@
    ],
    "description": "BattleShip-Remix is a native PC and Switch port of Smash Remix 2.0.1 for Super Smash Bros. N64.",
    "artwork": "https://raw.githubusercontent.com/lucasliet/BattleShip-remix/d58b2ce10892130c91b7974c796f2dc431cc6f35/assets/icon-remix.png",
-   "version": "v2.0.1-port.14",
-   "released": 1795816910000,
+   "version": "v2.0.1-port.15",
+   "released": 1796061655000,
    "repository": "lucasliet/BattleShip-remix",
    "provider": "github",
    "releasesUrl": "https://github.com/lucasliet/BattleShip-remix/releases/latest",
    "apkName": "BattleShip-Remix-android.apk",
-   "apkUrl": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.13/BattleShip-Remix-android.apk",
-   "sha256": "49e044831f3ef64543d8b09cea804bc0723bdc42eeb72e81f955ac4f4a24bf13",
+   "apkUrl": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.14/BattleShip-Remix-android.apk",
+   "sha256": "aff8549b05aab91331ae3a56e7674906cb5f932be81de9e2c9b76f88217f47e8",
    "verified": true,
-   "recommended": 4,
+   "recommended": 5,
    "issues": 2,
    "broken": 0
   },
@@ -9503,6 +10916,31 @@
    "verified": true,
    "recommended": 5,
    "issues": 3,
+   "broken": 0
+  },
+  {
+   "slug": "super-smash-bros-ultimate-opensmash-ultimate-4",
+   "name": "Super Smash Bros. Ultimate",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Super Smash Bros. Ultimate"
+   ],
+   "description": "OpenSmash-Ultimate is a native Android port of Super Smash Bros. Ultimate that recompiles game code to arm64 and renders with Vulkan.",
+   "artwork": "https://raw.githubusercontent.com/hapqe/ssbu-recomp/9a6f9809c889abdece96b6fa2392aa381e72aa65/media/opensmash_icon_512.png",
+   "version": "android-v0.1.0-pre.2",
+   "released": 1792836652000,
+   "repository": "hapqe/ssbu-recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/hapqe/ssbu-recomp/releases/latest",
+   "apkName": "OpenSmash.apk",
+   "apkUrl": "https://github.com/hapqe/ssbu-recomp/releases/download/android-v0.1.0-pre.2/OpenSmash.apk",
+   "sha256": "6923df236a54c58d9d308ef726efb5f099bf0e8d95dad692c6c2bfdab2b8b5d5",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
    "broken": 0
   },
   {
@@ -9839,8 +11277,8 @@
    ],
    "description": "Skyrim for Android is a native PC port of The Elder Scrolls V: Skyrim for Android devices, featuring multi-core support and a Vulkan-based graphics backend.",
    "artwork": "https://cdn2.steamgriddb.com/icon/7572df401df53c49f3f8d7bd4863e9a7.png",
-   "version": "0.40.5",
-   "released": 1795760960000,
+   "version": "0.50.2",
+   "released": 1796033895000,
    "repository": "ttom795/Skyrim_Android",
    "provider": "github",
    "releasesUrl": "https://github.com/ttom795/Skyrim_Android/releases/latest",
@@ -9849,6 +11287,31 @@
    "sha256": "1f744168763e22e5899c27502d0622fc3b9e642d968839233d63d30bf77da144",
    "verified": true,
    "recommended": 4,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "the-legend-of-zelda-a-link-to-the-past-moon-pearl",
+   "name": "The Legend of Zelda: A Link to the Past",
+   "type": "port",
+   "consoles": [
+    "gba"
+   ],
+   "games": [
+    "The Legend of Zelda: A Link to the Past"
+   ],
+   "description": "Moon Pearl is a native Android port of The Legend of Zelda: A Link to the Past with widescreen, save states, rewind, and controller support.",
+   "artwork": "https://cdn2.steamgriddb.com/icon/1b39a10cc39ee53e5b2fdc1eda1eb5da.png",
+   "version": "v1.0.0",
+   "released": 1791405523000,
+   "repository": "DoutorRaposo/moonpearl",
+   "provider": "github",
+   "releasesUrl": "https://github.com/DoutorRaposo/moonpearl/releases/latest",
+   "apkName": "moonpearl-1.0.0.apk",
+   "apkUrl": "https://github.com/DoutorRaposo/moonpearl/releases/download/v1.0.0/moonpearl-1.0.0.apk",
+   "sha256": "4d65448b89df4cee4e8aa43c2895f55d83b3168fce7dca7c63eeded9ca93d2b1",
+   "verified": true,
+   "recommended": 0,
    "issues": 0,
    "broken": 0
   },
@@ -10089,14 +11552,14 @@
    ],
    "description": "Majora ReMasked is a port of The Legend of Zelda: Majora's Mask 3D for Android, Linux, macOS, and Windows that supports high resolution and 60 FPS.",
    "artwork": "https://raw.githubusercontent.com/OTPR26/DekUI-Fork/c0e42dee4e545d3bc82f0014866b7acfafa59c3d/resources/mm3d/launcher-icons/icon-0.png",
-   "version": "v0.4.6",
-   "released": 1795389474000,
+   "version": "v0.4.7",
+   "released": 1795971884000,
    "repository": "OTPR26/ReMasked",
    "provider": "github",
    "releasesUrl": "https://github.com/OTPR26/ReMasked/releases/latest",
-   "apkName": "Majora-ReMasked-0.4.4-Android-arm64.apk",
-   "apkUrl": "https://github.com/OTPR26/DekUI-Fork/releases/download/v0.4.4/Majora-ReMasked-0.4.4-Android-arm64.apk",
-   "sha256": "c006a54280d91d47c9504da0feb9c31fb538a7cdd7face20995fe820e6181a0f",
+   "apkName": "Majora-ReMasked-0.4.6-Android-arm64.apk",
+   "apkUrl": "https://github.com/OTPR26/ReMasked/releases/download/v0.4.6/Majora-ReMasked-0.4.6-Android-arm64.apk",
+   "sha256": "80c8834e04125fca0f6fca5c91b02415361bd82a6c03ff77c8f98d1736fd4822",
    "verified": true,
    "recommended": 2,
    "issues": 3,
@@ -10125,7 +11588,7 @@
    "verified": true,
    "recommended": 5,
    "issues": 3,
-   "broken": 0
+   "broken": 1
   },
   {
    "slug": "the-legend-of-zelda-ocarina-of-time-3d-ocarina-retuned",
@@ -10149,7 +11612,7 @@
    "sha256": "af47d1deeb0b1595709bd1040ddbddedadbafd3446a3d6643457e76cbd440336",
    "verified": true,
    "recommended": 0,
-   "issues": 5,
+   "issues": 6,
    "broken": 3
   },
   {
@@ -10205,6 +11668,81 @@
    "broken": 0
   },
   {
+   "slug": "the-legend-of-zelda-phantom-hourglass-phantom-hourglass-recomp",
+   "name": "The Legend of Zelda: Phantom Hourglass",
+   "type": "port",
+   "consoles": [
+    "nds"
+   ],
+   "games": [
+    "The Legend of Zelda: Phantom Hourglass"
+   ],
+   "description": "Phantom Hourglass Recomp is a native port of The Legend of Zelda: Phantom Hourglass to Windows, Linux and Android with widescreen and HD dialogue text.",
+   "artwork": "https://raw.githubusercontent.com/dguillot-gh/phantom-hourglass-recomp/af77807ee6a97c5e002ff47a8b17209784b07b3c/frontend/res/app.ico",
+   "version": "v0.4.2",
+   "released": 1796053994000,
+   "repository": "dguillot-gh/phantom-hourglass-recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/dguillot-gh/phantom-hourglass-recomp/releases/latest",
+   "apkName": "PhantomHourglass.apk",
+   "apkUrl": "https://github.com/dguillot-gh/phantom-hourglass-recomp/releases/download/v0.2.0/PhantomHourglass.apk",
+   "sha256": "c0dbfc5eaf7fbff51c87c41076ffaf618d22dbb4f13d2ab9a78a7090e7777fbd",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "the-legend-of-zelda-spirit-tracks-spirit-tracks-recomp",
+   "name": "The Legend of Zelda: Spirit Tracks",
+   "type": "port",
+   "consoles": [
+    "nds"
+   ],
+   "games": [
+    "The Legend of Zelda: Spirit Tracks"
+   ],
+   "description": "Spirit Tracks Recomp is a native port of The Legend of Zelda: Spirit Tracks to Windows and Android with widescreen support and HD text.",
+   "artwork": "https://raw.githubusercontent.com/dguillot-gh/spirit-tracks-recomp/a926182d5ee01faead314a510be5ba2d5925a901/frontend/res/app.ico",
+   "version": "v0.5.2",
+   "released": 1796053981000,
+   "repository": "dguillot-gh/spirit-tracks-recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/dguillot-gh/spirit-tracks-recomp/releases/latest",
+   "apkName": "SpiritTracks.apk",
+   "apkUrl": "https://github.com/dguillot-gh/spirit-tracks-recomp/releases/download/v0.3.0/SpiritTracks.apk",
+   "sha256": "b482aedc94570a752c8d962c12682275d0776fbeea9aed76fbdd5870f14c82b2",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "the-legend-of-zelda-tears-of-the-kingdom-totk-native",
+   "name": "The Legend of Zelda: Tears of the Kingdom",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "The Legend of Zelda: Tears of the Kingdom"
+   ],
+   "description": "TotK Native is an Android port of The Legend of Zelda Tears of the Kingdom that runs the game natively with Vulkan graphics and offers controller-friendly menus for graphics and controls.",
+   "artwork": "https://raw.githubusercontent.com/AurelioB/totk-android/5c0d39a155845841a2371b87d757b6434bbfd39d/docs/images/icon.png",
+   "version": "v1.1.0",
+   "released": 1795948653000,
+   "repository": "AurelioB/totk-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/AurelioB/totk-android/releases/latest",
+   "apkName": "TotK-Native-1.1.0.apk",
+   "apkUrl": "https://github.com/AurelioB/totk-android/releases/download/v1.1.0/TotK-Native-1.1.0.apk",
+   "sha256": "b37d9162776f9e298d8b4ab14f61d59f0ae6d08d310781f8f52bcbdb82988777",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "the-legend-of-zelda-tears-of-the-kingdom-totkdroid",
    "name": "The Legend of Zelda: Tears of the Kingdom",
    "type": "port",
@@ -10216,17 +11754,42 @@
    ],
    "description": "TOTKDroid is a native Android port of The Legend of Zelda: Tears of the Kingdom that runs the game's code directly on your phone's CPU.",
    "artwork": "https://raw.githubusercontent.com/mamcjr/TOTKDroid/58d39a563df0291e86218f7b7cf3b3ee72e24e13/assets/artwork/totk-icon-v1.png",
-   "version": "v0.5.0-test-mali",
-   "released": 1795966601000,
+   "version": "v0.5.1-beta",
+   "released": 1796051899000,
    "repository": "mamcjr/TOTKDroid",
    "provider": "github",
    "releasesUrl": "https://github.com/mamcjr/TOTKDroid/releases/latest",
-   "apkName": "TOTKDroid-0.4.0-beta.apk",
-   "apkUrl": "https://github.com/mamcjr/TOTKDroid/releases/download/v0.4.0-beta/TOTKDroid-0.4.0-beta.apk",
-   "sha256": "8661332431ad29af89e77a23cdc319da3a09f79b1867d964c24741128e16b217",
+   "apkName": "TOTKDroid-0.5.0-beta.apk",
+   "apkUrl": "https://github.com/mamcjr/TOTKDroid/releases/download/v0.5.0-beta/TOTKDroid-0.5.0-beta.apk",
+   "sha256": "e13ee06ab95b4127769edd753be4c7bae3d4cd95deb7eeb6f6fa33bda88579a6",
    "verified": true,
    "recommended": 0,
    "issues": 1,
+   "broken": 0
+  },
+  {
+   "slug": "the-legend-of-zelda-the-minish-cap-minishcap-recomp",
+   "name": "The Legend of Zelda: The Minish Cap",
+   "type": "port",
+   "consoles": [
+    "gba"
+   ],
+   "games": [
+    "The Legend of Zelda: The Minish Cap"
+   ],
+   "description": "minishcap-recomp is a native PC port of The Legend of Zelda: The Minish Cap that boots and plays through the intro with sound and save states.",
+   "artwork": "https://raw.githubusercontent.com/ArgoxDevs/minishcap-recomp/29a4a6d59d5f9b22320e9759e4abe424ef10964b/games/minishcap_usa/icon.ico",
+   "version": "v0.5",
+   "released": 1794944485000,
+   "repository": "ArgoxDevs/minishcap-recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/ArgoxDevs/minishcap-recomp/releases/latest",
+   "apkName": "minishcap-recomp-0.5.apk",
+   "apkUrl": "https://github.com/ArgoxDevs/minishcap-recomp/releases/download/v0.5/minishcap-recomp-0.5.apk",
+   "sha256": "0d36ef751611b6910fe9c7b80e9f8ec9604fd01a9f34ec57248fcef159a0d5d8",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
    "broken": 0
   },
   {
@@ -10280,6 +11843,56 @@
    "broken": 0
   },
   {
+   "slug": "the-legend-of-zelda-the-wind-waker-hd-vr-wakerhd",
+   "name": "The Legend of Zelda: The Wind Waker HD",
+   "type": "port",
+   "consoles": [
+    "wiiu"
+   ],
+   "games": [
+    "The Legend of Zelda: The Wind Waker HD"
+   ],
+   "description": "VR-WakerHD is a VR port of The Legend of Zelda The Wind Waker HD with first-person view and motion controls.",
+   "artwork": "https://raw.githubusercontent.com/VR-WakerHD/VR-WakerHD/0c232c8bf7e0e46020156885a4401cce3d64087e/android/icon/app_icon_1024.png",
+   "version": "v0.7.0",
+   "released": 1795903239000,
+   "repository": "VR-WakerHD/VR-WakerHD",
+   "provider": "github",
+   "releasesUrl": "https://github.com/VR-WakerHD/VR-WakerHD/releases/latest",
+   "apkName": "VR-WakerHD-Quest3-0.7.0.apk",
+   "apkUrl": "https://github.com/VR-WakerHD/VR-WakerHD/releases/download/v0.7.0/VR-WakerHD-Quest3-0.7.0.apk",
+   "sha256": "607de9b14562130a2e4d243cbfcdd7ff6e5c04afb7bc2abed5ed9c9db2f816c3",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "the-legend-of-zelda-the-wind-waker-hd-vr-wakerhd-2",
+   "name": "The Legend of Zelda: The Wind Waker HD",
+   "type": "port",
+   "consoles": [
+    "wiiu"
+   ],
+   "games": [
+    "The Legend of Zelda: The Wind Waker HD"
+   ],
+   "description": "VR-WakerHD is a VR port of The Legend of Zelda The Wind Waker HD for PC and Android with first-person view and motion controls.",
+   "artwork": "https://raw.githubusercontent.com/VR-WakerHD/VR-WakerHD/4de439a847441e82979f6804b31dbe0e735eca7e/android/icon/app_icon_1024.png",
+   "version": "v0.7.0",
+   "released": 1795903239000,
+   "repository": "VR-WakerHD/VR-WakerHD",
+   "provider": "github",
+   "releasesUrl": "https://github.com/VR-WakerHD/VR-WakerHD/releases/latest",
+   "apkName": "VR-WakerHD-Quest3-0.7.0.apk",
+   "apkUrl": "https://github.com/VR-WakerHD/VR-WakerHD/releases/download/v0.7.0/VR-WakerHD-Quest3-0.7.0.apk",
+   "sha256": "607de9b14562130a2e4d243cbfcdd7ff6e5c04afb7bc2abed5ed9c9db2f816c3",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "the-legend-of-zelda-the-wind-waker-hd-windwakerhd-android-plus",
    "name": "The Legend of Zelda: The Wind Waker HD",
    "type": "port",
@@ -10300,7 +11913,7 @@
    "apkUrl": "https://github.com/Nycolazs/WindWakerHD-Android-Plus/releases/download/v1.14/WindWakerHD-Android-Plus-v1.14.apk",
    "sha256": "d4207cf6ae91b4e7cece05456decf957f44ae9d9c93924a50384516f25b6781b",
    "verified": true,
-   "recommended": 4,
+   "recommended": 5,
    "issues": 0,
    "broken": 0
   },
@@ -10352,7 +11965,7 @@
    "verified": true,
    "recommended": 31,
    "issues": 4,
-   "broken": 1
+   "broken": 2
   },
   {
    "slug": "thelegendofzeldatwilightprincess-dusklight",
@@ -10375,8 +11988,8 @@
    "apkUrl": "https://github.com/TwilitRealm/dusklight/releases/download/v2.0.3/Dusklight-v2.0.3-android-arm64.apk",
    "sha256": "44aa6ed4717fb0fc6094b62c45e4ddcc8b26ce6ecd9bbca11e97d837cf56fad6",
    "verified": true,
-   "recommended": 87,
-   "issues": 1,
+   "recommended": 88,
+   "issues": 2,
    "broken": 0
   },
   {
@@ -10525,6 +12138,31 @@
    "sha256": null,
    "verified": true,
    "recommended": 1,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "the-simpsons-game-the-simpsons-game-android-evolved",
+   "name": "The Simpsons Game",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "The Simpsons Game"
+   ],
+   "description": "The Simpsons Game \u2014 Android Evolved is an experimental Android port of The Simpsons Game using recompiled Xbox 360 code with Vulkan and SDL3.",
+   "artwork": "https://raw.githubusercontent.com/codepdbh/the-simpsons-game-android/a90b8e16ee4ee6d521b0ad3e320c420984b833b3/app/src/main/res/drawable-nodpi/icon_art.png",
+   "version": "v0.3.0-experimental",
+   "released": 1791559136000,
+   "repository": "codepdbh/the-simpsons-game-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/codepdbh/the-simpsons-game-android/releases/latest",
+   "apkName": "the-simpsons-game-android-v0.3.0-experimental.apk",
+   "apkUrl": "https://github.com/codepdbh/the-simpsons-game-android/releases/download/v0.3.0-experimental/the-simpsons-game-android-v0.3.0-experimental.apk",
+   "sha256": "f3f073e84ce4fc946c8de6aeab5480481e8bc1b000776fb7e41cd1c0e448145a",
+   "verified": true,
+   "recommended": 0,
    "issues": 0,
    "broken": 0
   },
@@ -10784,7 +12422,7 @@
     "pc"
    ],
    "games": [
-    "Tomb Raider 1"
+    "Tomb Raider I"
    ],
    "description": "OpenLara is a classic Tomb Raider open-source engine for Windows, macOS, Android, and iOS.",
    "artwork": "https://raw.githubusercontent.com/XProger/OpenLara/3b268ca4bf986c380f44a26ffd9218bf6d376249/src/platform/osx/Assets.xcassets/AppIcon.appiconset/icon256x256.png",
@@ -10796,6 +12434,56 @@
    "apkName": null,
    "apkUrl": null,
    "sha256": null,
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "tomba-2-the-evil-swine-return-tomba2recompds",
+   "name": "Tomba! 2 \u2014 The Evil Swine Return",
+   "type": "port",
+   "consoles": [
+    "ps1"
+   ],
+   "games": [
+    "Tomba! 2 - The Evil Swine Return"
+   ],
+   "description": "Tomba2RecompDS is a native Android port of Tomba! 2 The Evil Swine Return with native widescreen and optional 60 FPS frame interpolation.",
+   "artwork": "https://cdn2.steamgriddb.com/icon/e9f38ccc1ba8329bfa989c468a75a6b0.png",
+   "version": "v0.1.0",
+   "released": 1789175239000,
+   "repository": "igawa6/Tomba2RecompDS",
+   "provider": "github",
+   "releasesUrl": "https://github.com/igawa6/Tomba2RecompDS/releases/latest",
+   "apkName": "Tomba2RecompDS-v0.1.0-arm64-v8a.apk",
+   "apkUrl": "https://github.com/igawa6/Tomba2RecompDS/releases/download/v0.1.0/Tomba2RecompDS-v0.1.0-arm64-v8a.apk",
+   "sha256": "a28ea67f2f19821952008f456e0927e979f41323370fddd70279a1a76bf72d79",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "tony-hawk-s-pro-skater-2-thps-2x-recompiled-linux-handheld-and-android-ports",
+   "name": "Tony Hawk's Pro Skater 2",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Tony Hawk's Pro Skater 2"
+   ],
+   "description": "THPS 2X Recompiled is a port of Tony Hawk's Pro Skater 2 for Android and Linux handhelds with an OpenGL ES renderer.",
+   "artwork": "https://cdn2.steamgriddb.com/icon/57c9ef2f4e876118d079fb7f3b5c53ce.png",
+   "version": "v1.0.0-android-rotate",
+   "released": 1794693071000,
+   "repository": "GASQBDUV/thps2x-handheld-ports",
+   "provider": "github",
+   "releasesUrl": "https://github.com/GASQBDUV/thps2x-handheld-ports/releases/latest",
+   "apkName": "thps2x-rg-rotate-android-v1.0.0.apk",
+   "apkUrl": "https://github.com/GASQBDUV/thps2x-handheld-ports/releases/download/v1.0.0-android-rotate/thps2x-rg-rotate-android-v1.0.0.apk",
+   "sha256": "8d4be99cab8f7473c36b026727267239dd0ee7707dd2ed664bb7f2cf16387cd6",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -10963,14 +12651,14 @@
    ],
    "description": "Ultima V is a TypeScript engine for the 1988 MS-DOS game Ultima V: Warriors of Destiny, playable in the browser and on desktop and mobile platforms.",
    "artwork": "https://raw.githubusercontent.com/synthwave-pixel/ultima5/d30896f8f09abec4f0d7063febba1427aa0cf3de/desktop/build/icon.png",
-   "version": "v1.1.249",
-   "released": 1795937471000,
+   "version": "v1.1.250",
+   "released": 1796024707000,
    "repository": "synthwave-pixel/ultima5",
    "provider": "github",
    "releasesUrl": "https://github.com/synthwave-pixel/ultima5/releases/latest",
-   "apkName": "Ultima-V-1.1.246-android.apk",
-   "apkUrl": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.246/Ultima-V-1.1.246-android.apk",
-   "sha256": "e630e9a2185a8bf4575407aa58ebfce3418e8e097f14f373dc5e473b2dac14e4",
+   "apkName": "Ultima-V-1.1.247-android.apk",
+   "apkUrl": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.247/Ultima-V-1.1.247-android.apk",
+   "sha256": "16b4e566980edb2e19cdc9d06e38016dc4a76d8491ca1d002b3c410b42b7d181",
    "verified": true,
    "recommended": 1,
    "issues": 0,
@@ -11062,14 +12750,14 @@
    "games": [],
    "description": "Unciv is an open source remake of Civ V for Android and Desktop with a focus on moddability.",
    "artwork": "https://raw.githubusercontent.com/yairm210/Unciv/fc2fc048a68156167ab0cb12f7ec8776471c4d0f/extraImages/Icons/Unciv.ico",
-   "version": "5.0.3",
-   "released": 1795519353000,
+   "version": "5.0.4",
+   "released": 1796043264000,
    "repository": "yairm210/Unciv",
    "provider": "github",
    "releasesUrl": "https://github.com/yairm210/Unciv/releases/latest",
    "apkName": "Unciv-signed.apk",
-   "apkUrl": "https://github.com/yairm210/Unciv/releases/download/5.0.2/Unciv-signed.apk",
-   "sha256": "2df3292d7e0c69c1d2186278187c513d4e22df27a02b1b3f7817090de7e99a27",
+   "apkUrl": "https://github.com/yairm210/Unciv/releases/download/5.0.3/Unciv-signed.apk",
+   "sha256": "4fa5802ca77f0ffef8c918ff8860b60e5bf31dacae44e260166262496308e040",
    "verified": true,
    "recommended": 0,
    "issues": 0,
@@ -11148,7 +12836,7 @@
    "verified": true,
    "recommended": 0,
    "issues": 0,
-   "broken": 0
+   "broken": 1
   },
   {
    "slug": "wario-land-super-mario-land-3-bigodao",
@@ -11198,6 +12886,31 @@
    "sha256": "23797a4a437736e1f46125e87418ec8beb40b2703a3c74287ba1139988c8a8cc",
    "verified": true,
    "recommended": 2,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "wave-race-64-waverace64recompforandroid",
+   "name": "Wave Race 64",
+   "type": "port",
+   "consoles": [
+    "n64"
+   ],
+   "games": [
+    "Wave Race 64"
+   ],
+   "description": "WaveRace64RecompForAndroid is an Android port of Wave Race 64 built on the public recompilation project.",
+   "artwork": "https://cdn2.steamgriddb.com/grid/427c739736855e6a017cbb0d316e7de8.png",
+   "version": "v0.1.0-alpha.1",
+   "released": 1789909933000,
+   "repository": "HLLArtyParty/WaveRace64RecompForAndroid",
+   "provider": "github",
+   "releasesUrl": "https://github.com/HLLArtyParty/WaveRace64RecompForAndroid/releases/latest",
+   "apkName": "WaveRace64Recomp-Android-v0.1.0-alpha.1-arm64.apk",
+   "apkUrl": "https://github.com/HLLArtyParty/WaveRace64RecompForAndroid/releases/download/v0.1.0-alpha.1/WaveRace64Recomp-Android-v0.1.0-alpha.1-arm64.apk",
+   "sha256": "d725d6364486faeb9a75b7330d9ebd4b8f0b3ca7aad6f2c83ff4b5d916b7138b",
+   "verified": true,
+   "recommended": 0,
    "issues": 0,
    "broken": 0
   },
@@ -11352,6 +13065,82 @@
    "broken": 0
   },
   {
+   "slug": "wwe-12-wwe-12-pc",
+   "name": "WWE '12",
+   "type": "port",
+   "consoles": [
+    "x360"
+   ],
+   "games": [
+    "WWE '12"
+   ],
+   "description": "WWE '12 PC is a native Windows and Android port of WWE '12 from Xbox 360 with a Vulkan renderer and faster loading.",
+   "artwork": "https://raw.githubusercontent.com/iMrBurn/wwe12-pc/8674d72dd411563332d0eae64763d3302259dee1/port/res/wwe12.ico",
+   "version": "v1.5.0",
+   "released": 1795272344000,
+   "repository": "iMrBurn/wwe12-pc",
+   "provider": "github",
+   "releasesUrl": "https://github.com/iMrBurn/wwe12-pc/releases/latest",
+   "apkName": "WWE12-PC-Android-v1.5.0.apk",
+   "apkUrl": "https://github.com/iMrBurn/wwe12-pc/releases/download/v1.5.0/WWE12-PC-Android-v1.5.0.apk",
+   "sha256": "2c8433696ffdf9eb57bb7969fed85c8e79d40d546cd4874437314673104e819e",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "wwe-13-wwe-13-recomp-for-android",
+   "name": "WWE '13",
+   "type": "port",
+   "consoles": [
+    "x360",
+    "mobile"
+   ],
+   "games": [
+    "WWE '13"
+   ],
+   "description": "WWE '13 Recomp for Android is a port of WWE '13 for Android that runs at 60 FPS and supports custom entrance music.",
+   "artwork": "https://cdn2.steamgriddb.com/icon/ca8e30aa56a845bf30406df6516b99b6.png",
+   "version": "v1.0.6",
+   "released": 1795641750000,
+   "repository": "dzepdzep/wwe13-recomp-android",
+   "provider": "github",
+   "releasesUrl": "https://github.com/dzepdzep/wwe13-recomp-android/releases/latest",
+   "apkName": "wwe13-recomp-android-v1.0.6.apk",
+   "apkUrl": "https://github.com/dzepdzep/wwe13-recomp-android/releases/download/v1.0.6/wwe13-recomp-android-v1.0.6.apk",
+   "sha256": "cb9fd24025db81d686ef3e1ae1ade899d29c6ecae6d4c90a3894ea192e2bae89",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
+   "slug": "wwe-2k14-wwe-2k14-native-pc-recompilation",
+   "name": "WWE 2K14",
+   "type": "port",
+   "consoles": [
+    "x360"
+   ],
+   "games": [
+    "WWE 2K14"
+   ],
+   "description": "WWE 2K14: Native PC Recompilation is a Windows port of WWE 2K14 for Xbox 360 that supports higher resolutions and frame rates.",
+   "artwork": "https://raw.githubusercontent.com/Jarrodfeng/wwe2k14-recomp/21b14b97f3445c3069cd4bf525e05b4996cee157/game_logo.ico",
+   "version": "android-v0.4.8",
+   "released": 1795946055000,
+   "repository": "Jarrodfeng/wwe2k14-recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/Jarrodfeng/wwe2k14-recomp/releases/latest",
+   "apkName": null,
+   "apkUrl": null,
+   "sha256": null,
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "wwe-smackdown-vs-raw-2011-wwe-svr2011-pc",
    "name": "WWE SmackDown vs. Raw 2011",
    "type": "port",
@@ -11402,6 +13191,31 @@
    "broken": 0
   },
   {
+   "slug": "xenoblade-chronicles-3-xenoblade3-recomp",
+   "name": "Xenoblade Chronicles 3",
+   "type": "port",
+   "consoles": [
+    "mobile"
+   ],
+   "games": [
+    "Xenoblade Chronicles 3"
+   ],
+   "description": "Xenoblade Chronicles 3 port is a native Android port of Xenoblade Chronicles 3 for Retroid Pocket 5 and Flip 2, running the game's own ARM64 code directly.",
+   "artwork": "https://raw.githubusercontent.com/IamWilmar/xenoblade3-recomp/ed6ea1ceff8ee83274b0c93ed848e4e3ab1b69b7/docs/icon.png",
+   "version": "v0.4.0",
+   "released": 1795056300000,
+   "repository": "IamWilmar/xenoblade3-recomp",
+   "provider": "github",
+   "releasesUrl": "https://github.com/IamWilmar/xenoblade3-recomp/releases/latest",
+   "apkName": "xenoblade3port-v0.4.0.apk",
+   "apkUrl": "https://github.com/IamWilmar/xenoblade3-recomp/releases/download/v0.4.0/xenoblade3port-v0.4.0.apk",
+   "sha256": "23bd3cdc83f844631f57344333bea3e2b1f200210e11733e6662315727aa704f",
+   "verified": true,
+   "recommended": 0,
+   "issues": 0,
+   "broken": 0
+  },
+  {
    "slug": "xenogears-xenogears-pc-port",
    "name": "Xenogears",
    "type": "port",
@@ -11413,8 +13227,8 @@
    ],
    "description": "Xenogears PC port is a native PC port of Xenogears for Windows, Linux, and Android with optional display, gameplay, and presentation extras.",
    "artwork": "https://raw.githubusercontent.com/EtherAura/xenogears-pc/325b81fd5dc838337bb9370b0a877c6a93b6a36f/port/cmake/xenogears.ico",
-   "version": "v2026.11.34",
-   "released": 1795919613000,
+   "version": "v2026.11.39",
+   "released": 1796010963000,
    "repository": "EtherAura/xenogears-pc",
    "provider": "github",
    "releasesUrl": "https://github.com/EtherAura/xenogears-pc/releases/latest",
