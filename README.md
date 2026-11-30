@@ -45,7 +45,7 @@ The home screen with your own wallpaper and the dock along the bottom: your favo
 ## Things you really should know
 - This assumes you are using ES-DE (EmulationStations) ROM folders naming - folder named ROMs on your internal storage or SD card, with the ES-DE system folders inside (see here: https://github.com/JoeysRetroHandhelds/joeys-rom-folders)
 - For RetroArch to work, you must have a RetroArch folder on your internal storage, and saves/states inside
-- Quit a RetroArch game in RetroArch's menu before starting another one. If a game is still open in RetroArch, even in the background, RetroArch may crash when JoeyOS starts the next one. JoeyOS asks **Is RetroArch still open?** when you start a RetroArch game after another one
+- Quit a RetroArch game in RetroArch's menu before starting another one. If a game is still open in RetroArch, even in the background, RetroArch may crash when JoeyOS starts the next one. The Club tab on the second screen asks **Is RetroArch still open?** when you start a RetroArch game from it after another one
 - For PPSSPP to work, you must have a folder called PPSSPP exactly on your internal storage or SD card
 - For MelonDualDS to work, you must have a folder called MelonDS or MelonDualDS exactly on your internal storage or SD card
 - For Dolphin to work, your device must be able to access Android/data storage
