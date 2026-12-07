@@ -8,7 +8,7 @@
 # against a newer MAME, then drop the result back into jniLibs.
 #
 # Provenance of the shipped binary:
-#   MAME commit : cfc4760a3be9c5a79846b19b6a573cb38459fa7e (2026-10-03)
+#   MAME commit : 0cc217af4e847c18814b3406457efba28f8fd6c9 (2026-12-01)
 #   NDK         : 27.3.13750724 (clang 18, target aarch64-linux-android21)
 #   Result      : ELF64 AArch64 PIE, deps libc/libm/libdl only (libc++ static),
 #                 subcommands include createcd and createdvd.
@@ -30,8 +30,8 @@ if [ ! -d mame ]; then
   git sparse-checkout init --cone
   git sparse-checkout set src/tools src/lib/util src/osd \
     3rdparty/zlib 3rdparty/flac 3rdparty/lzma 3rdparty/utf8proc 3rdparty/zstd
-  git fetch --depth 1 origin cfc4760a3be9c5a79846b19b6a573cb38459fa7e
-  git checkout cfc4760a3be9c5a79846b19b6a573cb38459fa7e
+  git fetch --depth 1 origin 0cc217af4e847c18814b3406457efba28f8fd6c9
+  git checkout 0cc217af4e847c18814b3406457efba28f8fd6c9
 else
   cd mame
 fi
@@ -60,7 +60,7 @@ build_abi() {
 
   # MAME util (C++), minus the archive/xml/crypto pieces chdman does not use.
   for f in src/lib/util/*.cpp; do
-    case "$f" in *unzip.cpp|*un7z.cpp|*aes256cbc.cpp|*nanosvg.cpp|*zippath.cpp|*xmlfile.cpp) continue;; esac
+    case "$f" in *unzip.cpp|*un7z.cpp|*aes[0-9]*.cpp|*openh264dec.cpp|*nanosvg.cpp|*zippath.cpp|*xmlfile.cpp) continue;; esac
     cxx "$f"
   done
 

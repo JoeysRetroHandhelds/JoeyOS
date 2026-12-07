@@ -118,6 +118,8 @@ JoeyOS checks GitHub for a new version when it starts and every 15 minutes after
 - **Account** (top right): **Count achievements** (Both, Hardcore or Casual), **Hide achievement spoilers**, refresh and log out
 - **Count achievements** decides which unlocks count everywhere: on both screens, in the panel, in Currently playing, awards, points and each game's list. With Hardcore, casual unlocks show as locked (you can still earn them in hardcore), and the other way round with Casual. Changing it in one place changes it everywhere
 - If you're offline, you still see your achievements from last time
+- **Offline achievements from RAOfflineProxy** (shows when RAOfflineProxy is installed): turn it on and allow it. Then, while you play offline through RAOfflineProxy, Now playing still shows your game, and unlocks waiting to upload are marked as waiting. They turn into normal unlocks once the proxy uploads them
+- Turning it on also looks through the games in your ROMs folders, finds the ones RetroAchievements has achievements for, and saves their achievement lists, so each game's page opens offline too. Games with a saved list show **Offline ready**. It runs again once a day for new games, and only while JoeyOS is on screen, so it never slows down a game
 
 ### Settings → Tools
 The tools never change your original games, and only remove them if you choose to when compressing.
