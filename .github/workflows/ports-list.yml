@@ -1,6 +1,7 @@
 # Keeps the app's Android ports list current (tools/build_ports.py), publishing it to this repo's
 # `data` branch. Players' apps read that copy, so only this job talks to Quiver. Only apps whose
-# version changed since the last list are asked about.
+# version changed since the last list are asked about. tools/ports_ra.py then marks the ports
+# with RetroAchievements (only ports whose APK changed are checked again).
 name: Ports list
 
 on:
@@ -11,6 +12,8 @@ on:
     branches: [master]
     paths:
       - "tools/build_ports.py"
+      - "tools/ports_ra.py"
+      - "tools/ports-ra.txt"
       - ".github/workflows/ports-list.yml"
 
 permissions:
@@ -23,6 +26,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 240
     env:
       GH_TOKEN: ${{ github.token }}
     steps:
@@ -35,6 +39,8 @@ jobs:
           remote="https://github.com/${GITHUB_REPOSITORY}.git"
           git -c http.extraheader="$auth" clone --quiet --depth 1 --branch data "$remote" current
           python3 tools/build_ports.py current/ports/android.json
+          # A failed check mustn't hold back the list itself.
+          python3 tools/ports_ra.py current/ports/android.json current/ports/ra-cache.json || echo "::warning::RetroAchievements check failed"
           cd current
           git add ports
           if git diff --cached --quiet; then

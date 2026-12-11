@@ -1,0 +1,4 @@
+# RetroAchievements for ports, set by hand where tools/ports_ra.py gets it wrong.
+# One repository per line: owner/repo yes   or   owner/repo no
+# Example:
+# someone/some-recomp yes   # RetroAchievements in a downloaded file the check can't see
