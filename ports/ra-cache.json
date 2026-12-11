@@ -605,6 +605,12 @@
   "why": "source: no RetroAchievements code",
   "checked": "2026-12-11"
  },
+ "cheviman/sunset-port": {
+  "key": "v:v1.0.3",
+  "ra": false,
+  "why": "source: no RetroAchievements code",
+  "checked": "2026-12-11"
+ },
  "cheviman/tmnt-port": {
   "key": "v:v1.1.3",
   "ra": false,
@@ -2232,7 +2238,7 @@
   "checked": "2026-12-11"
  },
  "linkzenic/shipwright-ports": {
-  "key": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.1-ports.2/soh_release_v9.3.1-android.4.apk",
+  "key": "https://github.com/linkzenic/Shipwright-Ports/releases/download/v9.3.2-ports.1/Ship-of-Harkinian-9.3.2-ports.1-Android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (40 of 58 MB read)",
   "checked": "2026-12-11"
@@ -3581,6 +3587,12 @@
   "why": "APK: no RetroAchievements code in its code files (30 of 77 MB read)",
   "checked": "2026-12-11"
  },
+ "stevenmxz/winlator-ludashi": {
+  "key": "https://github.com/StevenMXZ/Winlator-Ludashi/releases/download/v5-0-h/bionic-ludashi.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (80 of 565 MB read)",
+  "checked": "2026-12-11"
+ },
  "summers-aaron/halo-3": {
   "key": "https://github.com/summers-aaron/halo-3/releases/download/v0.11.2/Halo3-Android-arm64.apk",
   "ra": false,
@@ -4041,6 +4053,12 @@
   "key": "https://git.eden-emu.dev/Wick3dPhant0m/BananaNative/releases/download/v0.3.54/banana-native-v0.3.54.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (76 of 100 MB read)",
+  "checked": "2026-12-11"
+ },
+ "williehwc/wonderdroid-x": {
+  "key": "https://github.com/williehwc/wonderdroid-x/releases/download/v5.5/70.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (11 of 28 MB read)",
   "checked": "2026-12-11"
  },
  "witherblitz/nsmb-wii-recompilation": {
