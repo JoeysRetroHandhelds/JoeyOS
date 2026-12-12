@@ -104,6 +104,7 @@ JoeyOS checks GitHub for a new version when it starts and every 15 minutes after
 - Set the dock title size
 - Choose a default wallpaper or upload your own
 - **Play Retro Games Club**: Off (the default), on the Dock, on the Bottom screen, or Both. See below
+- **Ports in the dock**: a Ports icon that shows once you've installed a port. Press **A** for the Ports screen, **Y** for your installed ports
 - **Panel over games** (single-screen handhelds): see below
 
 ### Settings → Emulators
@@ -129,7 +130,9 @@ The tools never change your original games, and only remove them if you choose t
 - **Compress ROMs**: zips cartridge games and converts discs to CHD, GameCube/Wii to RVZ, 3DS to ZCCI and full Xbox disc images to XISO (games already in XISO are left alone). Can be undone
 - **RetroAchievements romhacks**: finds hacks and translations with achievements for the games you own, and creates the patched game for you. Only the versions RetroAchievements gives achievements for are listed. **Search** finds a game or a hack by name. For a game with a patch per disk, **Patch all disks** does them in one go
 - **ScreenScraper account** (optional): game manuals download from ScreenScraper without an account. Sign in with your own (free at screenscraper.fr) for a higher daily limit, and for when ScreenScraper is only open to its members. It's checked with ScreenScraper before it's saved, kept encrypted, and never backed up
-- **Android ports**: finds Android ports of games, with Search and a Games I own filter. Installs one in a click, or opens its release page if it has no APK. Emulators aren't listed here (set those up in **Settings → Emulators**). List based on the Quiver Launcher catalog
+- **Android ports**: finds Android ports, recompilations and decompilations of games, with Search and three views: **Games I own**, **Installed** and **All**. Installs one in a click, or opens its release page if it has no APK. On an installed port, **A** offers Play, Update (when there's a newer release) and Uninstall. Emulators aren't listed here (set those up in **Settings → Emulators**). The list comes from the Quiver Launcher, Recompa and Decomp Buddy catalogs and is updated daily
+  - **Achievements: RetroAchievements** shows only ports with RetroAchievements built in. Each port shows the game's set and how many you've earned. Ports use the original game's set, in casual mode only, and each port signs in to RetroAchievements in its own settings
+  - A port with RetroAchievements opens like a game: the second screen shows Now playing with its achievements once you're signed in inside the port
 - **Check for updates** and **Share log** (send this to me if something goes wrong). Share log makes a zip file you can save with Files or attach to an email or a Discord message. The log is also saved in **Internal storage › JoeyOS**
 
 ---
