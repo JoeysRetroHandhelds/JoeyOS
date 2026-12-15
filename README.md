@@ -14,33 +14,41 @@ This was created for my personal use, and while it may work for a lot of people'
 
 ![The JoeyOS home screen: wallpaper, clock and the dock of emulators](https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/home.jpg)
 
-The home screen with your own wallpaper and the dock along the bottom: your favourite game first, then Recently Played, then your emulators and apps. Above the dock is the selected icon's most recently played game (here, Pokémon Gold in RetroArch).
+The home screen with your own wallpaper and the dock along the bottom: your favourite game first, then Recently Played, the Play Retro Games Club, then your emulators and apps. Above the dock is the selected icon's most recently played game (here, Ocarina of Time in Joey64).
+
+<table>
+<tr>
+<td width="50%" align="center"><b>App Drawer</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/app-drawer.jpg" width="100%" alt="The App Drawer: every app, with search at the top"></td>
+<td width="50%" align="center"><b>Settings</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/settings.jpg" width="100%" alt="Settings, Appearance tab: wallpaper, dock icon size and dock order"></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>RetroAchievements</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/retroachievements.jpg" width="100%" alt="The RetroAchievements tab: your totals, what you are playing and recent awards"></td>
+<td width="50%" align="center"><b>Tools</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/tools.jpg" width="100%" alt="Tools: BIOS check, ROM patching, playlists, compression and RetroAchievements romhacks"></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Android ports</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/ports.jpg" width="100%" alt="Android ports: ports of games you own, with RetroAchievements"></td>
+<td width="50%" align="center"><b>Play Retro Games Club</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/club.jpg" width="100%" alt="The Play Retro Games Club popup: Game of the Week, Game of the Month, Romhack of the Month and Game of the Season"></td>
+</tr>
+</table>
 
 **Second screen** (on dual-screen handhelds like the AYN Thor):
 
 <table>
 <tr>
 <td width="50%" align="center"><b>Apps</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/second-screen-apps.jpg" width="100%" alt="Apps: your apps on the second screen"></td>
-<td width="50%" align="center"><b>Achievements</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/achievements.jpg" width="100%" alt="Achievements: your RetroAchievements stats and currently playing"></td>
+<td width="50%" align="center"><b>Achievements</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/achievements.jpg" width="100%" alt="Achievements: your RetroAchievements stats and what you are playing"></td>
 </tr>
 <tr>
-<td width="50%" align="center"><b>Now playing</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/now-playing.jpg" width="100%" alt="Now playing: the game's achievements, progress and time to beat"></td>
-<td width="50%" align="center"><b>Guide</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/guide.jpg" width="100%" alt="Guide: a walkthrough beside the game"></td>
+<td width="50%" align="center"><b>Now playing</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/now-playing.jpg" width="100%" alt="Now playing: achievements, subsets, progress and time to beat"></td>
+<td width="50%" align="center"><b>Guide</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/guide.jpg" width="100%" alt="Guide: the guide you are reading, the manual, your video and everything saved for the game"></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Club</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/club-second-screen.jpg" width="100%" alt="The Club tab: each game with its rating, time to beat and how many beat it"></td>
+<td width="50%" align="center"><b>Manual</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/manual.jpg" width="100%" alt="A game manual, open on its map page"></td>
 </tr>
 </table>
 
-**Play Retro Games Club** (if you turn it on):
-
-<table>
-<tr>
-<td width="60%" align="center"><b>Club on the dock</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/club.jpg" width="100%" alt="The Play Retro Games Club popup: Game of the Week, Game of the Month, Romhack of the Month and Game of the Season"></td>
-<td width="40%" align="center"><b>Club on the second screen</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/club-second-screen.jpg" width="100%" alt="The second screen's Club tab: each game with its rating, time to beat and description"></td>
-</tr>
-</table>
-
-**Settings › Tools:**
-
-![Tools: BIOS check, ROM patching, playlists, compression and RetroAchievements romhacks](https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/tools.jpg)
+More pictures of the Guide are [below](#guides).
 
 ## Things you really should know
 - This assumes you are using ES-DE (EmulationStations) ROM folders naming - folder named ROMs on your internal storage or SD card, with the ES-DE system folders inside (see here: https://github.com/JoeysRetroHandhelds/joeys-rom-folders)
@@ -103,7 +111,7 @@ JoeyOS checks GitHub for a new version when it starts and every 15 minutes after
 - Set a dock background
 - Set the dock title size
 - Choose a default wallpaper or upload your own
-- **Play Retro Games Club**: Off (the default), on the Dock, on the Bottom screen, or Both. See below
+- **Play Retro Games Club**: Off (the default), on the Dock, on the Bottom screen (the Panel on single-screen handhelds), or Both. See below
 - **Ports in the dock**: a Ports icon that shows once you've installed a port. Press **A** for the Ports screen, **Y** for your installed ports
 - **Panel over games** (single-screen handhelds): see below
 
@@ -113,14 +121,15 @@ JoeyOS checks GitHub for a new version when it starts and every 15 minutes after
 - **Search** at the top: type a console or an emulator and the list narrows as you type
 - RetroArch games only load if the chosen core is actually installed in RetroArch
 
-### Settings → Achievements
+### Settings → RetroAchievements
 - Log in with your RetroAchievements account: enter your username and API key, then press **Connect**
 - Once you're in, it's the same Achievements page as the second screen's (see below): your points, what you're playing, recent awards, "Almost there", awards by year, your fastest beats and a search of every game. Press A on any game for its achievements
 - **Account** (top right): **Count achievements** (Both, Hardcore or Casual), **Hide achievement spoilers**, refresh and log out
 - **Count achievements** decides which unlocks count everywhere: on both screens, in the panel, in Currently playing, awards, points and each game's list. With Hardcore, casual unlocks show as locked (you can still earn them in hardcore), and the other way round with Casual. Changing it in one place changes it everywhere
 - If you're offline, you still see your achievements from last time
 - **Offline achievements from RAOfflineProxy** (shows when RAOfflineProxy is installed): turn it on and allow it. Then, while you play offline through RAOfflineProxy, Now playing still shows your game, and unlocks waiting to upload are marked as waiting. They turn into normal unlocks once the proxy uploads them
-- Turning it on also looks through the games in your ROMs folders, finds the ones RetroAchievements has achievements for, and saves their achievement lists, so each game's page opens offline too. Games with a saved list show **Offline ready**. It runs again once a day for new games, and only while JoeyOS is on screen, so it never slows down a game
+- JoeyOS asks for it once by itself when it sees RAOfflineProxy installed and you're logged in, so you don't have to find the switch
+- Turning it on also looks through the games in your ROMs folders, finds the ones RetroAchievements has achievements for, and saves their achievement lists, so each game's page opens offline too. Games with a saved list show **Offline ready**. It runs again once a day for new games, and only while JoeyOS is on screen, so it never slows down a game. A saved list is only downloaded again when RetroAchievements changes that game's set (new achievements or a revision), so the daily check takes seconds
 
 ### Settings → Tools
 The tools never change your original games, and only remove them if you choose to when compressing.
@@ -149,9 +158,18 @@ In **Settings › Tools › Google backup**, sign in with Google and JoeyOS keep
 
 ## Panel over games (single-screen handhelds)
 
+<table>
+<tr>
+<td width="50%" align="center"><b>Now playing</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/panel.jpg" width="100%" alt="The panel over a game: Now playing for Jeanne D&#39;Arc slid in from the left, the game still showing beside it"></td>
+<td width="50%" align="center"><b>Guide</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/panel-guide.jpg" width="100%" alt="The panel over Captain Toad: Treasure Tracker with its walkthrough open"></td>
+</tr>
+</table>
+
 On a handheld with one screen, JoeyOS can show the second screen's pages over the game you're playing: your achievements, the game's guide and its info, without leaving the game. During a game started from JoeyOS, swipe in from the left edge to open it, and press B (or tap beside it) to close it. Your controller works in it, and in a guide the D-pad, L2 / R2 and the sticks scroll.
 
-It's off until you choose it. JoeyOS offers it during first-time setup (or once on the home screen if you already had JoeyOS), and it's in **Settings → Appearance → Panel over games**. It needs **JoeyOS screens** switched on in Android's Accessibility settings: JoeyOS takes you there. Android will warn that it can see and control the screen. JoeyOS uses it only to draw the panel and notice a keyboard opening: it reads nothing on screen, types nothing and never sees your buttons.
+It has the same tabs as the second screen: Apps, Achievements and Now playing (when you're logged in to RetroAchievements), Club (if you turn it on for the Panel), Settings and Guide. Its own Settings tab has its choices, including whether a guide's bars hide until you tap the page.
+
+It's off until you choose it. JoeyOS offers it during first-time setup (or once on the home screen if you already had JoeyOS), and it's in **Settings → Appearance → Panel over games**. It needs **JoeyOS screens** switched on in Android's Accessibility settings: JoeyOS takes you there. Android will warn that it can see and control the screen. JoeyOS uses it only to draw the panel and notice which app is in front: it reads nothing on screen, types nothing and never sees your buttons.
 
 **Android says "App was denied access"?** On Android 13 and newer, an app installed from a downloaded APK has to be allowed first. Open JoeyOS's App info (JoeyOS offers a button), tap **⋮** in the top right, then **Allow restricted settings**, and switch on JoeyOS screens again.
 
@@ -159,7 +177,7 @@ The panel only works in games started from JoeyOS, so other apps keep their left
 
 ## Play Retro Games Club
 
-The games the Play Retro Games Club community is playing right now: Game of the Week, Game of the Month, Romhack of the Month, Game of the Season and any special event. It's off until you turn it on in **Settings → Appearance → Play Retro Games Club**: on the Dock, on the Bottom screen (dual-screen handhelds), or Both.
+The games the Play Retro Games Club community is playing right now: Game of the Week, Game of the Month, Romhack of the Month, Game of the Season and any special event. It's off until you turn it on in **Settings → Appearance → Play Retro Games Club**: on the Dock, on the Bottom screen (dual-screen handhelds) or in the Panel over games (single-screen handhelds), or Both.
 
 - **On the dock**: a club icon after Recently Played. Press **A** for the list. A game you have shows its console in blue and **A** starts it with your emulator for that console. One you don't have is greyed out and says why (not in your games, or no emulator for it)
 - **Romhack of the Month**: if you don't have the hack yet but you do have the game it's built on, **A** takes you to the RetroAchievements romhack tool to make it. Once you've made it, **A** plays it
@@ -180,9 +198,9 @@ Tabs:
 - **Achievements** (when logged in to RetroAchievements): your points, what you're playing, recent awards, "Almost there", awards by year, your Want to Play list, your fastest beats (your time to beat each game next to how long most players take), and a search of every game on RetroAchievements. Tap any game for its achievements, or a total (beaten this year, beaten all-time, completed) for its list
 - **Now playing** (while a game runs): the achievements of the game RetroAchievements sees you playing, with its live status, session and play time, how long most players take to beat it (and your own time once you have), a Show button (all, locked, earned, missable, to beat, leaderboards) and a Sort button (including Rarest), an "Unlocked!" banner, and tips from each achievement's comments. Under the live status are your last few status lines. **Leaderboards** shows your rank and score beside the top score. **Hunt this** on an achievement pins it to the top of the list with a tip (up to 3), and it unpins once you earn it. Each achievement shows how far into the game it's usually earned, and a RARE tag when fewer than 5% of players have it. Tap the game's icon for its box art, title screen and a screenshot, and how many players have beaten it. A game with subsets (extra achievement sets) has a **Subsets** row: pick one to see its achievements, and **Main game** or **B** to go back. An unlock in any of its sets gets the "Unlocked!" banner
 - **Guide** (while a game runs): see below
-- **Settings**: which tab shows while you're browsing JoeyOS (Apps or Achievements), whether a game opens on Now playing or the Guide, Count achievements and hiding achievement spoilers (both shared with the main screen), dimming the screen after a set idle time while a game is running (off by choice), and how long the session summary stays up after a game (Off, 10, 20 or 30 seconds)
+- **Settings**: which tab shows while you're browsing JoeyOS (Apps or Achievements), whether a game opens on Now playing or the Guide, whether your game's video opens straight away and plays in YouTube or the guide browser, Count achievements, the Club tab, hiding achievement spoilers (shared with the main screen), dimming the screen after a set idle time while a game is running (off by choice), whether a guide's bars hide until you tap the page (Tap to show) or always show, and how long the session summary stays up after a game (Off, 10, 20 or 30 seconds)
 
-**Keyboard over the second screen**: if your handheld shows the keyboard on the bottom screen, typing in another app (a browser, say) would hide it under the second screen. Switch on **JoeyOS screens** in Android's Accessibility settings (JoeyOS offers to take you there on first launch, and it's in Settings › Appearance › Second screen) and the second screen steps aside whenever a keyboard opens. It only notices the keyboard opening and closing.
+**Back to a game from Recents**: JoeyOS knows a game is running when it starts it. If you leave a game with Home and go back to it from Recents, or start a game inside the emulator, switch on **JoeyOS screens** in Android's Accessibility settings and the second screen still shows Now playing and the Guide. JoeyOS offers to take you there on first launch, and it's in Settings › Appearance › Second screen. It only notices which app is in front.
 
 **Session summary**: when you finish a game (after at least a minute), a card shows your time played, achievements and points earned, leaderboard scores, and whether you beat or mastered it. Tap it to close it sooner.
 
@@ -190,16 +208,32 @@ The Achievements and Now playing tabs only appear when you're logged in to Retro
 
 ### Guides
 Nothing downloads until you choose it. Guides are saved in **Internal storage › JoeyOS › guides**, manuals in **Internal storage › JoeyOS › manuals**, and JoeyOS remembers which guide you picked for each game and where you were in it.
-- **Your video**: while playing, open a video in YouTube, tap Share and choose JoeyOS. It becomes that game's guide, and the Guide opens on it (Watch, Change guide, Remove). Share another video to change it. Switch on **Open the game's video straight away** in the second screen's Settings to have the Guide open the video in YouTube directly
-- **RetroAchievements guide**: when the game has one, it's first in the list. Save it to read offline
-- **GameFAQs archive**: download the text walkthrough for the game and read it offline, with text size, wrap, reflow, light/dark/sepia, Find and Contents
+
+<table>
+<tr>
+<td width="50%" align="center"><b>Guide browser</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/guide-browser.jpg" width="100%" alt="A walkthrough page on IGN in the guide browser, with the Save this guide button"></td>
+<td width="50%" align="center"><b>Saved for offline</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/guide-saved.jpg" width="100%" alt="The same walkthrough saved, read offline"></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>GameFAQs text guide</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/guide-text.jpg" width="100%" alt="A GameFAQs text guide, reflowed to fit the screen"></td>
+<td width="50%" align="center"><b>Reading settings</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/reading-settings.jpg" width="100%" alt="Reading settings: text size, Dark, Light or Sepia, wrap lines and reflow"></td>
+</tr>
+<tr>
+<td width="50%" align="center"><b>Your video</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/guide-video.jpg" width="100%" alt="A walkthrough video playing in the guide browser"></td>
+<td width="50%" align="center"><b>Manual</b><br><img src="https://raw.githubusercontent.com/JoeysRetroHandhelds/JoeyOS/master/docs/images/manual.jpg" width="100%" alt="A game manual, open on its map page"></td>
+</tr>
+</table>
+
+- **Find**: searches GameFAQs, IGN and others for the game in the guide browser, which runs on Firefox's engine (GeckoView) with uBlock Origin blocking ads. On a guide page, **Save this guide** keeps the page and its pictures to read offline. A saved page says where it came from (Saved web page · IGN), opens where you left off, and has **Reader view** and **Find**. Follow a link to the next chapter from a saved page and that chapter saves itself too
+- **GameFAQs archive**: download the text walkthrough for the game and read it offline, with text size, wrap, reflow (on by default, so old FAQs fit the screen while maps and tables stay as they are), Dark/Light/Sepia, Find and Contents
+- **RetroAchievements guide**: when the game has one, it's in the list. Save it to read offline
+- **Your video**: **A YouTube video** opens YouTube on the game's walkthroughs (your YouTube app, including ReVanced, or the guide browser). In the app, tap Share on a video and choose JoeyOS; in the guide browser, tap **Use this video**. It becomes that game's video and plays in YouTube or in the guide browser (ads blocked, from where you stopped), which you choose in the second screen's Settings. Switch on **Open the game's video straight away** to have the Guide open it directly
+- **Manual**: the game's printed manual, scanned, as a PDF. **Download the manual** gets it from ScreenScraper (no account needed). Manuals ES-DE has already downloaded, and a PDF next to the ROM, show up on their own. **A manual on the web** finds one anywhere else: tap its PDF to keep it. In a manual: pinch or double-tap to zoom, or use − / +, and tap **Page X of N** to jump to a page. With a controller, L3 / R3 zoom out and in, and the sticks' left / right move across a zoomed page
 - **Which game?** Games started from Recently Played are known straight away. For a game started inside ARMSX3, Eden, Vita3K, XenDroid or GameHub, the Guide finds it from the emulator's own records; with RetroAchievements it uses what RetroAchievements reports; otherwise type the name or pick it from the emulator's recent games
-- **Manual**: the game's printed manual, scanned, as a PDF. **Download the manual** gets it from ScreenScraper (no account needed). Manuals ES-DE has already downloaded, and a PDF next to the ROM, show up on their own. **Search the web** finds one anywhere else: tap its PDF to keep it. In a manual: pinch or double-tap to zoom, or use − / +, and tap **Page X of N** to jump to a page. With a controller, L3 / R3 zoom out and in, and the sticks' left / right move across a zoomed page
-- **Search the web**: a built-in browser with ad blocking (DuckDuckGo). Save any page to read offline later
-- **YouTube**: opens your YouTube app (including ReVanced) on search results for the game's walkthrough
 - With a controller: the D-pad scrolls when there's nothing to move to, L2 / R2 go a page and the sticks scroll smoothly
-- The tabs always stay at the top. In Guide, the arrow at the end of the tab row hides or shows the guide's own bar (Options, Find, Contents, Change guide) for more room
+- **Bars**: with **Tap to show** (the second screen's Settings), a guide fills the screen and a tap on the page brings back the tabs and the guide's own bar (Find, Contents, Reader view, reading settings). Tap again to hide them
 
 ## Credits
 - Game manuals: [ScreenScraper](https://www.screenscraper.fr)
 - Dock system icons: RetroArch's menu themes ([libretro/retroarch-assets](https://github.com/libretro/retroarch-assets)), CC BY 4.0
+- Guide browser: [GeckoView](https://mozilla.github.io/geckoview/) by Mozilla (MPL 2.0) with [uBlock Origin](https://github.com/gorhill/uBlock) (GPL 3.0). Their licences are in [licences](licences)
