@@ -1,0 +1,18 @@
+GeckoView 162.0.20261204170453
+Copyright (C) Mozilla Foundation and contributors.
+
+The guide browser draws web pages with GeckoView, Mozilla's Firefox engine for Android
+apps, used unchanged as published by Mozilla (Maven artifact
+org.mozilla.geckoview:geckoview-arm64-v8a:162.0.20261204170453).
+
+GeckoView is subject to the terms of the Mozilla Public License, version 2.0. A copy
+of the MPL is available at https://mozilla.org/MPL/2.0/
+
+Its source code is available from Mozilla:
+
+    Source : https://github.com/mozilla-firefox/firefox
+             (GeckoView is in mobile/android/geckoview)
+    Build  : 162.0, build ID 20261204170453
+
+Some parts of GeckoView are under other open source licences; Mozilla lists them all at
+https://www.mozilla.org/about/legal/ and in about:license in Firefox.
