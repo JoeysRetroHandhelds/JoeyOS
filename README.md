@@ -111,9 +111,9 @@ JoeyOS checks GitHub for a new version when it starts and every 15 minutes after
 - Set a dock background
 - Set the dock title size
 - Choose a default wallpaper or upload your own
-- **Play Retro Games Club**: Off (the default), on the Dock, on the Bottom screen (the Panel on single-screen handhelds), or Both. See below
+- **Play Retro Games Club**: Off (the default), on the Dock, on the Bottom screen (the Panel on single-screen handhelds; on dual-screen ones Bottom covers the Panel too), or Both. See below
 - **Ports in the dock**: a Ports icon that shows once you've installed a port. Press **A** for the Ports screen, **Y** for your installed ports
-- **Panel over games** (single-screen handhelds): see below
+- **Panel over games**: see below
 
 ### Settings → Emulators
 - Every console you have an emulator for, with the emulator JoeyOS uses for it. **Automatic** (the default) picks for you and shows which one it picked, for example "Automatic (Joey64)"
@@ -156,7 +156,7 @@ In **Settings › Tools › Google backup**, sign in with Google and JoeyOS keep
 - Game paths on an SD card are matched to each device's own card, or to the same place in internal storage
 - **Delete my backups…** removes everything JoeyOS keeps in your Drive. Backup needs Google sign-in, which some handhelds don't have
 
-## Panel over games (single-screen handhelds)
+## Panel over games
 
 <table>
 <tr>
@@ -165,11 +165,11 @@ In **Settings › Tools › Google backup**, sign in with Google and JoeyOS keep
 </tr>
 </table>
 
-On a handheld with one screen, JoeyOS can show the second screen's pages over the game you're playing: your achievements, the game's guide and its info, without leaving the game. During a game started from JoeyOS, swipe in from the left edge to open it, and press B (or tap beside it) to close it. Your controller works in it, and in a guide the D-pad, L2 / R2 and the sticks scroll.
+JoeyOS can show the second screen's pages over the game you're playing, on any handheld: your achievements, the game's guide and its info, without leaving the game. During a game started from JoeyOS, swipe in from the left edge to open it, and press B (or tap beside it) to close it. Your controller works in it, and in a guide the D-pad, L2 / R2 and the sticks scroll. On a dual-screen handheld it's there alongside the real second screen: while the panel is open, the controller scrolls its guide, and once it's closed, the second screen's.
 
 It has the same tabs as the second screen: Apps, Achievements and Now playing (when you're logged in to RetroAchievements), Club (if you turn it on for the Panel), Settings and Guide. Its own Settings tab has its choices, including whether a guide's bars hide until you tap the page.
 
-It's off until you choose it. JoeyOS offers it during first-time setup (or once on the home screen if you already had JoeyOS), and it's in **Settings → Appearance → Panel over games**. It needs **JoeyOS screens** switched on in Android's Accessibility settings: JoeyOS takes you there. Android will warn that it can see and control the screen. JoeyOS uses it only to draw the panel and notice which app is in front: it reads nothing on screen, types nothing and never sees your buttons.
+It's off until you choose it. On a single-screen handheld JoeyOS offers it during first-time setup (or once on the home screen if you already had JoeyOS). On any handheld it's in **Settings → Appearance → Panel over games**. It needs **JoeyOS screens** switched on in Android's Accessibility settings: JoeyOS takes you there. Android will warn that it can see and control the screen. JoeyOS uses it only to draw the panel and notice which app is in front: it reads nothing on screen, types nothing and never sees your buttons.
 
 **Android says "App was denied access"?** On Android 13 and newer, an app installed from a downloaded APK has to be allowed first. Open JoeyOS's App info (JoeyOS offers a button), tap **⋮** in the top right, then **Allow restricted settings**, and switch on JoeyOS screens again.
 
