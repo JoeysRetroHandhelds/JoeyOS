@@ -87,12 +87,15 @@ After installing the APK, press the **Home** button. Android will ask which laun
 
 JoeyOS runs full screen. Swipe in from an edge to see the status and navigation bars.
 
+The first time you reach the home screen, a short tour lights up the dock, the Apps and Settings buttons, the second screen and the panel over games, one at a time. You can see it again in **Settings → Tools → Show the tour**.
+
 - **D-pad** or **L1 / R1** → move along the dock; **L2 / R2** → jump five at a time
 - Press **A** → opens the emulator
 - **Long-press the wallpaper**, tap the **Settings cog** (top-left), or press **Start** → opens Settings
 - **Swipe up** on the wallpaper, **tap the grid icon** (top-left) or press **B** → opens the App Drawer
 - **Long-press an app** or press **Y** → opens the Recently Played menu
 - **Dock icons**: in the App Drawer, press **Start** on a dock app (or long-press it) and choose **Dock icon** to show a system icon instead of the app's own. Pick the system, then the style and colour you like; you can then use that style for every dock app in one go. Recently Played and Favorites follow the style your dock apps use, or you can set their own in **Settings › Appearance**. Icons download the first time you pick them
+- **Icons from a folder**: in the same Dock icon window, **Icons from a folder** takes a folder of your own pictures and puts each one on the right app. Name a file after the app (`retroarch.png`, `duckstation.png`) or after a console (`ps2.png`, `gamecube.png`, `3ds.png`); a console's picture goes on the emulator you use for it and moves if you change that emulator. `recent`, `favorite`, `club` and `ports` name JoeyOS's own tiles. Before anything changes you get the list of matches to tick or untick. The pictures are kept in your Google backup and sync
 - Press **X** → launches your most recently played game directly
 - In the App Drawer, press **Start** on an app (or long-press it) → App Info, or add/remove it from the dock
 - In Settings or the App Drawer, tap the **✕** (top-right) or press **B** → back to the home screen
@@ -110,10 +113,12 @@ JoeyOS checks GitHub for a new version when it starts and every 15 minutes after
 - Set how many recently played games to show
 - Set a dock background
 - Set the dock title size
-- Choose a default wallpaper or upload your own
+- **Wallpaper**: one row showing your current wallpaper; press **A** to pick a built-in one or add your own
 - **Play Retro Games Club**: Off (the default), on the Dock, on the Bottom screen (the Panel on single-screen handhelds; on dual-screen ones Bottom covers the Panel too), or Both. See below
 - **Ports in the dock**: a Ports icon that shows once you've installed a port. Press **A** for the Ports screen, **Y** for your installed ports
-- **Panel over games**: see below
+- **Panel over games**: see below, including **Panel size** for each screen
+
+Highlight a setting to see a line explaining it.
 
 ### Settings → Emulators
 - Every console you have an emulator for, with the emulator JoeyOS uses for it. **Automatic** (the default) picks for you and shows which one it picked, for example "Automatic (Joey64)"
@@ -142,6 +147,7 @@ The tools never change your original games, and only remove them if you choose t
 - **Android ports**: finds Android ports, recompilations and decompilations of games, with Search and three views: **Games I own**, **Installed** and **All**. Installs one in a click, or opens its release page if it has no APK. On an installed port, **A** offers Play, Update (when there's a newer release) and Uninstall. Emulators aren't listed here (set those up in **Settings → Emulators**). The list comes from the Quiver Launcher, Recompa and Decomp Buddy catalogs and is updated daily
   - **Achievements: RetroAchievements** shows only ports with RetroAchievements built in. Each port shows the game's set and how many you've earned. Ports use the original game's set, in casual mode only, and each port signs in to RetroAchievements in its own settings
   - A port with RetroAchievements opens like a game: the second screen shows Now playing with its achievements once you're signed in inside the port
+- **Show the tour**: the first-time tour again
 - **Check for updates** and **Share log** (send this to me if something goes wrong). Share log makes a zip file you can save with Files or attach to an email or a Discord message. The log is also saved in **Internal storage › JoeyOS**
 
 ---
@@ -172,6 +178,10 @@ It has the same tabs as the second screen: Apps, Achievements and Now playing (w
 It's off until you choose it. On a single-screen handheld JoeyOS offers it during first-time setup (or once on the home screen if you already had JoeyOS). On any handheld it's in **Settings → Appearance → Panel over games**. It needs **JoeyOS screens** switched on in Android's Accessibility settings: JoeyOS takes you there. Android will warn that it can see and control the screen. JoeyOS uses it only to draw the panel and notice which app is in front: it reads nothing on screen, types nothing and never sees your buttons.
 
 **Android says "App was denied access"?** On Android 13 and newer, an app installed from a downloaded APK has to be allowed first. Open JoeyOS's App info (JoeyOS offers a button), tap **⋮** in the top right, then **Allow restricted settings**, and switch on JoeyOS screens again.
+
+**Panel size**: Full (the default), Large, Medium or Small, set separately for each screen in **Settings → Appearance → Panel over games** or in the panel's own Settings tab. Below Full, the game shows beside the panel, and tapping it closes the panel.
+
+**Dual-screen handhelds**: when a DS or 3DS game uses both screens, swipe in from the bottom screen's left edge to open the panel there instead (Android 11 and newer). Opening an app from the panel brings JoeyOS's second screen back.
 
 The panel only works in games started from JoeyOS, so other apps keep their left edge. If you leave a game with Home and go back to it from Recents, start it from JoeyOS again to get the panel back.
 
