@@ -51,21 +51,23 @@ The home screen with your own wallpaper and the dock along the bottom: your favo
 More pictures of the Guide are [below](#guides).
 
 ## Things you really should know
-- This assumes you are using ES-DE (EmulationStations) ROM folders naming - folder named ROMs on your internal storage or SD card, with the ES-DE system folders inside (see here: https://github.com/JoeysRetroHandhelds/joeys-rom-folders)
+- This assumes you are using ES-DE (EmulationStations) ROM folders naming - folder named ROMs on your internal storage or SD card, with the ES-DE system folders inside (see here: https://github.com/JoeysRetroHandhelds/joeys-rom-folders). If a storage has no ROMs folder, JoeyOS looks for one under another name that has console folders with games in them. Full console names such as Dreamcast or Super Nintendo work too
+- Emulator folders (PPSSPP, Azahar, CEMU, DuckStation, M64Plus, ARMSX2 and Dolphin's own) can be at the top of your internal storage or SD card, or one folder in. If yours has another name, JoeyOS recognizes it by what's inside
 - For RetroArch to work, you must have a RetroArch folder on your internal storage, and saves/states inside
 - Quit a RetroArch game in RetroArch's menu before starting another one. If a game is still open in RetroArch, even in the background, RetroArch may crash when JoeyOS starts the next one. The Club tab on the second screen asks **Is RetroArch still open?** when you start a RetroArch game from it after another one
-- For PPSSPP to work, you must have a folder called PPSSPP exactly on your internal storage or SD card
-- For MelonDualDS to work, you must have a folder called MelonDS, MelonDualDS or WatermelonDS exactly on your internal storage or SD card
+- For PPSSPP to work, you must have a PPSSPP folder on your internal storage or SD card
+- For MelonDualDS to work, keep your saves beside your DS games (its default), or in a folder called MelonDS, MelonDualDS or WatermelonDS on your internal storage or SD card. A game shows in Recently Played once it has a save or a save state
 - For Dolphin to work, your device must be able to access Android/data storage
 - For NetherSX2 to work, you must be using NetherSX2 with the root storage patch and you must have a folder called NetherSX2 exactly on your internal storage
-- For Azahar to work, you must have a folder called Azahar exactly on your internal storage or SD card
-- For CEMU to work, you must have a folder called CEMU exactly on your internal storage or SD card
+- For ARMSX2 to work, you must have its data folder on your internal storage or SD card
+- For Azahar to work, you must have an Azahar folder on your internal storage or SD card. A game shows in Recently Played once it has a save or a save state
+- For CEMU to work, you must have a CEMU folder on your internal storage or SD card
 - For Eden to work, your device must be able to access Android/data storage
 - For Vita3K to work, you must have a folder called Vita3K exactly on your internal storage or SD card
 - For DuckStation (the official app, including the new beta), your device must be able to access Android/data storage, where DuckStation keeps its play history. Recently Played shows every game you've played in it, saved or not. Duckstation-Patch (https://github.com/JoeysRetroHandhelds/duckstation-patch) also works, with a folder called DuckStation on your internal storage or SD card
 - For APS3E to work, your device must be able to access Android/data storage
 - Joey64 (N64) is the first choice for N64 when it's installed (you can pick another in **Settings › Emulators**). For its Recently Played, your device must be able to access Android/data storage, where Joey64 keeps its recent games
-- For M64Plus FZ to work, you must have a folder called M64Plus exactly on your internal storage or SD card 
+- For M64Plus FZ to work, you must have an M64Plus folder on your internal storage or SD card 
 - For ARMSX3 to work, you must have a folder called ARMSX3 exactly on your internal storage or SD card (with its recent_games.json inside), or your device must be able to access Android/data storage
 - For Flycast to work, you must have a folder called Flycast on your internal storage or SD card (or whichever home folder you picked in Flycast), or your device must be able to access Android/data storage
 - For DroidDeck to list its installed games, in DroidDeck go to Games > Frontend files > Sync all game files to folder and pick a folder (ROMs/steam is easiest). JoeyOS finds the folder on its own
