@@ -183,7 +183,7 @@ It's off until you choose it. On a single-screen handheld JoeyOS offers it durin
 
 **Panel size**: Full (the default), Large, Medium or Small, set separately for each screen in **Settings → Appearance → Panel over games** or in the panel's own Settings tab. Below Full, the game shows beside the panel, and tapping it closes the panel.
 
-**Dual-screen handhelds**: when a DS or 3DS game uses both screens, swipe in from the bottom screen's left edge to open the panel there instead (Android 11 and newer). Opening an app from the panel brings JoeyOS's second screen back.
+**Dual-screen handhelds**: when a DS or 3DS game uses both screens, or a Peanuts Native game is running, swipe in from the bottom screen's left edge to open the panel there instead (Android 11 and newer). Opening an app from the panel brings JoeyOS's second screen back.
 
 The panel only works in games started from JoeyOS, so other apps keep their left edge. If you leave a game with Home and go back to it from Recents, start it from JoeyOS again to get the panel back.
 
