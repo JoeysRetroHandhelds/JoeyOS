@@ -62,7 +62,7 @@ More pictures of the Guide are [below](#guides).
 - For ARMSX2 to work, you must have its data folder on your internal storage or SD card
 - For Azahar to work, you must have an Azahar folder on your internal storage or SD card. A game shows in Recently Played once it has a save or a save state
 - For CEMU to work, you must have a CEMU folder on your internal storage or SD card
-- For Eden to work, your device must be able to access Android/data storage
+- For Eden and Peanuts Native to work, your device must be able to access Android/data storage
 - For Vita3K to work, you must have a folder called Vita3K exactly on your internal storage or SD card
 - For DuckStation (the official app, including the new beta), your device must be able to access Android/data storage, where DuckStation keeps its play history. Recently Played shows every game you've played in it, saved or not. Duckstation-Patch (https://github.com/JoeysRetroHandhelds/duckstation-patch) also works, with a folder called DuckStation on your internal storage or SD card
 - For APS3E to work, your device must be able to access Android/data storage
@@ -241,7 +241,7 @@ Nothing downloads until you choose it. Guides are saved in **Internal storage â€
 - **RetroAchievements guide**: when the game has one, it's in the list. Save it to read offline
 - **Your video**: **A YouTube video** opens YouTube on the game's walkthroughs (your YouTube app, including ReVanced, or the guide browser). In the app, tap Share on a video and choose JoeyOS; in the guide browser, tap **Use this video**. It becomes that game's video and plays in YouTube or in the guide browser (ads blocked, from where you stopped), which you choose in the second screen's Settings. Switch on **Open the game's video straight away** to have the Guide open it directly
 - **Manual**: the game's printed manual, scanned, as a PDF. **Download the manual** gets it from ScreenScraper (no account needed). Manuals ES-DE has already downloaded, and a PDF next to the ROM, show up on their own. **A manual on the web** finds one anywhere else: tap its PDF to keep it. In a manual: pinch or double-tap to zoom, or use âˆ’ / +, and tap **Page X of N** to jump to a page. With a controller, L3 / R3 zoom out and in, and the sticks' left / right move across a zoomed page
-- **Which game?** Games started from Recently Played are known straight away. For a game started inside ARMSX3, Eden, Vita3K, XenDroid or GameHub, the Guide finds it from the emulator's own records; with RetroAchievements it uses what RetroAchievements reports; otherwise type the name or pick it from the emulator's recent games
+- **Which game?** Games started from Recently Played are known straight away. For a game started inside ARMSX3, Eden, Peanuts Native, Vita3K, XenDroid or GameHub, the Guide finds it from the emulator's own records; with RetroAchievements it uses what RetroAchievements reports; otherwise type the name or pick it from the emulator's recent games
 - With a controller: the D-pad scrolls when there's nothing to move to, L2 / R2 go a page and the sticks scroll smoothly
 - **Bars**: with **Tap to show** (the second screen's Settings), a guide fills the screen and a tap on the page brings back the tabs and the guide's own bar (Find, Contents, Reader view, reading settings). Tap again to hide them
 
