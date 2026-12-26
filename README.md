@@ -91,7 +91,7 @@ JoeyOS runs full screen. Swipe in from an edge to see the status and navigation 
 
 The first time you reach the home screen, a short tour lights up the dock, the Apps and Settings buttons, the second screen and the panel over games, one at a time. You can see it again in **Settings → Tools → Show the tour**.
 
-- **D-pad** or **L1 / R1** → move along the dock; **L2 / R2** → jump five at a time
+- **D-pad** or **L1 / R1** → move along the dock; **L2 / R2** → jump five at a time (or change row, with **Icons per row** on)
 - Press **A** → opens the emulator
 - **Long-press the wallpaper**, tap the **Settings cog** (top-left), or press **Start** → opens Settings
 - **Swipe up** on the wallpaper, **tap the grid icon** (top-left) or press **B** → opens the App Drawer
@@ -109,6 +109,8 @@ JoeyOS checks GitHub for a new version when it starts and every 15 minutes after
 
 ### Settings → Appearance
 - Adjust dock icon size
+- **Icons per row**: show the dock one row at a time. **Up / Down**, **L2 / R2** or a sideways swipe changes row
+- Hide the Recently Played or Favorites tile: open it under **Tiles in the dock** and turn off **Show in the dock**
 - Reorder the dock
 - Show/hide the recent title
 - Show/hide the clock
@@ -144,7 +146,7 @@ The tools never change your original games, and only remove them if you choose t
 - **Patch a ROM**: applies a romhack or translation patch (IPS, UPS, BPS, PPF, APS, xdelta). You name the new file and choose to save it next to the original or in Downloads. Tick **Save compressed** to get a zip (or CHD/RVZ/ZCCI) instead of the raw file
 - **Generate .m3u playlists**: turns multi-disc games into one playlist each, so each game shows once. Can be undone
 - **Compress ROMs**: zips cartridge games and converts discs to CHD, GameCube/Wii to RVZ, 3DS to ZCCI and full Xbox disc images to XISO (games already in XISO are left alone). Can be undone
-- **RetroAchievements romhacks**: finds hacks and translations with achievements for the games you own, and creates the patched game for you. Only the versions RetroAchievements gives achievements for are listed. **Search** finds a game or a hack by name. For a game with a patch per disk, **Patch all disks** does them in one go
+- **RetroAchievements romhacks**: finds hacks and translations with achievements for the games you own, and creates the patched game for you. Only the versions RetroAchievements gives achievements for are listed. **Search** finds a game or a hack by name. **Show** switches between hacks for games you have, games you don't have, or all of them, and pressing **A** on a hack you can't make yet says which version of the game it needs. When a hack comes in several versions, the latest is marked **Newest**. For a game with a patch per disk, **Patch all disks** does them in one go
 - **ScreenScraper account** (optional): game manuals download from ScreenScraper without an account. Sign in with your own (free at screenscraper.fr) for a higher daily limit, and for when ScreenScraper is only open to its members. It's checked with ScreenScraper before it's saved, kept encrypted, and never backed up
 - **Android ports**: finds Android ports, recompilations and decompilations of games, with Search and three views: **Games I own**, **Installed** and **All**. Installs one in a click, or opens its release page if it has no APK. On an installed port, **A** offers Play, Update (when there's a newer release) and Uninstall. Emulators aren't listed here (set those up in **Settings → Emulators**). The list comes from the Quiver Launcher, Recompa and Decomp Buddy catalogs and is updated daily
   - **Achievements: RetroAchievements** shows only ports with RetroAchievements built in. Each port shows the game's set and how many you've earned. Ports use the original game's set, in casual mode only, and each port signs in to RetroAchievements in its own settings
@@ -191,7 +193,7 @@ The panel only works in games started from JoeyOS, so other apps keep their left
 
 The games the Play Retro Games Club community is playing right now: Game of the Week, Game of the Month, Romhack of the Month, Game of the Season and any special event. It's off until you turn it on in **Settings → Appearance → Play Retro Games Club**: on the Dock, on the Bottom screen (dual-screen handhelds) or in the Panel over games (single-screen handhelds), or Both.
 
-- **On the dock**: a club icon after Recently Played. Press **A** for the list. A game you have shows its console in blue and **A** starts it with your emulator for that console. One you don't have is greyed out and says why (not in your games, or no emulator for it)
+- **On the dock**: a club icon after Recently Played. Press **A** for the list. A game you have shows its console in blue and **A** starts it with your emulator for that console. One you don't have is greyed out and says why (not in your games, or no emulator for it). With RetroAchievements signed in, a game you've finished is marked Beaten, Completed or Mastered
 - **Romhack of the Month**: if you don't have the hack yet but you do have the game it's built on, **A** takes you to the RetroAchievements romhack tool to make it. Once you've made it, **A** plays it
 - **On the second screen**: a **Club** tab with each game's rating out of 10, about how long it takes to beat, how many club members beat or mastered it. Tap a game or press **A** and it does what **A** does on the dock, with the game opening on the main screen. If a game is already running, it asks before switching
 - Each game shows when the next one starts, when voting opens, or that voting is open and when it closes. Game of the Week changes every Sunday
