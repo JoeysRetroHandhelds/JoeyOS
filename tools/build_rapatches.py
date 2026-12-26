@@ -83,6 +83,8 @@ SYSTEMS = {
 }
 
 PATCH_EXTS = (".bps", ".ips", ".xdelta", ".xdelta3", ".ups")
+# The formats that carry the CRC of the file they apply to.
+SOURCE_EXTS = (".bps", ".ups")
 
 
 def _open(url, headers=None):
@@ -168,10 +170,11 @@ def _7z_names(url):
 
 
 def bps_sources(path):
-    """{patch name: the CRC of the exact file it applies to}, read from each BPS in the archive.
+    """{patch name: the CRC of the exact file it applies to}, read from each BPS and UPS in the archive.
 
-    A BPS ends with its source file's CRC, so this needs no title at all: it is what places a
-    hack whose name matches nothing, and each disk's patch on its own disk. The app applies a
+    Both end with their source file's CRC, so this needs no title at all: it is what puts a hack
+    on the one version of a game it was made from (Crystal Legacy needs Pokemon Crystal, not its
+    Rev 1), places one whose name matches nothing, and each disk's patch on its own disk. The app applies a
     7z's first patch, so a 7z gives only that one. Raises on a failed read.
     """
     data = _get(RAW + urllib.parse.quote(path))
@@ -185,16 +188,16 @@ def bps_sources(path):
                 listed = [f.filename for f in archive.list() if not f.is_directory]
                 archive.extractall(folder)
             first = next((n for n in listed if n.lower().endswith(PATCH_EXTS)), None)
-            if first and first.lower().endswith(".bps"):
+            if first and first.lower().endswith(SOURCE_EXTS):
                 with open(os.path.join(folder, first), "rb") as f:
                     out[first] = f.read()
     else:
         with zipfile.ZipFile(io.BytesIO(data)) as archive:
-            out = {n: archive.read(n) for n in archive.namelist() if n.lower().endswith(".bps")}
+            out = {n: archive.read(n) for n in archive.namelist() if n.lower().endswith(SOURCE_EXTS)}
     return {
         n: f"{struct.unpack('<I', b[-12:-8])[0]:08x}"
         for n, b in out.items()
-        if b[:4] == b"BPS1" and len(b) >= 16
+        if b[:4] in (b"BPS1", b"UPS1") and len(b) >= 16
     }
 
 
@@ -304,6 +307,19 @@ def for_region(resolver, crcs, inner):
         first = {c for c in hit if not any(w.startswith("Rev ") for w in _regions(resolver.name_of_crc.get(c, "")))}
         hit = first or hit
     return hit or crcs
+
+
+def rom_crcs(resolver, short, need, by_name):
+    """The CRCs to list a patch under: just [need], the ROM the patch itself says it's for, when
+    known, else every version of the game its name matched ([by_name]).
+
+    The app finds disc and DS games by catalogue name or disc ID, so one whose ROM the catalogue
+    doesn't have stays listed under the named versions too, or it could no longer be found."""
+    if not need:
+        return sorted(by_name)
+    if (short in NAMED or short in ("gc", "wii")) and need not in resolver.name_of_crc:
+        return sorted({need} | set(by_name))
+    return [need]
 
 
 def variant_name(inner, base, fallback):
@@ -712,6 +728,28 @@ def build(out_dir, only=None, workers=16, cache_path=None):
     if sources_path and os.path.isfile(sources_path):
         with open(sources_path, encoding="utf-8") as f:
             sources = json.load(f)
+    # Every archive holding a BPS or UPS is read once for the exact ROM each patch needs. One that
+    # can't be read is matched by name as before, and tried again next run.
+    unread = {}
+    for _, _, path in jobs:
+        listed = (formats.get(path, (None, None))[0] or "").lower().split("\n")
+        if shas[path] not in sources and any(n.endswith(SOURCE_EXTS) for n in listed):
+            unread[shas[path]] = path
+
+    def read_sources(item):
+        try:
+            return item[0], bps_sources(item[1])
+        except Exception as e:  # noqa: BLE001 - one bad archive mustn't stop the build
+            print(f"  couldn't read patches in {item[1]}: {e}")
+            return item[0], None
+
+    print(f"reading the source ROM of the patches in {len(unread)} archives...")
+    # Fewer at once than the listings: these are whole archives, some of them 100 MB.
+    with ThreadPoolExecutor(max_workers=min(workers, 8)) as pool:
+        for sha, found in pool.map(read_sources, unread.items()):
+            if found is not None:
+                sources[sha] = found
+
     index = {}  # shortname -> {crc -> [hack]}
     for short, type_folder, path in jobs:
         patch_names, fmt = formats.get(path, (None, None))
@@ -759,11 +797,6 @@ def build(out_dir, only=None, workers=16, cache_path=None):
         # Unplaced by name, or MSX disks (each disk's patch belongs on that disk): ask the patches.
         sha = shas[path]
         if (not crcs or short == "msx") and all(n.lower().endswith(".bps") for n in names):
-            if sha not in sources:
-                try:
-                    sources[sha] = bps_sources(path)
-                except Exception as e:
-                    print(f"  couldn't read patches in {path}: {e}")
             exact = sources.get(sha)
             if exact:
                 slug = os.path.splitext(os.path.basename(path))[0]
@@ -785,6 +818,8 @@ def build(out_dir, only=None, workers=16, cache_path=None):
             continue
         slug = os.path.splitext(os.path.basename(path))[0]
         table = index.setdefault(short, {})
+        # The patch's own word on its ROM beats the name, which can't tell one revision from another.
+        needs = sources.get(sha) or {}
         if len(names) == 1:
             hack = {
                 "name": hack_name(display_name if is_7z else patch_name, title, slug),
@@ -793,7 +828,7 @@ def build(out_dir, only=None, workers=16, cache_path=None):
                 "format": fmt,
                 "_file": display_name,
             }
-            for crc in sorted(crcs):
+            for crc in rom_crcs(resolvers[short], short, needs.get(display_name), crcs):
                 table.setdefault(crc, []).append(hack)
             continue
         # Several patches in one archive: each its own entry, for its own region's dumps.
@@ -806,7 +841,7 @@ def build(out_dir, only=None, workers=16, cache_path=None):
                 "inner": inner,
                 "_file": inner,
             }
-            for crc in sorted(for_region(resolvers[short], crcs, inner)):
+            for crc in rom_crcs(resolvers[short], short, needs.get(inner), for_region(resolvers[short], crcs, inner)):
                 table.setdefault(crc, []).append(hack)
 
     ra_games.save()
