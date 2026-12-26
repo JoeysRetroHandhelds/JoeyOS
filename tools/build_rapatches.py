@@ -871,6 +871,13 @@ def build(out_dir, only=None, workers=16, cache_path=None):
         # `<short>.ids.json` is { disc_id: [crc, ...] }; the exact CRC is checked when patching.
         ids = {}
         resolver = resolvers.get(short)
+        # Every game a hack is for, by the catalogue's name, so the app can list the hacks for games
+        # you don't have and say which version each needs. `<short>.games.json` is { crc: name }.
+        if resolver:
+            games = {c: resolver.name_of_crc[c] for c in sorted(table) if c in resolver.name_of_crc}
+            with open(os.path.join(out_dir, f"{short}.games.json"), "w", encoding="utf-8") as f:
+                json.dump(games, f, indent=0)
+                f.write("\n")
         for crc in table:
             disc = resolver.disc_id.get(crc) if resolver else None
             if disc:
