@@ -1,0 +1,327 @@
+{
+  "bea8b9a2": [
+    {
+      "name": "Tonkachi Mario (I2-Aitsu)",
+      "type": "Hack",
+      "path": "Famicom Disk System/Hack/2109-TonkachiMario.zip",
+      "format": "bps"
+    }
+  ],
+  "f04cd4cd": [
+    {
+      "name": "Super Mario Bros. 3 - The Forgotten Worlds (v1.0) (Szemigi)",
+      "type": "Hack",
+      "path": "Famicom Disk System/Hack/28244-SMB2-SuperMarioBros3ForgottenWorlds.zip",
+      "format": "bps"
+    }
+  ],
+  "4d5bfd77": [
+    {
+      "name": "Kaettekita Mario Bros. [Subset - Multiplayer]",
+      "type": "Subset",
+      "path": "Famicom Disk System/Subset/11948-KaettekitaMarioBros-Subset-Multiplayer.zip",
+      "format": "bps"
+    },
+    {
+      "name": "Kaettekita Mario Bros. (Japan) (Disk Writer) (En) (v1.0) (FCandchill,Her-Saki)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/12851-KaettekitaMarioBros-English.zip",
+      "format": "bps"
+    }
+  ],
+  "09f95cb9": [
+    {
+      "name": "Ai Ippai no Little Angel (Japan) (En) (v1.0) (Mute)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/10335-Silviana-English.zip",
+      "format": "bps"
+    }
+  ],
+  "8b54d368": [
+    {
+      "name": "Meikyuu Jiin Dababa (Japan) (En) (v1.0) (FlashPV)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/12854-MeikyuuJiinDababa-English.zip",
+      "format": "bps"
+    }
+  ],
+  "9a523757": [
+    {
+      "name": "Nazo no Murasame Jou (v1.0) (Spinner8)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/12855-MysteriousMurasameCastle-English.zip",
+      "format": "bps",
+      "inner": "Nazo no Murasame Jou (Japan) (En) (v1.0) (Spinner8).bps"
+    },
+    {
+      "name": "Nazo no Murasame Jou (v1.1) (Spinner8)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/12855-MysteriousMurasameCastle-English.zip",
+      "format": "bps",
+      "inner": "Nazo no Murasame Jou (Japan) (En) (v1.1) (Spinner8).bps"
+    }
+  ],
+  "1967673e": [
+    {
+      "name": "Little Computer People (Japan) (En) (v1.0) (BlackPaladin)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/12856-AppleTownMonogatari-English.zip",
+      "format": "bps"
+    }
+  ],
+  "de673254": [
+    {
+      "name": "Dead Zone (Japan) (En) (v1.0) (Star Crusaders)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/14019-DeadZone-English.zip",
+      "format": "bps"
+    }
+  ],
+  "6b56808b": [
+    {
+      "name": "Suishou no Dragon (Japan) (En) (v1.0) (Mute)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/14080-SuishouNoDragon-English.zip",
+      "format": "bps"
+    }
+  ],
+  "9c9616b8": [
+    {
+      "name": "Nakayama Miho no Tokimeki High School (Japan) (En) (v1.0) (FCandChill)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/14086-IdolHotline-NakayamaMihonoTokimekiHighSchool-English.zip",
+      "format": "bps"
+    }
+  ],
+  "ec6d5de3": [
+    {
+      "name": "Armana no Kiseki (DvD Translations)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/1972-ArmananoKiseki-English.zip",
+      "format": "bps",
+      "inner": "Armana no Kiseki (Japan) (En) (DvD Translations).bps"
+    },
+    {
+      "name": "Armana no Kiseki (Overdump) (DvD Translations)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/1972-ArmananoKiseki-English.zip",
+      "format": "bps",
+      "inner": "Armana no Kiseki (Japan) (En) (Overdump) (DvD Translations).bps"
+    }
+  ],
+  "1999addb": [
+    {
+      "name": "Majaou no Noroi (v1.0) (BlackPaladin)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/22889-Aspic-English.zip",
+      "format": "bps",
+      "inner": "Aspic - Majaou no Noroi (Japan) (En) (v1.0) (BlackPaladin).bps"
+    },
+    {
+      "name": "Majaou no Noroi (v1.0) (BlackPaladin)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/22889-Aspic-English.zip",
+      "format": "ips",
+      "inner": "Aspic - Majaou no Noroi (Japan) (En) (v1.0) (BlackPaladin).ips"
+    }
+  ],
+  "897cacdd": [
+    {
+      "name": "Majaou no Noroi (v1.0) (BlackPaladin)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/22889-Aspic-English.zip",
+      "format": "ips",
+      "inner": "Aspic - Majaou no Noroi (Japan) (En) (v1.0) (BlackPaladin).ips"
+    }
+  ],
+  "f027228e": [
+    {
+      "name": "Zeuon No Fukkatsu (Japan) (En) (v1.0) (Stardust Crusaders)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/26334-Dandy-English.zip",
+      "format": "bps"
+    }
+  ],
+  "6e59ec4f": [
+    {
+      "name": "Abakareshi Musumetachi (Japan) (Merged) (Unl) (En) (v1.0a) (DvD Translations)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/27580-BodyconquestI-English.zip",
+      "format": "bps"
+    }
+  ],
+  "da2d8561": [
+    {
+      "name": "Samurai Sword (Japan) (En) (v1.0) (Mute)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/27833-SamuraiSword-English.zip",
+      "format": "bps"
+    }
+  ],
+  "56f522d8": [
+    {
+      "name": "Deep Dungeon (Japan) (En) (v1.0) (KingMike)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/32980-MadouSenkiDeepDungeon-English.zip",
+      "format": "bps"
+    }
+  ],
+  "fb36075c": [
+    {
+      "name": "Ao no Senritsu (Japan) (En) (v1.0) (BlackPaladin)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/36889-TitanicMystery-English.zip",
+      "format": "bps"
+    }
+  ],
+  "7448fb40": [
+    {
+      "name": "Akumajou Dracula (Japan) (Rev 2) (Disk Writer) (En) (v1.0a) (DvD Translations)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/36892-AkumajouDracula-English.zip",
+      "format": "bps"
+    }
+  ],
+  "3a0bb17b": [
+    {
+      "name": "Noroi no Fuuin (Japan) (En) (v1.0a) (BlackPaladin)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/38070-DraculaII-English.zip",
+      "format": "bps"
+    }
+  ],
+  "e7e6e77a": [
+    {
+      "name": "Palutena no Kagami (Japan) (En) (v1.0) (BlackPaladin)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/38246-HikariShinwaPalutenanoKagami-English.zip",
+      "format": "bps"
+    }
+  ],
+  "c6d3968a": [
+    {
+      "name": "Gun.Smoke (Japan) (En) (v1.0) (Voodoo)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/38444-Gun.Smoke-English.zip",
+      "format": "bps"
+    },
+    {
+      "name": "Gun.Smoke (Japan) (Uk) (v1.0) (Voodoo)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/Ukranian/38444-Gun.Smoke-Ukranian.zip",
+      "format": "bps"
+    }
+  ],
+  "9a8a4dbf": [
+    {
+      "name": "Mahjong (Arabic Numerals) (v1.0) (Psyklax)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/38610-Mahjong.zip",
+      "format": "bps",
+      "inner": "Mahjong (Japan) (En) (Arabic Numerals) (v1.0) (Psyklax).bps"
+    },
+    {
+      "name": "Mahjong (Original Tiles) (v1.0) (Psyklax)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/38610-Mahjong.zip",
+      "format": "bps",
+      "inner": "Mahjong (Japan) (En) (Original Tiles) (v1.0) (Psyklax).bps"
+    }
+  ],
+  "89ef45dd": [
+    {
+      "name": "Lutter (Japan) (Disk Writer) (En) (v1.0) (Mute)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/38995-Lutter-English.zip",
+      "format": "bps"
+    }
+  ],
+  "47b3babd": [
+    {
+      "name": "19 (v1.0 - Regular NES Font) (MrRichard999)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/39007-Neunzehn19-English.zip",
+      "format": "bps",
+      "inner": "Neunzehn - 19 (Japan) (En) (v1.0 - Regular NES Font) (MrRichard999).bps"
+    },
+    {
+      "name": "19 (v1.0) (MrRichard999)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/39007-Neunzehn19-English.zip",
+      "format": "bps",
+      "inner": "Neunzehn - 19 (Japan) (En) (v1.0) (MrRichard999).bps"
+    }
+  ],
+  "bfc78f7d": [
+    {
+      "name": "Gyruss (Japan) (En) (v1.01) (Cabal Translations)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/39038-Gyruss-English.zip",
+      "format": "bps"
+    }
+  ],
+  "13b688b4": [
+    {
+      "name": "Emi-chan no Moero Yakyuuken! (Japan) (En) (v0.99) (Spinner8)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/43566-Emi-channoMoeroYakyuuken-English.zip",
+      "format": "bps"
+    }
+  ],
+  "973cf165": [
+    {
+      "name": "Marchen Veil (Japan) (En) (v1.0) (BlackPaladin)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/6071-MarchenVeil-English.zip",
+      "format": "bps"
+    }
+  ],
+  "5f0a149b": [
+    {
+      "name": "Project Eden (Japan) (En) (v1.01) (Stardust Crusaders)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/6292-DirtyPairProjectEden-English.zip",
+      "format": "bps"
+    }
+  ],
+  "3024cad5": [
+    {
+      "name": "The Legend of Zelda 2 (Japan) (Rev 1) (En) (v2.33) (Columbo)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/6962-Zelda2-English.zip",
+      "format": "bps"
+    }
+  ],
+  "70e55476": [
+    {
+      "name": "Majou no Ookami Otoko (Japan) (En) (v1.0) (Psyklax)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/7052-KnightLore-English.zip",
+      "format": "bps"
+    }
+  ],
+  "7aecf9d8": [
+    {
+      "name": "Esper Dream (Japan) (Rev 1) (Disk Writer) (En) (v1.0a) (Mute)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/8737-EsperDream-English.zip",
+      "format": "bps"
+    }
+  ],
+  "30a753be": [
+    {
+      "name": "Kalin no Tsurugi (Japan) (En) (v1.0) (KingMike,filler,satsu)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/8752-KalinnoTsurugi-English.zip",
+      "format": "bps"
+    }
+  ],
+  "8f2202bf": [
+    {
+      "name": "The Hyrule Fantasy (Japan) (Rev 1) (En) (v1.1) (Jordiway73)",
+      "type": "Translation",
+      "path": "Famicom Disk System/Translation/English/9181-ZeldanoDensetsu-English.zip",
+      "format": "bps"
+    }
+  ]
+}
