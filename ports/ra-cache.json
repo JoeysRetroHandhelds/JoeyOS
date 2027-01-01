@@ -114,10 +114,10 @@
   "checked": "2026-12-23"
  },
  "activedetriment/the-isaac-clarke-collection": {
-  "key": "https://github.com/ActiveDetriment/The-Isaac-Clarke-Collection/releases/download/beta-6.3/isaac-clarke-builder.apk",
+  "key": "https://github.com/ActiveDetriment/The-Isaac-Clarke-Collection/releases/download/beta-6.4/isaac-clarke-builder.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (4 of 143 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "adamkulik/pocket-wormhole": {
   "key": "https://github.com/adamkulik/pocket-wormhole/releases/download/v0.2.7/PocketWormhole-v0.2.7.apk",
@@ -504,10 +504,10 @@
   "checked": "2026-12-31"
  },
  "alondero/gophergolf": {
-  "key": "v:v0.0.3",
+  "key": "v:v0.0.4",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "alondero/kirbysdreamcourse-recomp": {
   "key": "https://github.com/alondero/kirbysdreamcourse-recomp/releases/download/v1.0.0/kirbysdreamcourse-recomp-v1.0.0-android-arm64.apk",
@@ -534,10 +534,16 @@
   "checked": "2026-12-16"
  },
  "alpinebuilds/alpine-releases": {
-  "key": "https://github.com/AlpineBuilds/alpine-releases/releases/download/v2.0.1006/Alpine-test-2.0.1006-Thor-Max.apk",
+  "key": "https://github.com/AlpineBuilds/alpine-releases/releases/download/v2.0.1046/Alpine-test-2.0.1046-Thor-Max.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (29 of 55 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (30 of 57 MB read)",
+  "checked": "2027-01-01"
+ },
+ "alternativeone/holocure-recomp-android": {
+  "key": "https://github.com/alternativeone/holocure-recomp-android/releases/download/0.1/HoloCure-recomp.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (307 of 306 MB read)",
+  "checked": "2027-01-01"
  },
  "andiweli/cubeevil4-android": {
   "key": "https://github.com/Andiweli/CubeEvil4-Android/releases/download/1.3.10/CubeEvil4-1.3.10-Android.apk",
@@ -564,10 +570,10 @@
   "checked": "2026-12-28"
  },
  "andiweli/openmw-android": {
-  "key": "https://github.com/Andiweli/OpenMW-Android/releases/download/0.52.0-3/OpenMW.0.52-3.apk",
+  "key": "https://github.com/Andiweli/OpenMW-Android/releases/download/0.52.0-4/OpenMW.0.52-4.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (43 of 46 MB read)",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "andiweli/unreal-android": {
   "key": "https://github.com/Andiweli/Unreal-Android/releases/download/v2.3.1/Unreal-Android-OUYA.2.3.1.apk",
@@ -588,10 +594,10 @@
   "checked": "2026-12-11"
  },
  "andrewaltimit/legend-of-legaia-re": {
-  "key": "https://github.com/AndrewAltimit/legend-of-legaia-re/releases/download/v1.69.0/legend-of-legaia-1.69.0-android-arm64.apk",
+  "key": "https://github.com/AndrewAltimit/legend-of-legaia-re/releases/download/v1.70.0/legend-of-legaia-1.70.0-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (49 of 49 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "andrewgdx/pcsx2-stereoscopic": {
   "key": "v:v2.8.2-stereoscopic",
@@ -600,10 +606,10 @@
   "checked": "2026-12-15"
  },
  "andrewnakas/gtav-recomp": {
-  "key": "https://github.com/andrewnakas/gtav-recomp/releases/download/v0.5.0/GTAV.apk",
+  "key": "https://github.com/andrewnakas/gtav-recomp/releases/download/v0.6.2/GTAV.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (188 of 180 MB read)",
-  "checked": "2026-12-11"
+  "why": "APK: no RetroAchievements code in its code files (190 of 181 MB read)",
+  "checked": "2027-01-01"
  },
  "andrewnakas/skate3-android": {
   "key": "https://github.com/andrewnakas/skate3-android/releases/download/v0.2.0/Skate3-Android-v0.2.0.apk",
@@ -690,10 +696,10 @@
   "checked": "2026-12-12"
  },
  "arcanite24/lavender-shift": {
-  "key": "v:v0.2.0",
+  "key": "v:v1.0.0-rc1",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-11"
+  "checked": "2027-01-01"
  },
  "arcanite24/mksc-neo": {
   "key": "https://github.com/arcanite24/mksc-neo/releases/download/v0.1.1/mksc-neo-0.1.1-android-arm64.apk",
@@ -786,10 +792,10 @@
   "checked": "2026-12-12"
  },
  "ash2142/nfsprostreetrecompileandroid": {
-  "key": "https://github.com/ASH2142/NFSProStreetRecompileAndroid/releases/download/v0.6.0/ProStreet-RU-TU2-0.6.0-arm64.apk",
+  "key": "https://github.com/ASH2142/NFSProStreetRecompileAndroid/releases/download/v0.9.0/ProStreet-0.9.0-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (83 of 87 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (136 of 141 MB read)",
+  "checked": "2027-01-01"
  },
  "ashnar2602/x360-mobile---official": {
   "key": "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL/releases/download/v0.6.7%2Bf394f5d94.11916/x360-companion-0.1.0.apk",
@@ -954,10 +960,10 @@
   "checked": "2026-12-17"
  },
  "b0realis/shandalargodot": {
-  "key": "v:v0.80.5",
+  "key": "v:v0.80.6",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "bang-ijall/mostwanted-android": {
   "key": "https://github.com/bang-ijall/MostWanted-Android/releases/download/v0.9.0/NFSMW-0.9.0-release.apk",
@@ -990,10 +996,10 @@
   "checked": "2026-12-11"
  },
  "basvroegop/holmcross": {
-  "key": "https://github.com/basvroegop/holmcross/releases/download/v1.0.1/Holmcross-android.apk",
+  "key": "https://github.com/basvroegop/holmcross/releases/download/v1.0.2/Holmcross-android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (60 of 69 MB read); source: port/rcheevos (not in this release yet)",
-  "checked": "2026-12-29"
+  "checked": "2027-01-01"
  },
  "batinium/gta-sa-ps2-recompiled": {
   "key": "https://github.com/batinium/gta-sa-ps2-recompiled/releases/download/v0.1.3/GTA-SA-PS2-Recompiled-0.1.3-Android-arm64.apk",
@@ -1080,10 +1086,10 @@
   "checked": "2026-12-15"
  },
  "bhuiyah/ff7-recomp-android": {
-  "key": "https://github.com/bhuiyah/ff7-recomp-android/releases/download/v2.0.84/FF7Recomp-2.0.84.apk",
+  "key": "https://github.com/bhuiyah/ff7-recomp-android/releases/download/v2.0.87/FF7Recomp-2.0.87.apk",
   "ra": true,
   "why": "APK: classes.dex (46 of 105 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "bhuiyah/ff8-recomp-android": {
   "key": "https://github.com/bhuiyah/ff8-recomp-android/releases/download/v0.4.39/FF8Recomp-0.4.39.apk",
@@ -1110,10 +1116,10 @@
   "checked": "2026-12-11"
  },
  "bigredreport/bigredreport": {
-  "key": "https://github.com/BigRedReport/bigredreport/releases/download/v1.8.10/BigRedReport-Android.apk",
+  "key": "https://github.com/BigRedReport/bigredreport/releases/download/v1.8.13/BigRedReport-Android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (1 of 66 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "biigdrong/borderlands2-mobile": {
   "key": "https://github.com/biigdrong/borderlands2-mobile/releases/download/v0.3.0-bl2/BL2-port.apk",
@@ -1200,10 +1206,10 @@
   "checked": "2026-12-12"
  },
  "blashtedpc/uno-2006-xbox-360-recompilation": {
-  "key": "https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/releases/download/v2.3.1/UnoRecomp-v2.3.1-android-arm64.apk",
+  "key": "https://github.com/BlashtedPC/Uno-2006-Xbox-360-Recompilation/releases/download/v2.4.0/UnoRecomp-v2.4.0-android-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (152 of 214 MB read); source: source/platforms/android/port/thirdparty/recomp_achievements/sdk/include/rl_retroachievements.h (not in this release yet)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (153 of 214 MB read); source: source/platforms/android/port/thirdparty/recomp_achievements/sdk/include/rl_retroachievements.h (not in this release yet)",
+  "checked": "2027-01-01"
  },
  "blitzrecomp/newblitz": {
   "key": "https://github.com/blitzrecomp/newblitz/releases/download/v1.1.8/NewBlitz-v1.1.8-Android.apk",
@@ -1254,10 +1260,10 @@
   "checked": "2026-12-12"
  },
  "boyclinton/cha-cha": {
-  "key": "https://github.com/BoyClinton/Cha-Cha/releases/download/v0.2.1/Cha-Cha-0.2.1-android-arm64.apk",
+  "key": "https://github.com/BoyClinton/Cha-Cha/releases/download/v0.2.2hf/Cha-Cha-0.2.2hf-android-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (99 of 189 MB read)",
-  "checked": "2026-12-12"
+  "why": "APK: no RetroAchievements code in its code files (98 of 96 MB read)",
+  "checked": "2027-01-01"
  },
  "brandon04gonzalez/nier-android": {
   "key": "https://github.com/Brandon04Gonzalez/nier-android/releases/download/v0.2.7/nier.apk",
@@ -1326,10 +1332,10 @@
   "checked": "2026-12-19"
  },
  "bryanthaboi/gen1recomp": {
-  "key": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.31/gen1recomp-0.4.31-android.apk",
+  "key": "https://github.com/bryanthaboi/gen1recomp/releases/download/v0.4.35/gen1recomp-0.4.35-android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (9 of 50 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "btfighter/super-mario-world-remastered-plus": {
   "key": "https://github.com/BTFighter/Super-Mario-World-Remastered-Plus/releases/download/v1.1/SuperMarioWorldRemasteredPlus.apk",
@@ -1338,10 +1344,10 @@
   "checked": "2026-12-11"
  },
  "btr-rj/hdremixenhanced": {
-  "key": "https://github.com/BTr-RJ/HDRemixEnhanced/releases/download/v0.65.0/HDRemixEnhanced-v0.65.0-android-arm64.apk",
+  "key": "https://github.com/BTr-RJ/HDRemixEnhanced/releases/download/v0.70.0/HDRemixEnhanced-v0.70.0-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (45 of 50 MB read)",
-  "checked": "2026-12-25"
+  "checked": "2027-01-01"
  },
  "buku313/skate3-mobile": {
   "key": "https://github.com/Buku313/Skate3-Mobile/releases/download/v2.1.0-qa1/Skate3-Mobile-QA.apk",
@@ -1350,16 +1356,16 @@
   "checked": "2026-12-12"
  },
  "burnermanx/emotionalsense-metro": {
-  "key": "https://github.com/burnermanx/emotionalsense-metro/releases/download/v0.2.0/EmotionalSense-Metro-0.2.0-android-arm64.apk",
+  "key": "https://github.com/burnermanx/emotionalsense-metro/releases/download/v0.3.0/EmotionalSense-Metro-0.3.0-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (76 of 86 MB read)",
-  "checked": "2026-12-27"
+  "checked": "2027-01-01"
  },
  "burnermanx/emotionalsense-p3": {
-  "key": "v:v0.6.0",
+  "key": "v:v0.7.0",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-27"
+  "checked": "2027-01-01"
  },
  "bvschaik/julius": {
   "key": "https://github.com/bvschaik/julius/releases/download/v1.8.0/julius-1.8.0-android.apk",
@@ -1650,10 +1656,10 @@
   "checked": "2026-12-22"
  },
  "chunmargin/ac5recomp-android": {
-  "key": "https://github.com/ChunMargin/ac5recomp-android/releases/download/v0.2.0-alpha/ac5-android-v0.2.0-alpha-arm64-v8a.apk",
+  "key": "https://github.com/ChunMargin/ac5recomp-android/releases/download/v0.4.2/aeroee-v0.4.2-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (6 of 6 MB read)",
-  "checked": "2026-12-25"
+  "checked": "2027-01-01"
  },
  "citrongames/dora64": {
   "key": "v:v1.0.4",
@@ -1998,10 +2004,10 @@
   "checked": "2026-12-28"
  },
  "crazyriddler/xbased": {
-  "key": "v:v1.4.13",
+  "key": "v:v1.4.15",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "cricastrocoli/openmohaa-android": {
   "key": "https://github.com/cricastrocoli/openmohaa-android/releases/download/v2.6.0/OpenMoHAA-Android-2.6.0.apk",
@@ -2021,6 +2027,12 @@
   "why": "APK: no RetroAchievements code in its code files (37 of 37 MB read)",
   "checked": "2026-12-11"
  },
+ "crisismodel/festersquest-recomp": {
+  "key": "https://github.com/CrisisModel/FestersQuest-Recomp/releases/download/v1.6.3/FestersQuestUE-Android-Base.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (134 of 173 MB read)",
+  "checked": "2027-01-01"
+ },
  "cristhiantey/sssv-arm64": {
   "key": "https://github.com/cristhiantey/SSSV-arm64/releases/download/v1.3/SSSV-arm64-1.3.apk",
   "ra": false,
@@ -2028,10 +2040,10 @@
   "checked": "2026-12-12"
  },
  "crossplaygaming/megarocket": {
-  "key": "https://github.com/CrossplayGaming/megarocket/releases/download/v2.0.0/Megarocket-2.0.0-Android.apk",
+  "key": "https://github.com/CrossplayGaming/megarocket/releases/download/v2.0.1/Megarocket-2.0.1-Android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (29 of 59 MB read)",
-  "checked": "2026-12-12"
+  "checked": "2027-01-01"
  },
  "crownparkcomputing/chihiro-xberecomp": {
   "key": "https://github.com/CrownParkComputing/Chihiro-XBERecomp/releases/download/v0.1.0-preview.1/GhostSquad-Android-arm64.apk",
@@ -2040,10 +2052,10 @@
   "checked": "2026-12-11"
  },
  "crspytopgn/opensgolf": {
-  "key": "https://github.com/crspytopgn/opensgolf/releases/download/v1.0.1/opensgolf-android.apk",
+  "key": "https://github.com/crspytopgn/opensgolf/releases/download/v1.0.3/opensgolf-android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (24 of 71 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "cwr-ports/cwr-ports": {
   "key": "https://github.com/CWR-Ports/CWR-Ports/releases/download/android-latest/app-debug.apk",
@@ -2117,6 +2129,12 @@
   "why": "APK: no RetroAchievements code in its code files (11 of 11 MB read)",
   "checked": "2026-12-31"
  },
+ "dalves408/capvsnk2eo-xb": {
+  "key": "https://github.com/dalves408/CapVSnk2EO-XB/releases/download/v1.0.1/CvS2-Recomp-1.0.1-Android.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (9 of 19 MB read)",
+  "checked": "2027-01-01"
+ },
  "dalves408/halo2-recomp": {
   "key": "https://github.com/dalves408/halo2-recomp/releases/download/v1.2.9/Halo2-Recomp-1.2.9-Android-arm64.apk",
   "ra": false,
@@ -2124,10 +2142,10 @@
   "checked": "2026-12-31"
  },
  "dalves408/mvsc2-recomp": {
-  "key": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.4/MvC2-Recomp-1.1.4-Android.apk",
+  "key": "https://github.com/dalves408/mvsc2-recomp/releases/download/v1.1.5/MvC2-Recomp-1.1.5-Android.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (9 of 9 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (10 of 10 MB read)",
+  "checked": "2027-01-01"
  },
  "danandxxy-ship-it/bloodyroar4-android": {
   "key": "https://github.com/danandxxy-ship-it/BloodyRoar4-Android/releases/download/v0.4/BloodyRoar4-Android.apk",
@@ -2189,6 +2207,12 @@
   "why": "source: no RetroAchievements code",
   "checked": "2026-12-27"
  },
+ "danimanx/replicantdragoon": {
+  "key": "https://github.com/DanimanX/ReplicantDragoon/releases/download/v1.1.4/ReplicantDragoon-1.1.4-PDO-android-arm64.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (66 of 66 MB read)",
+  "checked": "2027-01-01"
+ },
  "dannyheskett/openbounty": {
   "key": "https://github.com/dannyheskett/openbounty/releases/download/release-48/gloryofrome-build-48-android-arm64.apk",
   "ra": false,
@@ -2220,10 +2244,16 @@
   "checked": "2026-12-12"
  },
  "darhkfox/supermarioallstars": {
-  "key": "https://github.com/Darhkfox/SuperMarioAllStars/releases/download/v1.2/SuperMarioAllStars-Android-v1.2.apk",
+  "key": "https://github.com/Darhkfox/SuperMarioAllStars/releases/download/v1.2.2/SuperMarioAllStars-Android-v1.2.2.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (4 of 8 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
+ },
+ "darhkfox/supermarioworld": {
+  "key": "https://github.com/Darhkfox/SuperMarioWorld/releases/download/v1.0.1/SuperMarioWorld-Android-v1.0.1.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (4 of 8 MB read)",
+  "checked": "2027-01-01"
  },
  "dariasteam/cows-revenge": {
   "key": "https://github.com/Dariasteam/Cows-Revenge/releases/download/v1.0.5/Cow.s.Revenge.-.Android.apk",
@@ -2232,10 +2262,10 @@
   "checked": "2026-12-11"
  },
  "dariusatuffjr/openwse2": {
-  "key": "https://github.com/dariusaTUFFjr/openwse2/releases/download/v0.1.26/WSE2-Android-v0.1.26.apk",
+  "key": "https://github.com/dariusaTUFFjr/openwse2/releases/download/v0.1.27/WSE2-Android-v0.1.27.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (25 of 26 MB read)",
-  "checked": "2026-12-29"
+  "checked": "2027-01-01"
  },
  "darkaxt/hollowknightandroid": {
   "key": "https://github.com/Darkaxt/HollowKnightAndroid/releases/download/v2.0.90/DualSouls-2.0.90.apk",
@@ -2268,10 +2298,10 @@
   "checked": "2026-12-12"
  },
  "david419kr/mahoyo-steam-android-port": {
-  "key": "https://github.com/david419kr/mahoyo-steam-android-port/releases/download/v0.7.0/mahoyo-unofficial.apk",
+  "key": "https://github.com/david419kr/mahoyo-steam-android-port/releases/download/v0.7.1/mahoyo-unofficial.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (36 of 37 MB read)",
-  "checked": "2026-12-24"
+  "checked": "2027-01-01"
  },
  "davidkalil10/heroes-lore-2-the-knight-of-frozen_sea-recomp": {
   "key": "https://github.com/davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp/releases/download/v0.2.19/heroes_lore_2_android_arm64.apk",
@@ -2370,10 +2400,10 @@
   "checked": "2026-12-11"
  },
  "decryptu/pokerecomp": {
-  "key": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.98/pokerecomp-0.1.98-android.apk",
+  "key": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.99/pokerecomp-0.1.99-android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (78 of 100 MB read)",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "decycle/lily": {
   "key": "https://github.com/Decycle/Lily/releases/download/v0.2.4/Lily-android.apk",
@@ -2496,10 +2526,10 @@
   "checked": "2026-12-31"
  },
  "demonixis/openblood2": {
-  "key": "https://github.com/demonixis/OpenBlood2/releases/download/v0.6.2/OpenBlood2-0.6.2-android-arm64.apk",
+  "key": "https://github.com/demonixis/OpenBlood2/releases/download/v0.7.0/OpenBlood2-0.7.0-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (18 of 20 MB read)",
-  "checked": "2026-12-12"
+  "checked": "2027-01-01"
  },
  "denzi-gh/crashwoc-nuworld": {
   "key": "https://github.com/denzi-gh/crashwoc-nuworld/releases/download/v0.12.0/CrashWOC-NuWorld-v0.12.0-android-arm64.apk",
@@ -2562,10 +2592,10 @@
   "checked": "2026-12-31"
  },
  "devberry-m/pascal": {
-  "key": "https://github.com/devberry-m/pascal/releases/download/v0.1.6/pascal-0.1.6-android.apk",
-  "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (6 of 7 MB read)",
-  "checked": "2026-12-31"
+  "key": "https://github.com/devberry-m/pascal/releases/download/v0.1.7/pascal-0.1.7-android.apk",
+  "ra": true,
+  "why": "APK: lib/arm64-v8a/libmain.so (2 of 7 MB read)",
+  "checked": "2027-01-01"
  },
  "devzer0d4y/cod4ios-cod4ns": {
   "key": "https://github.com/DevZer0D4Y/COD4iOS-COD4NS/releases/download/android-R1/COD4Android.apk",
@@ -2592,10 +2622,10 @@
   "checked": "2026-12-30"
  },
  "dfdx047/bonfire": {
-  "key": "https://github.com/dfdx047/Bonfire/releases/download/v0.6.2/Bonfire-v0.6.2.apk",
+  "key": "https://github.com/dfdx047/Bonfire/releases/download/v0.6.3/Bonfire-v0.6.3.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (176 of 183 MB read)",
-  "checked": "2026-12-18"
+  "why": "APK: no RetroAchievements code in its code files (224 of 231 MB read)",
+  "checked": "2027-01-01"
  },
  "dfdx047/dbz3-android": {
   "key": "https://github.com/dfdx047/DBZ3-Android/releases/download/v0.8.0/DragonFury-0.8.0.apk",
@@ -2620,6 +2650,12 @@
   "ra": true,
   "why": "APK: lib/arm64-v8a/libbt4gsx.so (6 of 180 MB read)",
   "checked": "2026-12-12"
+ },
+ "dfdx047/minishcaphd2d": {
+  "key": "https://github.com/dfdx047/MinishCapHD2D/releases/download/v1.2.0/MinishCapHD2D-v1.2.0-android-arm64.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (58 of 58 MB read); source: libs/rcheevos (not in this release yet)",
+  "checked": "2027-01-01"
  },
  "dfdx047/tenkaichi3decompandroid": {
   "key": "https://github.com/dfdx047/Tenkaichi3DecompAndroid/releases/download/android-v1.3.0/DragonRage-1.3.0.apk",
@@ -2658,10 +2694,10 @@
   "checked": "2026-12-31"
  },
  "diatosta/rc2k_decomp": {
-  "key": "v:stable-20261230-029cd67",
+  "key": "v:stable-20261231-ca52093",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "differentnet/barony-android-port": {
   "key": "https://github.com/DifferentNet/barony-android-port/releases/download/5.0.2-android-beta11/Barony-Android-Port-5.0.2-android-beta11-arm64-v8a.apk",
@@ -2692,6 +2728,12 @@
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (48 of 78 MB read)",
   "checked": "2026-12-31"
+ },
+ "dividebysandwich/rust-dos": {
+  "key": "v:v1.11.2",
+  "ra": false,
+  "why": "source: no RetroAchievements code",
+  "checked": "2027-01-01"
  },
  "divverent/aaaaxy": {
   "key": "https://github.com/divVerent/aaaaxy/releases/download/v1.8.34/aaaaxy-arm64.apk",
@@ -2880,10 +2922,10 @@
   "checked": "2026-12-12"
  },
  "driftywinds/rashroad": {
-  "key": "https://github.com/driftywinds/rashroad/releases/download/v1.2.5/RoadRash-1.2.5-arm64.apk",
+  "key": "https://github.com/driftywinds/rashroad/releases/download/v1.3.7/RoadRash-1.3.7-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (10 of 29 MB read)",
-  "checked": "2026-12-30"
+  "why": "APK: no RetroAchievements code in its code files (12 of 31 MB read)",
+  "checked": "2027-01-01"
  },
  "drizztdourden08/relic-of-the-past": {
   "key": "https://github.com/drizztdourden08/relic-of-the-past/releases/download/v0.23.2/rotp-android.apk",
@@ -2910,10 +2952,10 @@
   "checked": "2026-12-27"
  },
  "ducvd89/bloodborne-android": {
-  "key": "v:android-2.5.2",
+  "key": "https://github.com/ducvd89/Bloodborne-Android/releases/download/android-2.5.3/Bloodborne-2.5.3.apk",
   "ra": false,
-  "why": "source: no RetroAchievements code",
-  "checked": "2026-12-23"
+  "why": "APK: no RetroAchievements code in its code files (33 of 61 MB read)",
+  "checked": "2027-01-01"
  },
  "ducvd89/metaphor-android": {
   "key": "https://github.com/ducvd89/metaphor-android/releases/download/v1.0.0/Metaphor-Android-1.0.0.apk",
@@ -2964,10 +3006,10 @@
   "checked": "2026-12-24"
  },
  "dunecity-project/dunecity": {
-  "key": "v:staging-0b6e72ffe02a068bd8c30a4106ddaa1826827246-815216844681",
+  "key": "v:v1.0.912",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "dylosama/earthboundds": {
   "key": "https://github.com/dylosama/EarthboundDS/releases/download/v0.2.5/EarthboundDS-0.2.5.apk",
@@ -3122,7 +3164,7 @@
  "eendor/battle-realms-recomp": {
   "key": null,
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (83 of 86 MB read); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError)",
+  "why": "APK: no RetroAchievements code in its code files (83 of 86 MB read); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError); last try: file list unreadable (HTTPError)",
   "checked": "2026-12-17"
  },
  "eendor/purble-place-android-recomp": {
@@ -3180,10 +3222,10 @@
   "checked": "2026-12-11"
  },
  "elevchyt/openwar3": {
-  "key": "v:v0.4.89",
+  "key": "v:v0.4.95",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "eliasm4r/wondersbeyondrecomp": {
   "key": "v:v0.9.0-alpha",
@@ -3192,16 +3234,16 @@
   "checked": "2026-12-29"
  },
  "elkiro1311/ffpr-recompiled": {
-  "key": "https://github.com/ElKiro1311/ffpr-recompiled/releases/download/0.7.0-alpha/FFPR-Recomp-0.7.0-alpha.apk",
+  "key": "https://github.com/ElKiro1311/ffpr-recompiled/releases/download/0.8.0-alpha/FFPR-Recomp-0.8.0-alpha.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (5 of 5 MB read)",
-  "checked": "2026-12-29"
+  "checked": "2027-01-01"
  },
  "elkiro1311/smrpg-recompiled": {
-  "key": "v:0.71.6-beta",
+  "key": "v:0.71.7-beta",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "elkiro1311/smrpg-recompiled-android": {
   "key": "https://github.com/ElKiro1311/smrpg-recompiled-android/releases/download/0.18.1-alpha/smrpg-recomp-android-0.18.1-alpha.apk",
@@ -3240,10 +3282,10 @@
   "checked": "2026-12-23"
  },
  "erickmendes22/god-of-war-2018-daedalus-android": {
-  "key": "https://github.com/erickmendes22/God-of-War-2018-Daedalus-Android/releases/download/0.1.0/GOW2018-Android-v0.1.0-Daedalus.apk",
+  "key": "https://github.com/erickmendes22/God-of-War-2018-Daedalus-Android/releases/download/0.2.0/GOW2018-Android-v0.2.0-Daedalus.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (23 of 67 MB read)",
-  "checked": "2026-12-30"
+  "why": "APK: no RetroAchievements code in its code files (23 of 70 MB read)",
+  "checked": "2027-01-01"
  },
  "erickmendes22/gow3_android_daedalus_fork": {
   "key": "https://github.com/erickmendes22/gow3_android_daedalus_fork/releases/download/v3.0.0-daedalus-bionic/God-of-War-III-Daedalus-Fork-v3.0.0-bionic-arm64.apk",
@@ -3300,16 +3342,16 @@
   "checked": "2026-12-12"
  },
  "espi0207/mewdroid-duo": {
-  "key": "https://github.com/espi0207/mewdroid-duo/releases/download/v0.8.0/MewDroidDuo-0.8.0.apk",
+  "key": "https://github.com/espi0207/mewdroid-duo/releases/download/v0.8.1/MewDroidDuo-0.8.1.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (7 of 18 MB read)",
-  "checked": "2026-12-29"
+  "checked": "2027-01-01"
  },
  "espi0207/tboidroid-duo": {
-  "key": "https://github.com/espi0207/tboidroid-duo/releases/download/v0.3.6/TboiDroidDuo-0.3.6.apk",
+  "key": "https://github.com/espi0207/tboidroid-duo/releases/download/v0.3.7/TboiDroidDuo-0.3.7.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (17 of 17 MB read)",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "etheraura/xenogears-pc": {
   "key": "https://github.com/EtherAura/xenogears-pc/releases/download/v2026.12.30.0/xenogears-pc-2026.12.30.0-android-arm64-v8a.apk",
@@ -3389,6 +3431,12 @@
   "why": "APK: no RetroAchievements code in its code files (26 of 72 MB read)",
   "checked": "2026-12-30"
  },
+ "exusxt/diaulos-ds": {
+  "key": "https://github.com/exusxt/diaulos-ds/releases/download/v0.1.8/Diaulos-DS-v0.1.8_Diaulos-v0.1.0-438fe68.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (25 of 25 MB read)",
+  "checked": "2027-01-01"
+ },
  "exusxt/pokemonstadiumrecomp": {
   "key": "https://github.com/exusxt/PokemonStadiumRecomp/releases/download/0.2.0-beta16/StadiumRecomp-android-0.2.0-beta16-17.apk",
   "ra": false,
@@ -3396,10 +3444,10 @@
   "checked": "2026-12-26"
  },
  "exusxt/stadion-ds": {
-  "key": "https://github.com/exusxt/stadion-ds/releases/download/v0.1.8/Stadion-DS-v0.1.8_Stadion-v0.1.1-ad7dfaa.apk",
+  "key": "https://github.com/exusxt/stadion-ds/releases/download/v0.2.1/Stadion-DS-v0.2.1_Stadion-v0.2.0-4fc88f8.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (26 of 26 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "fable2recomp/fable-return-to-albion": {
   "key": "https://github.com/Fable2Recomp/Fable-Return-to-Albion/releases/download/nightly/Fable.Return.to.Albion-android-arm64.apk",
@@ -3462,10 +3510,10 @@
   "checked": "2026-12-12"
  },
  "ff-on-anything/xi-on-anything": {
-  "key": "v:v0.4.33",
+  "key": "v:v0.4.34",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "fiksr/yuno-android": {
   "key": "https://github.com/fiksr/yuno-android/releases/download/v1.0.2/YuNo.apk",
@@ -3504,10 +3552,10 @@
   "checked": "2026-12-16"
  },
  "flankrat/recomparch": {
-  "key": "https://github.com/Flankrat/RecompArch/releases/download/v0.1.66/RecompArch-v0.1.66-android-arm64.apk",
+  "key": "https://github.com/Flankrat/RecompArch/releases/download/v0.1.69/RecompArch-v0.1.69-android-arm64.apk",
   "ra": true,
-  "why": "APK: lib/arm64-v8a/librecomparch.so (58 of 98 MB read)",
-  "checked": "2026-12-30"
+  "why": "APK: lib/arm64-v8a/librecomparch.so (58 of 99 MB read)",
+  "checked": "2027-01-01"
  },
  "flappyrecreator/flappyb64bitandroid": {
   "key": "https://github.com/FlappyRecreator/FlappyB64bitAndroid/releases/download/V1.6.6/Flappy166signed.apk",
@@ -3552,10 +3600,10 @@
   "checked": "2026-12-11"
  },
  "fractumseraph/opence": {
-  "key": "https://github.com/FractumSeraph/OpenCE/releases/download/v0.9.3a-fs.00559/fractum-halo-android64.apk",
+  "key": "https://github.com/FractumSeraph/OpenCE/releases/download/v0.9.3c-fs.00563/fractum-halo-android64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (37 of 37 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "fran-cap/openba": {
   "key": "https://github.com/fran-cap/OpenBA/releases/download/v1.0.4/OpenBA-v1.0.4-android-arm64.apk",
@@ -3582,10 +3630,10 @@
   "checked": "2026-12-12"
  },
  "freefrank/lostodysseyrecomp": {
-  "key": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.3/LostOdysseyRecomp-android-arm64-v1.2.3.apk",
+  "key": "https://github.com/freefrank/LostOdysseyRecomp/releases/download/v1.2.8/LostOdysseyRecomp-android-arm64-v1.2.8.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (47 of 47 MB read)",
-  "checked": "2026-12-20"
+  "checked": "2027-01-01"
  },
  "fridinator1/fswlauncher": {
   "key": "https://github.com/FridiNaTor1/FSWLauncher/releases/download/v0.5.1/FSWLauncher-Android.apk",
@@ -3666,16 +3714,16 @@
   "checked": "2026-12-29"
  },
  "fuuzetsu/tenchu-native": {
-  "key": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.86.1/tenchu-android-arm64.apk",
+  "key": "https://github.com/Fuuzetsu/tenchu-native/releases/download/v0.90.0/tenchu-android-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (33 of 33 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (34 of 34 MB read)",
+  "checked": "2027-01-01"
  },
  "fuuzetsu/tenchu-shinobi-gaisen-pc": {
-  "key": "https://github.com/Fuuzetsu/tenchu-shinobi-gaisen-pc/releases/download/v0.86.1/tenchu-android-arm64.apk",
+  "key": "https://github.com/Fuuzetsu/tenchu-shinobi-gaisen-pc/releases/download/v0.90.0/tenchu-android-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (33 of 33 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (34 of 34 MB read)",
+  "checked": "2027-01-01"
  },
  "fwgs/cs16-client": {
   "key": "https://github.com/FWGS/cs16-client/releases/download/continuous/CS16Client-Android.apk",
@@ -3717,7 +3765,7 @@
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "gabrielbskk/mcla-recomp-rv": {
   "key": "https://github.com/gabrielbskk/mcla-recomp-rv/releases/download/v0.1.61/MCLA-NORMAL-v0.1.61.apk",
@@ -3819,7 +3867,7 @@
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "ghostscitsmt/shadow-of-the-colossus-android-port": {
   "key": "https://github.com/GhostScitSMT/Shadow-of-the-Colossus-Android-Port/releases/download/v16.2.5/Colossus-Recomp-V16.2.5.apk",
@@ -3876,16 +3924,16 @@
   "checked": "2026-12-13"
  },
  "glenn332/empire-at-war-browser-edition": {
-  "key": "https://github.com/Glenn332/Empire-At-War-Browser-Edition/releases/download/v0.1.50/EmpireAtWarBrowserEdition-android-arm64.apk",
+  "key": "https://github.com/Glenn332/Empire-At-War-Browser-Edition/releases/download/v0.1.61/EmpireAtWarBrowserEdition-android-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (25 of 26 MB read)",
-  "checked": "2026-12-18"
+  "why": "APK: no RetroAchievements code in its code files (27 of 27 MB read)",
+  "checked": "2027-01-01"
  },
  "glitchapp/fish-fillets-remake": {
   "key": null,
   "ra": null,
   "why": "no APK and no GitHub repository",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "glkarin/com.n0n3m4.diii4a": {
   "key": "https://github.com/glKarin/com.n0n3m4.diii4a/releases/download/v1.1.0harmattan73/idTech4A%2B%2B_1.1.0harmattan73_arm64.apk",
@@ -3906,10 +3954,10 @@
   "checked": "2026-12-31"
  },
  "gminustwo/albs": {
-  "key": "https://github.com/gminustwo/albs/releases/download/v1.0.0/alinkbetweenscreens-1.0.0-android-arm64.apk",
+  "key": "https://github.com/gminustwo/albs/releases/download/v1.0.1/alinkbetweenscreens-1.0.1-android-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (7 of 7 MB read)",
-  "checked": "2026-12-30"
+  "why": "APK: no RetroAchievements code in its code files (78 of 77 MB read)",
+  "checked": "2027-01-01"
  },
  "gminustwo/bros35": {
   "key": "https://github.com/gminustwo/bros35/releases/download/v1.0.5/bros35-v1.0.5-android.apk",
@@ -3942,10 +3990,10 @@
   "checked": "2026-12-29"
  },
  "gminustwo/primerecomp": {
-  "key": "https://github.com/gminustwo/primerecomp/releases/download/v0.2.4/PrimeRecomp-v0.2.4-android.apk",
+  "key": "https://github.com/gminustwo/reprimed/releases/download/v1.0.0/Reprimed-v1.0.0-android.apk",
   "ra": true,
-  "why": "APK: lib/arm64-v8a/libmain.so (9 of 22 MB read)",
-  "checked": "2026-12-27"
+  "why": "APK: lib/arm64-v8a/libmain.so (5 of 103 MB read)",
+  "checked": "2027-01-01"
  },
  "gminustwo/red_two": {
   "key": "https://github.com/gminustwo/red_two/releases/download/v1.7.0/RedTwo-v1.7.0-android-arm64.apk",
@@ -3954,10 +4002,10 @@
   "checked": "2026-12-25"
  },
  "gminustwo/replumbed": {
-  "key": "v:v0.0.7",
+  "key": "v:v0.0.9",
   "ra": true,
   "why": "source: pc/third_party/rcheevos",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "gmpranav/pop-time-run-relooped": {
   "key": "https://github.com/GMPranav/pop-time-run-relooped/releases/download/v1.3.1/TimeRun-Relooped-v1.3.1-android-arm64.apk",
@@ -4080,10 +4128,10 @@
   "checked": "2026-12-12"
  },
  "guizmox/pockethle": {
-  "key": "v:v0.9.2",
+  "key": "v:v0.9.3",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "gumi-from-megpoid/megpoid-recomp": {
   "key": "https://github.com/gumi-from-megpoid/megpoid-recomp/releases/download/v1.0.5/Megpoid-the-Music-android-arm64.apk",
@@ -4116,16 +4164,16 @@
   "checked": "2026-12-12"
  },
  "gusdslara/supermonkeyballjr-recomp": {
-  "key": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.7/smbjr-v1.0.7-android-phone.apk",
+  "key": "https://github.com/gusdslara/supermonkeyballjr-recomp/releases/download/v1.0.8/smbjr-v1.0.8-android-phone.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (3 of 7 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "gustavocaruzogoncalves/sonic-4-episode-1-definitive-edition-recompiled": {
-  "key": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v1.1.2/Sonic4-Recompiled-Android-ARM64-v1.1.2.apk",
+  "key": "https://github.com/GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled/releases/download/v1.2.0/Sonic4-Recompiled-Android-ARM64-v1.2.0.apk",
   "ra": true,
-  "why": "APK: lib/arm64-v8a/libsonic4launcher.so (22 of 30 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: lib/arm64-v8a/libsonic4launcher.so (60 of 69 MB read)",
+  "checked": "2027-01-01"
  },
  "gvtulder/tessel": {
   "key": "https://github.com/gvtulder/tessel/releases/download/v1.0.24/tessel-v1.0.24.apk",
@@ -4143,7 +4191,7 @@
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "hachi23/unicorn_overlord_pc": {
   "key": "v:android-experimental-pre31",
@@ -4245,7 +4293,7 @@
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "heathercherymason-beep/sh3androidevolved": {
   "key": "https://github.com/heathercherymason-beep/SH3AndroidEvolved/releases/download/SH3ANDROIDPORT/app-debug.apk",
@@ -4260,10 +4308,10 @@
   "checked": "2026-12-23"
  },
  "highdrexler/racit": {
-  "key": "v:v1.6.1",
+  "key": "v:v1.7",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-28"
+  "checked": "2027-01-01"
  },
  "highdrexler/rerac-android-apk-and-ayn-thor-dual-screen-mod-beta-": {
   "key": "https://github.com/HighDrexler/rerac-Android-APK-and-Ayn-Thor-Dual-Screen-Mod-Beta-/releases/download/v1.1/ReRAC-Android-1.1.apk",
@@ -4299,13 +4347,19 @@
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "hufurfufur/64xgp2": {
   "key": "https://github.com/hufurfufur/64xGP2/releases/download/v0.5/64xGP2-v0.5-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (7 of 8 MB read)",
   "checked": "2026-12-18"
+ },
+ "hufurfufur/nl2005-android": {
+  "key": "https://github.com/hufurfufur/nl2005-android/releases/download/v1.1/NBALive05-Android-v1.1.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (48 of 48 MB read)",
+  "checked": "2027-01-01"
  },
  "hugarebr/k2xpc-android": {
   "key": "https://github.com/HugareBR/K2XPC-Android/releases/download/v1.1.0.2/K2XPC-1.1.0.2-android-arm64.apk",
@@ -4344,10 +4398,10 @@
   "checked": "2026-12-12"
  },
  "ialshareef/ctr-nf-android-port": {
-  "key": "https://github.com/ialshareef/CTR-NF-android-port/releases/download/v1.5.0-beta.3/CTR-NF-Android-1.5.0-beta.3.apk",
+  "key": "https://github.com/ialshareef/CTR-NF-android-port/releases/download/v1.5.0-beta.4/CTR-NF-Android-1.5.0-beta.4.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (8 of 10 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "iam567/rich4-renew-app": {
   "key": "https://github.com/iam567/rich4-renew-app/releases/download/v1.4.2/rich4-1.4.2-androidtv.apk",
@@ -4481,6 +4535,12 @@
   "why": "APK: no RetroAchievements code in its code files (49 of 64 MB read)",
   "checked": "2026-12-12"
  },
+ "igawa6/eden-duo": {
+  "key": "https://github.com/igawa6/eden-duo/releases/download/v1.4.2/EdenDuo-1.4.2.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (18 of 23 MB read)",
+  "checked": "2027-01-01"
+ },
  "igawa6/harvestmoon64recomp": {
   "key": "https://github.com/igawa6/HarvestMoon64Recomp/releases/download/v0.2.0/hm64recomp-android-0.2.0.apk",
   "ra": false,
@@ -4512,16 +4572,16 @@
   "checked": "2026-12-27"
  },
  "ihor-ihorevych/flipendo-droid": {
-  "key": "https://github.com/Ihor-Ihorevych/flipendo-droid/releases/download/android-v1.0.4/flipendo-droid.apk",
+  "key": "https://github.com/Ihor-Ihorevych/flipendo-droid/releases/download/android-v1.0.5/flipendo-droid.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (66 of 84 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (66 of 85 MB read)",
+  "checked": "2027-01-01"
  },
  "ihor-ihorevych/ss2rs": {
-  "key": "https://github.com/Ihor-Ihorevych/SS2RS/releases/download/v0.1.6/ss2rs-0.1.6-android.apk",
+  "key": "https://github.com/Ihor-Ihorevych/SS2RS/releases/download/v0.1.8/ss2rs-0.1.8-android.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (16 of 34 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (18 of 35 MB read)",
+  "checked": "2027-01-01"
  },
  "iirg4x/mp6-native-port": {
   "key": "https://github.com/iirg4x/mp6-native-port/releases/download/v0.6.0/starlit-party-v0.6.0-3ecb15f-android-arm64.apk",
@@ -4530,10 +4590,10 @@
   "checked": "2026-12-25"
  },
  "ikadmium/hdfury-recomp": {
-  "key": "https://github.com/iKadmium/hdfury-recomp/releases/download/v0.2.2/hdfury-recomp-v0.2.2-android-arm64.apk",
+  "key": "https://github.com/iKadmium/hdfury-recomp/releases/download/v0.3.0/hdfury-recomp-v0.3.0-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (63 of 63 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "ikehkimci/lego-marvel-ps3-android-obb": {
   "key": "https://github.com/IkehKimci/lego-marvel-ps3-android-obb/releases/download/v0.2.7-BLUS31161/lego-marvel-ps3-arm64.apk",
@@ -4644,10 +4704,10 @@
   "checked": "2026-12-12"
  },
  "itchyparrot53/shift-recomp": {
-  "key": "https://github.com/itchyparrot53/shift-recomp/releases/download/v0.1.0/Shift.apk",
+  "key": "https://github.com/itchyparrot53/shift-recomp/releases/download/v0.3.0/Shift.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (43 of 49 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (43 of 50 MB read)",
+  "checked": "2027-01-01"
  },
  "itchyparrot53/shift2-recomp": {
   "key": "https://github.com/itchyparrot53/shift2-recomp/releases/download/v0.1.0/Shift2.apk",
@@ -4662,10 +4722,10 @@
   "checked": "2026-12-31"
  },
  "itsendymion/skies-eternal": {
-  "key": "https://github.com/itsendymion/skies-eternal/releases/download/v2.2.0/skies-eternal-2.2.0-android-arm64.apk",
+  "key": "https://github.com/itsendymion/skies-eternal/releases/download/v2.3.0/skies-eternal-2.3.0-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (36 of 37 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "itskenny0/titanic-godot": {
   "key": "https://github.com/itskenny0/titanic-godot/releases/download/v0.8.1/titanic-android-arm64-release.apk",
@@ -4758,10 +4818,10 @@
   "checked": "2026-12-12"
  },
  "jackrushante/dbz-super-saiya-densetsu-rust": {
-  "key": "https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust/releases/download/v0.7.16/dbz-ssd-recompiled-android.apk",
+  "key": "https://github.com/JackRushante/DBZ-Super-Saiya-Densetsu-Rust/releases/download/v0.7.19/dbz-ssd-recompiled-android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (26 of 26 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "jacquesdupontd/port0r": {
   "key": "https://github.com/jacquesdupontd/port0r/releases/download/android-v0.1.3/Port0r-SegaRally-Android-v0.1.3.apk",
@@ -4890,10 +4950,10 @@
   "checked": "2026-12-12"
  },
  "jayhud7/pocket-hollow": {
-  "key": "https://github.com/JAYHUD7/pocket-hollow/releases/download/v2.1.1/pocket-hollow.apk",
+  "key": "https://github.com/JAYHUD7/pocket-hollow/releases/download/v2.1.3/pocket-hollow.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (13 of 173 MB read)",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "jbcgames/sms-android": {
   "key": "https://github.com/jbcgames/sms-android/releases/download/v1.0.0/SuperMarioSunshine-v1.0.0-Android.apk",
@@ -4926,10 +4986,16 @@
   "checked": "2026-12-30"
  },
  "jeff-strutb/chronotrigger": {
-  "key": "https://github.com/jeff-strutb/chronotrigger/releases/download/v1.5/ChronoTrigger-1.5-Android-arm64.apk",
+  "key": "https://github.com/jeff-strutb/chronotrigger/releases/download/v1.6/ChronoTrigger-1.6-Android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (8 of 8 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
+ },
+ "jeff-strutb/ff6": {
+  "key": "https://github.com/jeff-strutb/ff6/releases/download/v1.1/FinalFantasyVI-1.1-Android-arm64.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (3 of 3 MB read)",
+  "checked": "2027-01-01"
  },
  "jeff-strutb/ridgeracerpsp": {
   "key": "https://github.com/jeff-strutb/ridgeracerpsp/releases/download/v1.07/RidgeRacer-1.07-Android.apk",
@@ -4962,10 +5028,10 @@
   "checked": "2026-12-12"
  },
  "jerbanpls/pkpal": {
-  "key": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0-pre6/PKPal-1.0.0-pre6-android-arm64.apk",
+  "key": "https://github.com/jerbanpls/pkpal/releases/download/v1.0.0/PKPal-1.0.0-android-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (47 of 77 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (48 of 77 MB read)",
+  "checked": "2027-01-01"
  },
  "jesaias1/iw4lj": {
   "key": "https://github.com/jesaias1/IW4LJ/releases/download/android-v0.2.1/IW4LJ.apk",
@@ -5033,6 +5099,12 @@
   "why": "APK: no RetroAchievements code in its code files (21 of 52 MB read)",
   "checked": "2026-12-12"
  },
+ "joeconsorti/zelda-3ds-recompiled": {
+  "key": "https://github.com/joeconsorti/Zelda-3DS-Recompiled/releases/download/v0.1.4-alpha/OOT3D-Alpha-0.1.4-Android-arm64.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (8 of 12 MB read)",
+  "checked": "2027-01-01"
+ },
  "joeyaw/tpvr": {
   "key": "https://github.com/JoeyAW/TPVR/releases/download/2.5.0/tpvr-quest-arm64.apk",
   "ra": false,
@@ -5044,6 +5116,12 @@
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (32 of 45 MB read)",
   "checked": "2026-12-24"
+ },
+ "johnclaudevanslop/last-story-android": {
+  "key": "https://github.com/JohnClaudeVanSlop/last-story-android/releases/download/v0.5.1/laststory-android-0.5.1.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (18 of 96 MB read)",
+  "checked": "2027-01-01"
  },
  "johnswingmods/sm2-enhanced": {
   "key": "v:v1.2.2",
@@ -5136,10 +5214,10 @@
   "checked": "2026-12-12"
  },
  "jreese702/ds-forever": {
-  "key": "https://github.com/Jreese702/DS-Forever/releases/download/v1.0.68/DS-Forever-1.0.68.apk",
+  "key": "https://github.com/Jreese702/DS-Forever/releases/download/v1.0.69/DS-Forever-1.0.69.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (28 of 157 MB read)",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "jrickey/battleship": {
   "key": "https://github.com/JRickey/BattleShip/releases/download/v1.6/BattleShip-android-armeabi-v7a.apk",
@@ -5322,10 +5400,10 @@
   "checked": "2026-12-11"
  },
  "k11mch1/endless-keeper": {
-  "key": "https://github.com/K11MCH1/Endless-Keeper/releases/download/v1.4.0-44.1-beta/EndlessKeeper-1_4_0-44.1-Beta.apk",
+  "key": "https://github.com/K11MCH1/Endless-Keeper/releases/download/v1.4.0-46-beta/EndlessKeeper-1_4_0-46-Beta.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (24 of 24 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "k11mch1/keeper-recomped": {
   "key": "https://github.com/K11MCH1/Keeper-Recomped/releases/download/v0.1.0/Keeper-Recomped-v0.1.0.apk",
@@ -5363,6 +5441,18 @@
   "why": "APK: no RetroAchievements code in its code files (41 of 100 MB read); source: port/third_party/recomp-achievements/include/rl_retroachievements.h (not in this release yet)",
   "checked": "2026-12-31"
  },
+ "kalasyan/bionicle-gc-recomp-eu": {
+  "key": "https://github.com/kalasyan/bionicle-gc-recomp-eu/releases/download/v0.1.3/bionicle-europa-0.1.3.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (38 of 38 MB read)",
+  "checked": "2027-01-01"
+ },
+ "kalasyan/bionicle-heroes-gc-recomp-es": {
+  "key": "https://github.com/kalasyan/bionicle-heroes-gc-recomp-es/releases/download/v0.1.3/bionicle-heroes-es-0.1.3.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (77 of 75 MB read)",
+  "checked": "2027-01-01"
+ },
  "kalasyan/fire-emblem-ss-recomp": {
   "key": "https://github.com/kalasyan/fire-emblem-ss-recomp/releases/download/v0.1.1/Fire_Emblem_Sacred_Stones-eu.apk",
   "ra": false,
@@ -5380,6 +5470,12 @@
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (7 of 15 MB read)",
   "checked": "2026-12-12"
+ },
+ "kalasyan/millennium-deck": {
+  "key": "https://github.com/kalasyan/millennium-deck/releases/download/v0.4.2/millennium-deck-0.4.2.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (154 of 153 MB read)",
+  "checked": "2027-01-01"
  },
  "kalasyan/recompa": {
   "key": "https://files.recompa.app/recompa-0.6.4.apk",
@@ -5418,10 +5514,10 @@
   "checked": "2026-12-11"
  },
  "karamzov123/fzgx-native": {
-  "key": "https://github.com/karamzov123/FZGX-Native/releases/download/v0.2.5/FZGX-Native-android.apk",
+  "key": "https://github.com/karamzov123/FZGX-Native/releases/download/v0.2.6/FZGX-Native-android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (74 of 83 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "karasuchan89/dishonored-android": {
   "key": "https://github.com/karasuchan89/dishonored-android/releases/download/v0.1.13/Dishonored-Android-0.1.13-lazy.apk",
@@ -5514,10 +5610,10 @@
   "checked": "2026-12-28"
  },
  "kelsidavis/wowee": {
-  "key": "https://github.com/Kelsidavis/WoWee/releases/download/v3.1.60/wowee-v3.1.60-android-arm64.apk",
+  "key": "https://github.com/Kelsidavis/WoWee/releases/download/v3.1.62/wowee-v3.1.62-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (29 of 46 MB read)",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "kenny2022enroll/openttd-android": {
   "key": "https://github.com/Kenny2022enroll/OpenTTD-Android/releases/download/stable/OpenTTD-16.0-android-stable.apk",
@@ -5526,10 +5622,10 @@
   "checked": "2026-12-30"
  },
  "keriew/augustus": {
-  "key": "https://github.com/Keriew/augustus/releases/download/v4.0.0/augustus-4.0.0-android.apk",
+  "key": "https://github.com/Keriew/augustus/releases/download/v5.0.0/augustus-5.0.0-android.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (4 of 23 MB read)",
-  "checked": "2026-12-11"
+  "why": "APK: no RetroAchievements code in its code files (13 of 55 MB read)",
+  "checked": "2027-01-01"
  },
  "kero990/montezuma-recomp": {
   "key": "https://github.com/kero990/montezuma-recomp/releases/download/v0.1.3/Montezuma-android-arm64-debug.apk",
@@ -5553,13 +5649,13 @@
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "keyaku/opengroove": {
-  "key": "https://github.com/Keyaku/OpenGroove/releases/download/v0.7.3/OpenGroove-v0.7.3-android.apk",
+  "key": "https://github.com/Keyaku/OpenGroove/releases/download/v0.7.4/OpenGroove-v0.7.4-android.apk",
   "ra": true,
   "why": "APK: lib/arm64-v8a/libmain.so (4 of 37 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "keylimesoda/sc2-uqm": {
   "key": "https://github.com/keylimesoda/sc2-uqm/releases/download/v0.8.0-android-1/SC2-uqm.apk",
@@ -5616,10 +5712,16 @@
   "checked": "2026-12-12"
  },
  "killersheaven/ehrgeiz-recomp": {
-  "key": "https://github.com/killersheaven/ehrgeiz-recomp/releases/download/v0.2.0-alpha/Ehrgeiz-v0.2.0-alpha-android-arm64.apk",
+  "key": "https://github.com/killersheaven/ehrgeiz-recomp/releases/download/v0.2.1-alpha/Ehrgeiz-v0.2.1-alpha-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (3 of 3 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
+ },
+ "killersheaven/frog-minutes": {
+  "key": "https://github.com/killersheaven/frog-minutes/releases/download/v0.1.0-alpha/Frog-Minutes-v0.1.0-alpha-Android.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (94 of 108 MB read)",
+  "checked": "2027-01-01"
  },
  "killersheaven/hail-to-the-king-recomp": {
   "key": "https://github.com/killersheaven/hail-to-the-king-recomp/releases/download/v0.18.2/HTTK-0.18.2-rc2-android.apk",
@@ -5694,10 +5796,10 @@
   "checked": "2026-12-12"
  },
  "kirklandsig/halo2-decompiled": {
-  "key": "https://github.com/kirklandsig/halo2-decompiled/releases/download/port-test-android-2026-12-31b/halo2-port-android-arm64-2026-12-31b.apk",
+  "key": "https://github.com/kirklandsig/halo2-decompiled/releases/download/port-test-android-2027-01-01b/halo2-port-android-arm64-2027-01-01b.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (16 of 16 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "kittycache9/opensa2": {
   "key": "https://github.com/kittycache9/OpenSA2/releases/download/v0.1.0-alpha.7/OpenSA2-v0.1.0-alpha.7-android-arm64.apk",
@@ -5706,10 +5808,10 @@
   "checked": "2026-12-12"
  },
  "kkristpass/signalis-android": {
-  "key": "https://github.com/kkristpass/signalis-android/releases/download/v0.3.5/signalis-android-0.3.5.apk",
+  "key": "https://github.com/kkristpass/signalis-android/releases/download/v0.3.6/signalis-android-0.3.6.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (24 of 65 MB read)",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "klapewin/sh-touch-recomp": {
   "key": "https://github.com/KlaPeWin/SH-Touch-Recomp/releases/download/v0.5.4/SH-Touch-Recomp-0.5.4-arm64-v8a.apk",
@@ -5748,10 +5850,10 @@
   "checked": "2026-12-12"
  },
  "kmitchel/doompixel10xl": {
-  "key": "https://github.com/kmitchel/DoomPixel10XL/releases/download/v1.3.22/Doom-v1.3.22.apk",
+  "key": "https://github.com/kmitchel/DoomPixel10XL/releases/download/v1.4.1/Doom-v1.4.1.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (9 of 13 MB read)",
-  "checked": "2026-12-11"
+  "why": "APK: no RetroAchievements code in its code files (11 of 70 MB read)",
+  "checked": "2027-01-01"
  },
  "kmods-dev/bully-scholarship-edition-recompiled-arm64": {
   "key": "https://github.com/KMODs-dev/Bully-Scholarship-Edition-Recompiled-ARM64/releases/download/V6.0/Bully_6.0.apk",
@@ -5805,7 +5907,7 @@
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "lachateauquay/sonic-rush-rescreened": {
   "key": "https://github.com/lachateauquay/Sonic-Rush-Rescreened/releases/download/v0.9.3-beta/SonicRushRescreened-arm64-v8a.apk",
@@ -5880,10 +5982,10 @@
   "checked": "2026-12-11"
  },
  "lejiww/triforge": {
-  "key": "https://github.com/Lejiww/Triforge/releases/download/v1.13.0/Triforge-1.13.0-android.apk",
-  "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (50 of 101 MB read)",
-  "checked": "2026-12-31"
+  "key": "https://github.com/Lejiww/Triforge/releases/download/v1.14.0/Triforge-1.14.0-android.apk",
+  "ra": true,
+  "why": "APK: lib/arm64-v8a/libtriforge_retro.so (49 of 103 MB read)",
+  "checked": "2027-01-01"
  },
  "lekfall/lfs-android": {
   "key": "https://github.com/LekFall/lfs-android/releases/download/v1.0.0-alpha/lfs-android-v1.0.0-alpha-arm64.apk",
@@ -5902,6 +6004,12 @@
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (22 of 22 MB read)",
   "checked": "2026-12-26"
+ },
+ "lester0310/vexxed": {
+  "key": "https://github.com/lester0310/Vexxed/releases/download/v0.1.0-beta/Vexxed-0.1.0-beta-Android-arm64.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (34 of 37 MB read)",
+  "checked": "2027-01-01"
  },
  "liamelui/zomdroid": {
   "key": "https://github.com/liamelui/zomdroid/releases/download/v1.2.0/zomdroid-release-1.2.0.apk",
@@ -5988,22 +6096,34 @@
   "checked": "2026-12-12"
  },
  "liveteklol/fruity-prime": {
-  "key": "https://github.com/liveteklol/Fruity-Prime/releases/download/v0.42.13/FruityPrime-v0.42.13-android.apk",
+  "key": "https://github.com/liveteklol/Fruity-Prime/releases/download/v0.42.17/FruityPrime-v0.42.17-android.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (179 of 372 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (180 of 373 MB read)",
+  "checked": "2027-01-01"
  },
  "llcoolt/paper-cut": {
-  "key": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.1/papercut-0.7.1-android-arm64.apk",
+  "key": "https://github.com/LLCOOLT/paper-cut/releases/download/v0.7.2/papercut-0.7.2-android-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (2 of 138 MB read); source: libs/rl_achievements/include/rl_retroachievements.h (not in this release yet)",
-  "checked": "2026-12-26"
+  "why": "APK: no RetroAchievements code in its code files (2 of 140 MB read); source: libs/rl_achievements/include/rl_retroachievements.h (not in this release yet)",
+  "checked": "2027-01-01"
+ },
+ "llcoolt/paper-cut-encore": {
+  "key": "https://github.com/LLCOOLT/paper-cut-encore/releases/download/v0.1.1/paper-cut-encore-0.1.1-android-arm64.apk",
+  "ra": true,
+  "why": "APK: lib/arm64-v8a/libmain.so (9 of 55 MB read)",
+  "checked": "2027-01-01"
  },
  "locme/banjo-retooie": {
   "key": "https://github.com/Locme/Banjo-ReTooie/releases/download/0.9/BanjoReTooie-353319ed-Android-arm64-BARELY-TESTED.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (75 of 74 MB read)",
   "checked": "2026-12-11"
+ },
+ "loneskiii/bioshock-infinity": {
+  "key": "https://github.com/loneskiii/bioshock-infinity/releases/download/v0.4/Bioshock-Infinity-0.4.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (16 of 21 MB read)",
+  "checked": "2027-01-01"
  },
  "lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-": {
   "key": "v:v0.5.11",
@@ -6041,11 +6161,17 @@
   "why": "APK: no RetroAchievements code in its code files (48 of 63 MB read)",
   "checked": "2026-12-11"
  },
- "lucasliet/battleship-remix": {
-  "key": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.20/BattleShip-Remix-android.apk",
+ "lucasavelar90/stranger-of-paradise-recomp": {
+  "key": "https://github.com/Lucasavelar90/stranger-of-paradise-recomp/releases/download/v0.3.8-lab/SOP-Controller-Lab-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (154 of 152 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (0 of 0 MB read)",
+  "checked": "2027-01-01"
+ },
+ "lucasliet/battleship-remix": {
+  "key": "https://github.com/lucasliet/BattleShip-remix/releases/download/v2.0.1-port.21/BattleShip-Remix-android.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (154 of 283 MB read)",
+  "checked": "2027-01-01"
  },
  "lucdubois/knightoflodisrecomp": {
   "key": "https://github.com/lucdubois/KnightOfLodisRecomp/releases/download/v1.5.0/KnightOfLodisRecomp.apk",
@@ -6276,10 +6402,10 @@
   "checked": "2026-12-19"
  },
  "mango77x/mhforever": {
-  "key": "v:v0.26.1",
+  "key": "v:v0.27.0",
   "ra": true,
   "why": "source: docs/21-retroachievements.md",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "maniscat2/sm64coopdx": {
   "key": "https://github.com/ManIsCat2/sm64coopdx/releases/download/Av1.5.1/sm64coopdx.apk",
@@ -6438,22 +6564,22 @@
   "checked": "2026-12-12"
  },
  "matt-pulsipher/gt3-revisited": {
-  "key": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.12.0/gt3r-android.apk",
+  "key": "https://github.com/matt-pulsipher/GT3-revisited/releases/download/v0.12.1/gt3r-android.apk",
   "ra": true,
-  "why": "APK: lib/arm64-v8a/libmain.so (2 of 55 MB read)",
-  "checked": "2026-12-30"
+  "why": "APK: lib/arm64-v8a/libmain.so (3 of 55 MB read)",
+  "checked": "2027-01-01"
  },
  "matt-pulsipher/gt4-revisited": {
-  "key": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.5.0/gt4r-android.apk",
+  "key": "https://github.com/matt-pulsipher/GT4-revisited/releases/download/v0.5.1/gt4r-android.apk",
   "ra": true,
-  "why": "APK: lib/arm64-v8a/libmain.so (3 of 80 MB read)",
-  "checked": "2026-12-30"
+  "why": "APK: lib/arm64-v8a/libmain.so (3 of 81 MB read)",
+  "checked": "2027-01-01"
  },
  "matt-pulsipher/tt-revisited": {
-  "key": "https://github.com/matt-pulsipher/TT-revisited/releases/download/v0.2.0/ttr-android.apk",
+  "key": "https://github.com/matt-pulsipher/TT-revisited/releases/download/v0.2.1/ttr-android.apk",
   "ra": true,
-  "why": "APK: lib/arm64-v8a/libmain.so (3 of 75 MB read)",
-  "checked": "2026-12-30"
+  "why": "APK: lib/arm64-v8a/libmain.so (4 of 76 MB read)",
+  "checked": "2027-01-01"
  },
  "matteo842/crashbandicoot-launcher": {
   "key": "https://github.com/Matteo842/CrashBandicoot-Launcher/releases/download/3.1/CrashBandicoot-3.1.apk",
@@ -6498,10 +6624,10 @@
   "checked": "2026-12-12"
  },
  "maxyo/seawolves": {
-  "key": "https://github.com/maxyo/seawolves/releases/download/v1.0.0-beta.1/seawolves-1.0.0-beta.1-arm64.apk",
+  "key": "https://github.com/maxyo/seawolves/releases/download/v1.0.0-beta.2/seawolves-1.0.0-beta.2-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (37 of 44 MB read)",
-  "checked": "2026-12-29"
+  "checked": "2027-01-01"
  },
  "mbracali/prj-gd-engine": {
   "key": "https://github.com/mbracali/prj-gd-engine/releases/download/gdul/v1.1.20/gdul-1.1.20-android-arm64.apk",
@@ -6522,16 +6648,16 @@
   "checked": "2026-12-12"
  },
  "meandmydawgcoco-collab/sticker-star-pc": {
-  "key": "v:v1.1.21",
+  "key": "v:v1.1.22",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-26"
+  "checked": "2027-01-01"
  },
  "meastes/redalert2-modern": {
-  "key": "v:v0.1.13-preview",
+  "key": "v:v0.1.14-preview",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-28"
+  "checked": "2027-01-01"
  },
  "mechakotik/tails-adventure": {
   "key": "https://github.com/mechakotik/tails-adventure/releases/download/v0.3.2-1/tails-adventure-v0.3.2-1-android.apk",
@@ -6555,7 +6681,7 @@
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "mewheninamemyself/haloce-decompremix-vr-pc-android": {
   "key": "https://github.com/moistman42069/HaloCE-DecompRemix-VR-PC-Android/releases/download/v1.0.41/HaloCE-Android-1.0.41.apk",
@@ -6576,10 +6702,10 @@
   "checked": "2026-12-23"
  },
  "mflr0/arkeyan-launcher": {
-  "key": "v:v0.10.2",
+  "key": "v:v0.10.3",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "mgrz18/sdlpop-android": {
   "key": "https://github.com/mgrz18/sdlpop-android/releases/download/v1.0.0/sdlpop-android-v1.0.0-debug.apk",
@@ -6616,6 +6742,12 @@
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (49 of 49 MB read)",
   "checked": "2026-12-30"
+ },
+ "michu117/strangemachine-condemned-criminal-origins-recomp": {
+  "key": "https://github.com/Michu117/StrangeMachine-Condemned-Criminal-Origins-Recomp/releases/download/v1.0.0/StrangeMachine-android-arm64.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (49 of 49 MB read)",
+  "checked": "2027-01-01"
  },
  "mikedx/balloon-fight": {
   "key": "https://github.com/MikeDX/balloon-fight/releases/download/v1-0.0/balloonfight.apk",
@@ -6725,6 +6857,12 @@
   "why": "APK: no RetroAchievements code in its code files (4 of 4 MB read)",
   "checked": "2026-12-12"
  },
+ "mkaflowski/ppsspp-duo": {
+  "key": "https://github.com/mkaflowski/PPSSPP-Duo/releases/download/duo-v0.14.0/PPSSPP-Duo-v0.14.0-arm64.apk",
+  "ra": true,
+  "why": "APK: lib/arm64-v8a/libppsspp_jni.so (3 of 25 MB read)",
+  "checked": "2027-01-01"
+ },
  "moattic/dutyfree2000": {
   "key": "https://github.com/MoAttic/DutyFree2000/releases/download/v0.1.0-unstable.1/DutyFree2000Installer-0.1.0-unstable.1-android-arm64.apk",
   "ra": false,
@@ -6732,16 +6870,16 @@
   "checked": "2026-12-17"
  },
  "moattic/monkeywars": {
-  "key": "https://github.com/MoAttic/MonkeyWars/releases/download/v1.0.40/MonkeyWars-1.0.40-android-universal.apk",
-  "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (15 of 28 MB read)",
-  "checked": "2026-12-19"
+  "key": "https://github.com/MoAttic/MonkeyWars/releases/download/v1.1.14/MonkeyWars-1.1.14-android-universal.apk",
+  "ra": true,
+  "why": "APK: lib/arm64-v8a/libmain.so (4 of 90 MB read)",
+  "checked": "2027-01-01"
  },
  "mobileuo/mobileuo": {
-  "key": "https://github.com/MobileUO/MobileUO/releases/download/v1.0.40-dev/MandoUO-1.0.40%2B282.apk",
+  "key": "https://github.com/MobileUO/MobileUO/releases/download/v1.0.41-dev/MandoUO-1.0.41%2B305.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (38 of 43 MB read)",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "moddedrounds/rb2-android": {
   "key": "https://github.com/moddedrounds/RB2-Android/releases/download/v1.2.3/RB2-Android.apk",
@@ -6834,10 +6972,10 @@
   "checked": "2026-12-12"
  },
  "mooncellar-team/glassline": {
-  "key": "https://github.com/MoonCellar-Team/Glassline/releases/download/v1.6.2/glassline-android-1.6.2.apk",
+  "key": "https://github.com/MoonCellar-Team/Glassline/releases/download/v1.7/glassline-android-1.7.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (31 of 50 MB read)",
-  "checked": "2026-12-12"
+  "why": "APK: no RetroAchievements code in its code files (31 of 51 MB read)",
+  "checked": "2027-01-01"
  },
  "moonfire2560/rsdkv2-decompilation-android": {
   "key": "https://github.com/Moonfire2560/RSDKv2-Decompilation-Android/releases/download/v1.0.3/app-release.apk",
@@ -6864,10 +7002,10 @@
   "checked": "2026-12-25"
  },
  "moralesrenzo31-dot/dantesinferno-android": {
-  "key": "https://github.com/moralesrenzo31-dot/DantesInferno-Android/releases/download/v1.0.31-build.36/dantes_inferno_arm64.apk",
+  "key": "https://github.com/moralesrenzo31-dot/DantesInferno-Android/releases/download/v1.0.31-build.37/dantes_inferno_arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (38 of 39 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "moralesrenzo31-dot/warofthemonsters-android": {
   "key": "https://github.com/moralesrenzo31-dot/WarOfTheMonsters-Android/releases/download/v1.3.0/WarOfTheMonsters-Native.apk",
@@ -6876,10 +7014,10 @@
   "checked": "2026-12-12"
  },
  "morerokk/mhgurecomp": {
-  "key": "v:0.25.3",
+  "key": "v:0.25.4",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "moronigranja/alabaster-android": {
   "key": "https://github.com/moronigranja/alabaster-android/releases/download/v0.9.0/RadicalFishPorts-Android-0.9.0.apk",
@@ -6906,10 +7044,10 @@
   "checked": "2026-12-31"
  },
  "mpderper/lbp-recomp": {
-  "key": "https://github.com/MPDERPER/lbp-recomp/releases/download/v0.3.0/LBP-Recomp-0.3.0.apk",
+  "key": "https://github.com/MPDERPER/lbp-recomp/releases/download/v0.4.0/LBP-Recomp-0.4.0.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (76 of 75 MB read)",
-  "checked": "2026-12-29"
+  "why": "APK: no RetroAchievements code in its code files (93 of 92 MB read)",
+  "checked": "2027-01-01"
  },
  "mpesmpek/fh2-recompiled-android": {
   "key": "v:v0.4.3-windows",
@@ -6924,10 +7062,10 @@
   "checked": "2026-12-29"
  },
  "mr4xd3mn/perfect-dark-android": {
-  "key": "https://github.com/Mr4xd3mn/perfect-dark-android/releases/download/v1.3/perfect-dark-android-v1.3.apk",
+  "key": "https://github.com/Mr4xd3mn/perfect-dark-android/releases/download/v2.0/perfect-dark-android-v2.0.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (21 of 36 MB read)",
-  "checked": "2026-12-11"
+  "why": "APK: no RetroAchievements code in its code files (26 of 44 MB read)",
+  "checked": "2027-01-01"
  },
  "mrchrisster/futurama-quest": {
   "key": "https://github.com/mrchrisster/futurama-quest/releases/download/v0.1.6/futurama-quest-v0.1.6.apk",
@@ -6940,6 +7078,12 @@
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (95 of 93 MB read)",
   "checked": "2026-12-11"
+ },
+ "mrdidit/pocket-plunger": {
+  "key": "https://github.com/mrdidit/pocket-plunger/releases/download/v1.1.0/Pocket-Plunger-1.1.0.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (44 of 50 MB read)",
+  "checked": "2027-01-01"
  },
  "mrjackspade/supermetroiddecomp": {
   "key": "https://github.com/MrJackSpade/SuperMetroidDecomp/releases/download/v2.2.13/SuperMetroid-Rebirth-android-arm64.apk",
@@ -7014,16 +7158,16 @@
   "checked": "2026-12-26"
  },
  "mtv2223/mgs2-hd-recomp-android": {
-  "key": "https://github.com/MTV2223/mgs2-hd-recomp-android/releases/download/v0.25/MGS2-HD-Recomp-App-v0.25.apk",
+  "key": "https://github.com/MTV2223/mgs2-hd-recomp-android/releases/download/v0.26/MGS2-HD-Recomp-App-v0.26.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (65 of 71 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "mtv2223/mgs3-hd-recomp-android": {
-  "key": "https://github.com/MTV2223/mgs3-hd-recomp-android/releases/download/v0.13/MGS3-HD-Recomp-App-v0.13.apk",
+  "key": "https://github.com/MTV2223/mgs3-hd-recomp-android/releases/download/v0.14/MGS3-HD-Recomp-App-v0.14.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (65 of 71 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "mtv2223/mgsgz-recomp-android": {
   "key": "https://github.com/MTV2223/mgsgz-recomp-android/releases/download/v0.14/MGSGZ-Recomp-App-v0.14.apk",
@@ -7032,10 +7176,10 @@
   "checked": "2026-12-30"
  },
  "mtv2223/mgspw-hd-recomp-android": {
-  "key": "https://github.com/MTV2223/mgspw-hd-recomp-android/releases/download/v0.14/MGSPW-HD-Recomp-App-v0.14.apk",
+  "key": "https://github.com/MTV2223/mgspw-hd-recomp-android/releases/download/v0.15/MGSPW-HD-Recomp-App-v0.15.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (65 of 71 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "musouslime/severed-chains-android-lavitz-edition": {
   "key": "https://github.com/MusouSlime/Severed-Chains-Android-Lavitz-Edition/releases/download/v1.0.47-uitoggles/sclauncher-sclauncher-debug.apk",
@@ -7096,6 +7240,12 @@
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (2 of 57 MB read)",
   "checked": "2026-12-12"
+ },
+ "n1v0k/d2r-rakanishu": {
+  "key": "https://github.com/N1v0k/D2R-Rakanishu/releases/download/v1.1.0/D2R-Rakanishu-1.1.0.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (20 of 36 MB read)",
+  "checked": "2027-01-01"
  },
  "nacholuver1/crimson-skies-high-road-to-revenge-repo": {
   "key": "https://github.com/nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo/releases/download/v1.30.2/CrimsonSkies-Android-arm64.apk",
@@ -7449,13 +7599,13 @@
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "odrannnn/metroidprimeport": {
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "officialmelon/buckshot-roulette-mobile": {
   "key": "https://github.com/officialmelon/Buckshot-Roulette-Mobile/releases/download/v1.0.1/Buckshot-Android-7a6c6a969bd47747fecdda3db7d3f273835261a6.apk",
@@ -7476,10 +7626,10 @@
   "checked": "2026-12-15"
  },
  "ogdanimal/ffdimensions-recomp": {
-  "key": "https://github.com/ogdanimal/FFDimensions-Recomp/releases/download/v0.9.7/FFDimensions-android-arm64-v0.9.7.apk",
+  "key": "https://github.com/ogdanimal/FFDimensions-Recomp/releases/download/v0.9.7.6/FFDimensions-android-arm64-v0.9.7.6.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (31 of 50 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (32 of 51 MB read)",
+  "checked": "2027-01-01"
  },
  "ogdanimal/goemon64recomp-android": {
   "key": "https://github.com/ogdanimal/Goemon64Recomp-Android/releases/download/v1.0.8/Goemon64Recomp-1.0.8-arm64-v8a.apk",
@@ -7505,11 +7655,29 @@
   "why": "APK: no RetroAchievements code in its code files (17 of 31 MB read)",
   "checked": "2026-12-27"
  },
+ "olivergrosche/another-code-r-port": {
+  "key": "https://github.com/olivergrosche/another-code-r-port/releases/download/v0.3.1/AnotherCodeRPort-0.3.1-android-arm64.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (8 of 10 MB read)",
+  "checked": "2027-01-01"
+ },
  "olivergrosche/day-of-the-viper-3d": {
   "key": "https://github.com/olivergrosche/day-of-the-viper-3d/releases/download/v1.1.2/DayOfTheViper3D-1.1.2-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (0 of 0 MB read)",
   "checked": "2026-12-18"
+ },
+ "olivergrosche/earth-seeker-port": {
+  "key": "https://github.com/olivergrosche/earth-seeker-port/releases/download/v0.4.1/EarthSeekerPort-0.4.1-android-arm64.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (8 of 10 MB read)",
+  "checked": "2027-01-01"
+ },
+ "olivergrosche/fragile-dreams-port": {
+  "key": "https://github.com/olivergrosche/fragile-dreams-port/releases/download/v0.5.1/FragileDreamsPort-0.5.1-android-arm64.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (8 of 11 MB read)",
+  "checked": "2027-01-01"
  },
  "olivergrosche/hotel-dusk-last-window-recomp": {
   "key": "https://github.com/olivergrosche/hotel-dusk-last-window-recomp/releases/download/v0.2.1/hotel-dusk-last-window-0.2.1-android-arm64.apk",
@@ -7572,10 +7740,10 @@
   "checked": "2026-12-28"
  },
  "openeggbert/galaxy-eggbert": {
-  "key": "https://github.com/openeggbert/galaxy-eggbert/releases/download/v0.5.0/GalaxyEggbert-0.5.0-android-arm64.apk",
+  "key": "https://github.com/openeggbert/galaxy-eggbert/releases/download/v0.6.2/GalaxyEggbert-0.6.2-android-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (42 of 124 MB read)",
-  "checked": "2026-12-11"
+  "why": "APK: no RetroAchievements code in its code files (9 of 99 MB read)",
+  "checked": "2027-01-01"
  },
  "openenroth/openenroth": {
   "key": "v:nightly",
@@ -7584,10 +7752,10 @@
   "checked": "2026-12-11"
  },
  "openkumite/openkumite": {
-  "key": "https://github.com/openkumite/openkumite/releases/download/v0.15.4/openkumite-v0.15.4-android-arm64.apk",
+  "key": "https://github.com/openkumite/openkumite/releases/download/v0.15.8/openkumite-v0.15.8-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (16 of 16 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "openlf2/openlf2": {
   "key": "https://github.com/OpenLF2/OpenLF2/releases/download/v1.2.1/OpenLF2-Android-api21-arm64-v8a.apk",
@@ -7644,10 +7812,10 @@
   "checked": "2026-12-31"
  },
  "otpr26/remasked": {
-  "key": "https://github.com/OTPR26/ReMasked/releases/download/v0.4.7/Majora-ReMasked-0.4.7-Android-arm64.apk",
+  "key": "https://github.com/otpr26/remasked/releases/download/v0.5.1/Majora-ReMasked-0.5.1-Android-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (29 of 60 MB read)",
-  "checked": "2026-12-12"
+  "why": "APK: no RetroAchievements code in its code files (28 of 61 MB read)",
+  "checked": "2027-01-01"
  },
  "owaissseeee/godhand-android-port": {
   "key": "https://github.com/owaissseeee/godhand-android-port/releases/download/v2.3.1/app-release.apk",
@@ -7698,10 +7866,10 @@
   "checked": "2026-12-11"
  },
  "p4z8n1vr/gh2-android": {
-  "key": "https://github.com/p4z8n1vr/gh2-android/releases/download/v0.3.0/GH2_v0.3.0_arm64-v8a_release.apk",
+  "key": "https://github.com/p4z8n1vr/gh2-android/releases/download/v0.4.0/GH2_v0.4.0_arm64-v8a_release.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (29 of 29 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "pablocpas/opencmr2": {
   "key": "https://github.com/pablocpas/OpenCMR2/releases/download/v1.10.1/OpenCMR2-Android.apk",
@@ -7818,10 +7986,10 @@
   "checked": "2026-12-12"
  },
  "peterrichardsongolf/halo-ce-arena-evolved": {
-  "key": "v:v1.0.0-rc15",
+  "key": "v:v1.0.0-rc16",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "petexy/golden-fist-launcher": {
   "key": "https://github.com/Petexy/Golden-Fist-Launcher/releases/download/v0.11.0/Golden_Fist_Launcher-android-arm64.apk",
@@ -7950,10 +8118,10 @@
   "checked": "2026-12-28"
  },
  "phys-winner/pc_decomp_ssv": {
-  "key": "https://github.com/phys-winner/pc_decomp_ssv/releases/download/v0.3-dev/split-second-0.3-dev-36ca4563.apk",
+  "key": "https://github.com/phys-winner/pc_decomp_ssv/releases/download/v0.3.1-dev/split-second-0.3.1-dev-a95df371.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (22 of 27 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "phys-winner/pc_decomp_strhld": {
   "key": "https://github.com/phys-winner/pc_decomp_strhld/releases/download/v1.2.2-release/stronghold-crusader-1.2.2-release-2c787539.apk",
@@ -7962,10 +8130,10 @@
   "checked": "2026-12-26"
  },
  "phys-winner/pc_decomp_ts2": {
-  "key": "https://github.com/phys-winner/pc_decomp_ts2/releases/download/0.7-dev/sims2-0.7-dev-775a692b.apk",
+  "key": "https://github.com/phys-winner/pc_decomp_ts2/releases/download/1.0-release/sims2-1.0-release-6e42f257.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (13 of 323 MB read)",
-  "checked": "2026-12-28"
+  "why": "APK: no RetroAchievements code in its code files (13 of 373 MB read)",
+  "checked": "2027-01-01"
  },
  "phys-winner/pc_decomp_ut3": {
   "key": "https://github.com/phys-winner/pc_decomp_ut3/releases/download/v1.0.1-release/unreal-tournament-3-1.0.1-release-7f6571d9.apk",
@@ -8007,7 +8175,7 @@
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "plastiquewind/batmanarkhamasylumrecomp": {
   "key": "https://github.com/Plastiquewind/BatmanArkhamAsylumRecomp/releases/download/v0.4.2/batman-arkham-asylum-0.4.2.apk",
@@ -8028,10 +8196,10 @@
   "checked": "2026-12-31"
  },
  "plastiquewind/postal2recomp": {
-  "key": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.2/postal-2-0.1.2.apk",
+  "key": "https://github.com/Plastiquewind/Postal2Recomp/releases/download/v0.1.3/postal-2-0.1.3.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (35 of 35 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "plastiquewind/risenrecomp": {
   "key": "https://github.com/Plastiquewind/RisenRecomp/releases/download/v0.3.1/risen-0.3.1.apk",
@@ -8124,16 +8292,16 @@
   "checked": "2026-12-28"
  },
  "popzol/heavenfall-ports-recomp": {
-  "key": "https://github.com/popzol/Heavenfall-Ports-recomp/releases/download/v1.3.0/Heavenfall-android.apk",
+  "key": "https://github.com/popzol/Heavenfall-Ports-recomp/releases/download/v1.4.0/Heavenfall-android.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (9 of 9 MB read)",
-  "checked": "2026-12-26"
+  "why": "APK: no RetroAchievements code in its code files (10 of 10 MB read)",
+  "checked": "2027-01-01"
  },
  "popzol/heavenfall-recomp-android": {
-  "key": "https://github.com/popzol/heavenfall-recomp-android/releases/download/v1.3.0/Heavenfall-android.apk",
+  "key": "https://github.com/popzol/heavenfall-recomp-android/releases/download/v1.4.0/Heavenfall-android.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (9 of 9 MB read)",
-  "checked": "2026-12-30"
+  "why": "APK: no RetroAchievements code in its code files (10 of 10 MB read)",
+  "checked": "2027-01-01"
  },
  "portemon-nitro/portemon": {
   "key": "https://github.com/portemon-nitro/portemon/releases/download/v0.1.0/portemon-nitro-0.1.0-android.apk",
@@ -8232,16 +8400,16 @@
   "checked": "2026-12-13"
  },
  "poultrytumor/evertopia": {
-  "key": "v:v1.3.4",
+  "key": "v:v1.3.5",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-27"
+  "checked": "2027-01-01"
  },
  "power-pudu/egg-of-time": {
-  "key": "v:v1.9.2",
+  "key": "v:v2.0.0",
   "ra": true,
   "why": "source: runtime/cheevos.c",
-  "checked": "2026-12-26"
+  "checked": "2027-01-01"
  },
  "ppy/osu": {
   "key": "https://github.com/ppy/osu/releases/download/2026.1223.1-lazer/sh.ppy.osulazer.apk",
@@ -8280,10 +8448,10 @@
   "checked": "2026-12-11"
  },
  "project-holon/eidos": {
-  "key": "https://github.com/Project-Holon/eidos/releases/download/v0.3.0/eidos-android.apk",
+  "key": "https://github.com/Project-Holon/eidos/releases/download/v0.3.1/eidos-android.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (17 of 17 MB read)",
-  "checked": "2026-12-23"
+  "why": "APK: no RetroAchievements code in its code files (49 of 49 MB read)",
+  "checked": "2027-01-01"
  },
  "projectsawgod/sawgod": {
   "key": "https://github.com/projectsawgod/sawgod/releases/download/v1.1.4/sawgod-android-arm64-v8a-release.apk",
@@ -8296,6 +8464,12 @@
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (12 of 21 MB read)",
   "checked": "2026-12-30"
+ },
+ "ps4-recomps/scholarrecomp": {
+  "key": "https://github.com/ps4-recomps/ScholarRecomp/releases/download/v0.1.1/DarkSouls2SotFS-v0.1.1-android-arm64.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (8 of 8 MB read)",
+  "checked": "2027-01-01"
  },
  "psi29a/d2decomped": {
   "key": "https://github.com/psi29a/d2decomped/releases/download/v0.19.1/d2d-0.19.1-android.apk",
@@ -8460,16 +8634,16 @@
   "checked": "2026-12-31"
  },
  "rages4calm/breathoffire3psxrecomp": {
-  "key": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v1.3.2/breathoffire3-1.3.2-android-arm64.apk",
+  "key": "https://github.com/rages4calm/BreathOfFire3PSXRecomp/releases/download/v1.3.4/breathoffire3-1.3.4-android-arm64.apk",
   "ra": true,
   "why": "APK: lib/arm64-v8a/libassemblies.arm64-v8a.blob.so (35 of 168 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "rages4calm/breathoffire4psxrecomp": {
-  "key": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.3.1/breathoffire4-0.3.1-android-arm64.apk",
+  "key": "https://github.com/rages4calm/BreathOfFire4PSXRecomp/releases/download/v0.3.4/breathoffire4-0.3.4-android-arm64.apk",
   "ra": true,
-  "why": "APK: lib/arm64-v8a/libassemblies.arm64-v8a.blob.so (35 of 119 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: lib/arm64-v8a/libassemblies.arm64-v8a.blob.so (35 of 120 MB read)",
+  "checked": "2027-01-01"
  },
  "rages4calm/breathoffiresnesrecomp": {
   "key": "https://github.com/rages4calm/BreathOfFireSNESRecomp/releases/download/v0.3.48/breathoffire-0.3.48-android-arm64.apk",
@@ -8478,16 +8652,16 @@
   "checked": "2026-12-30"
  },
  "rages4calm/earthbound-companion": {
-  "key": "v:v1.0.48",
+  "key": "v:v1.0.49",
   "ra": true,
   "why": "source: Companion/RetroAchievementsAccount.cs",
-  "checked": "2026-12-29"
+  "checked": "2027-01-01"
  },
  "rages4calm/secret-of-the-stars-companion": {
-  "key": "https://github.com/rages4calm/secret-of-the-stars-companion/releases/download/v0.5.14.7-platform-preview.18/secret-of-the-stars-android-preview.18-arm64.apk",
+  "key": "v:v0.5.14.8",
   "ra": true,
-  "why": "APK: lib/arm64-v8a/libassemblies.arm64-v8a.blob.so (34 of 118 MB read)",
-  "checked": "2026-12-23"
+  "why": "source: docs/RETROACHIEVEMENTS.md",
+  "checked": "2027-01-01"
  },
  "raikaru/izanagi": {
   "key": "https://github.com/Raikaru/Izanagi/releases/download/v0.1.8.9/p4pc-android-arm64-v0.1.8.9.apk",
@@ -8562,10 +8736,10 @@
   "checked": "2026-12-26"
  },
  "rashevskyv/cvhd-recomp": {
-  "key": "https://github.com/rashevskyv/cvhd-recomp/releases/download/v0.409.e32a51b/cvhd-android-0.409.e32a51b.apk",
+  "key": "https://github.com/rashevskyv/cvhd-recomp/releases/download/v0.414.f4e7553/cvhd-android-0.409.e32a51b.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (30 of 30 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "rashevskyv/guardian-heroes-recomp-public": {
   "key": "https://github.com/rashevskyv/guardian-heroes-recomp-public/releases/download/v0.133.2960bb5/gh-android-0.133.2960bb5.apk",
@@ -8781,7 +8955,7 @@
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "retrogameworld/forgotten-sands-recompiled": {
   "key": "https://github.com/retrogameworld/Forgotten-Sands-Recompiled/releases/download/android-v1.4.8/ForgottenSandsRecompiled-Android-arm64.apk",
@@ -8832,10 +9006,10 @@
   "checked": "2026-12-27"
  },
  "rickubik/rickubik-twinsnakes-pc": {
-  "key": "v:v2.1.16",
+  "key": "v:v2.1.17",
   "ra": true,
   "why": "source: game/extern/rcheevos",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "rigaz29/ascension-r": {
   "key": "v:v0.4.4",
@@ -8844,10 +9018,10 @@
   "checked": "2026-12-11"
  },
  "rinto02/rise-of-the-tomb-raider-android-aot": {
-  "key": "https://github.com/Rinto02/rise-of-the-tomb-raider-android-aot/releases/download/v0.2.0/RiseOfTheTombRaider-Android-AOT-0.2.0.apk",
+  "key": "https://github.com/Rinto02/rise-of-the-tomb-raider-android-aot/releases/download/v0.3.0/RiseOfTheTombRaider-Android-AOT-0.3.0.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (53 of 57 MB read)",
-  "checked": "2026-12-16"
+  "why": "APK: no RetroAchievements code in its code files (53 of 58 MB read)",
+  "checked": "2027-01-01"
  },
  "rinto02/shadow-of-the-tomb-raider-android": {
   "key": "https://github.com/Rinto02/shadow-of-the-tomb-raider-android/releases/download/v1.0.3/ShadowOfTheTombRaider-Android-Lazy-1.0.3.apk",
@@ -8868,10 +9042,10 @@
   "checked": "2026-12-31"
  },
  "robotdevl1/cab603": {
-  "key": "https://github.com/robotdevl1/Cab603/releases/download/v0.4.0/Cab603-android-arm64.apk",
+  "key": "https://github.com/robotdevl1/Cab603/releases/download/v0.4.1/Cab603-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (3 of 3 MB read)",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "robotdevl1/reel603": {
   "key": "https://github.com/robotdevl1/Reel603/releases/download/v0.0.3/Reel603-android-arm64.apk",
@@ -8928,10 +9102,10 @@
   "checked": "2026-12-31"
  },
  "ronyasobral3/zerogravity-android": {
-  "key": "https://github.com/ronyasobral3/ZeroGravity-Android/releases/download/v0.2.0/ZeroGravity-Android-v0.2.0-arm64-v8a.apk",
+  "key": "https://github.com/ronyasobral3/ZeroGravity-Android/releases/download/v0.7.0/ZeroGravity-Android-v0.7.0-arm64-v8a.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (9 of 11 MB read)",
-  "checked": "2026-12-29"
+  "why": "APK: no RetroAchievements code in its code files (9 of 10 MB read)",
+  "checked": "2027-01-01"
  },
  "ronyxdumb/mkds-android": {
   "key": "https://github.com/RonyxDumb/mkds-android/releases/download/v0.54/mkds-android-0.54.apk",
@@ -9144,16 +9318,16 @@
   "checked": "2026-12-30"
  },
  "saschb2b/open-work-work": {
-  "key": "https://github.com/saschb2b/open-work-work/releases/download/v0.24.1/Open-Work-Work-0.24.1-android-arm64.apk",
+  "key": "https://github.com/saschb2b/open-work-work/releases/download/v0.24.2/Open-Work-Work-0.24.2-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (15 of 15 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "saschb2b/the-legend-of-zelda-dungeons-of-infinity-and-beyond": {
-  "key": "https://github.com/saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond/releases/download/v3.2.0/Dungeons-of-Infinity-and-Beyond-Android.apk",
+  "key": "https://github.com/saschb2b/The-Legend-of-Zelda-Dungeons-of-Infinity-and-Beyond/releases/download/v3.3.1/Dungeons-of-Infinity-and-Beyond-Android.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (14 of 37 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (14 of 41 MB read)",
+  "checked": "2027-01-01"
  },
  "saulob/dragons-crown-pro-pc": {
   "key": "https://github.com/saulob/dragons-crown-pro-pc/releases/download/v2.2.0/DragonsCrownProPC-v2.2.0-android-arm64.apk",
@@ -9177,7 +9351,7 @@
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "sdkflux11/postal1-android": {
   "key": "https://github.com/SDKflux11/Postal1-android/releases/download/v1.1/Postal1-Android-Port.apk",
@@ -9198,10 +9372,10 @@
   "checked": "2026-12-30"
  },
  "sebsies/galaxymobile": {
-  "key": "https://github.com/sebsies/GalaxyMobile/releases/download/v0.7.8-mobile/GalaxyMobile.v0.7.8.apk",
+  "key": "https://github.com/sebsies/GalaxyMobile/releases/download/v0.8.0-mobile/GalaxyMobile.0.8.0.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (11 of 32 MB read)",
-  "checked": "2026-12-12"
+  "why": "APK: no RetroAchievements code in its code files (21 of 38 MB read)",
+  "checked": "2027-01-01"
  },
  "secondcoat/second-coat-london": {
   "key": "https://github.com/SecondCoat/second-coat-london/releases/download/v0.7.1/getaway-android-arm64.apk",
@@ -9426,22 +9600,22 @@
   "checked": "2026-12-12"
  },
  "simipob/arceus-native-android": {
-  "key": "https://github.com/simipoB/Arceus-Native-Android/releases/download/v1.2.4/ArceusNative-v1.2.4.apk",
+  "key": "https://github.com/simipoB/Arceus-Native-Android/releases/download/v1.2.6/ArceusNative-v1.2.6.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (13 of 27 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "simipob/galar-native-android": {
-  "key": "https://github.com/simipoB/Galar-Native-Android/releases/download/v1.2.5/GalarNative-v1.2.5.apk",
+  "key": "https://github.com/simipoB/Galar-Native-Android/releases/download/v1.2.6/GalarNative-v1.2.6.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (14 of 30 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (13 of 30 MB read)",
+  "checked": "2027-01-01"
  },
  "simipob/paldea-native-android": {
-  "key": "https://github.com/simipoB/Paldea-Native-Android/releases/download/v1.1.17/PaldeaNative-v1.1.17.apk",
+  "key": "https://github.com/simipoB/Paldea-Native-Android/releases/download/v1.1.19/PaldeaNative-v1.1.19.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (15 of 28 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (15 of 27 MB read)",
+  "checked": "2027-01-01"
  },
  "simon358/ctr-native-android": {
   "key": "https://github.com/Simon358/ctr-native-android/releases/download/Android-Build4/CTR-native-android.26.07.2026.apk",
@@ -9480,10 +9654,10 @@
   "checked": "2026-12-12"
  },
  "singlemate/runnerrecompiled": {
-  "key": "https://github.com/singlemate/RunnerRecompiled/releases/download/builder-0.3.3/RunnerRecompiled-shell.apk",
+  "key": "https://github.com/singlemate/RunnerRecompiled/releases/download/builder-0.5.0/RunnerBuilder-0.5.0.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (16 of 16 MB read)",
-  "checked": "2026-12-24"
+  "why": "APK: no RetroAchievements code in its code files (263 of 272 MB read)",
+  "checked": "2027-01-01"
  },
  "sirbilliams/fallout2ce-dualscreen-android": {
   "key": "https://github.com/sirbilliams/Fallout2Ce-Dualscreen-Android/releases/download/v2.1.1/Fallout2-Dualscreen.apk",
@@ -9630,10 +9804,10 @@
   "checked": "2026-12-24"
  },
  "solessfir/gothiclauncher": {
-  "key": "https://github.com/Solessfir/GothicLauncher/releases/download/launcher-0.8.15/GothicLauncher-arm64.apk",
+  "key": "https://github.com/Solessfir/GothicLauncher/releases/download/launcher-0.8.18/GothicLauncher-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (43 of 45 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "solessfir/opengothic": {
   "key": "https://github.com/Solessfir/GothicLauncher/releases/download/launcher-0.8.6/GothicLauncher-arm64.apk",
@@ -9648,16 +9822,16 @@
   "checked": "2026-12-29"
  },
  "soltros/uc2-android": {
-  "key": "https://github.com/soltros/uc2-android/releases/download/v1.0.2/uc2-android.apk",
+  "key": "https://github.com/soltros/uc2-android/releases/download/v1.0.3/uc2-android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (13 of 13 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "somecomputerguy/paintsplash": {
-  "key": "https://github.com/SomeComputerGuy/paintsplash/releases/download/v0.8.0/paintsplash-arm64-v8a-v0.8.0.apk",
+  "key": "https://github.com/SomeComputerGuy/paintsplash/releases/download/v0.9.0/paintsplash-arm64-v8a-v0.9.0.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (70 of 75 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (71 of 76 MB read)",
+  "checked": "2027-01-01"
  },
  "somefosterkid/nitro-native": {
   "key": "https://github.com/somefosterkid/Nitro-Native/releases/download/v0.2.8/ntrnative-android-arm64-d7225b430.apk",
@@ -9684,16 +9858,16 @@
   "checked": "2026-12-24"
  },
  "someoneisworking/xmen2": {
-  "key": "https://github.com/SomeoneIsWorking/xmen2/releases/download/v0.5.44/X-Men-Legends-II-arm64-v8a.apk",
+  "key": "https://github.com/SomeoneIsWorking/xmen2/releases/download/v0.5.48/X-Men-Legends-II-arm64-v8a.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (11 of 11 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (12 of 12 MB read)",
+  "checked": "2027-01-01"
  },
  "somjsa/deadspace2-pc2arm64": {
-  "key": "https://github.com/SomJsA/DeadSpace2-PC2ARM64/releases/download/R1.2.1/SomJs-DS2-Android-arm64-1.2.1.apk",
+  "key": "https://github.com/SomJsA/DeadSpace2-PC2ARM64/releases/download/R1.3.0/SomJs-DS2-Android-arm64-1.3.0.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (43 of 48 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "sonofskywalker3/khdays-358-android": {
   "key": "https://github.com/sonofskywalker3/khdays-358-android/releases/download/android-0.1.5-beta17/khdays-358-android-0.1.5-beta17.apk",
@@ -9720,10 +9894,10 @@
   "checked": "2026-12-12"
  },
  "spacestate1/albw-native": {
-  "key": "v:v0.8.1",
+  "key": "v:v0.8.2",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "spartansprm/bo2-android-xbox360": {
   "key": "https://github.com/spartansprm/BO2-Android-xbox360/releases/download/V0.66.0/BO2-v0.66.0.apk",
@@ -9876,10 +10050,10 @@
   "checked": "2026-12-11"
  },
  "svera/model1-recomps": {
-  "key": "https://github.com/svera/model1-recomps/releases/download/v0.14.1/StarWarsArcadeRecomp-android.apk",
+  "key": "https://github.com/svera/model1-recomps/releases/download/v0.15.0/VirtuaRacingRefueled-android.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (12 of 13 MB read)",
-  "checked": "2026-12-24"
+  "why": "APK: no RetroAchievements code in its code files (12 of 12 MB read)",
+  "checked": "2027-01-01"
  },
  "swordfish90/lemuroid": {
   "key": "https://github.com/Swordfish90/Lemuroid/releases/download/1.17.0/lemuroid-app-free-dynamic-release.apk",
@@ -9894,10 +10068,10 @@
   "checked": "2026-12-26"
  },
  "sxdot/gt4-r-spec": {
-  "key": "https://github.com/sxdot/GT4-SpecII-Revisited/releases/download/v1.1.1/gt4r-specii-android.apk",
+  "key": "https://github.com/sxdot/GT4-R-Spec/releases/download/v1.2.0-rc1/gt4-r-spec-android.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (30 of 60 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (37 of 77 MB read)",
+  "checked": "2027-01-01"
  },
  "sxdot/gt4-specii-revisited": {
   "key": "https://github.com/sxdot/GT4-SpecII-Revisited/releases/download/v1.1.1/gt4r-specii-android.apk",
@@ -9912,22 +10086,22 @@
   "checked": "2026-12-30"
  },
  "synthwave-pixel/ultima3": {
-  "key": "https://github.com/synthwave-pixel/ultima3/releases/download/v1.0.97/Ultima-III-1.0.97-android.apk",
+  "key": "https://github.com/synthwave-pixel/ultima3/releases/download/v1.0.98/Ultima-III-1.0.98-android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (3 of 9 MB read)",
-  "checked": "2026-12-27"
+  "checked": "2027-01-01"
  },
  "synthwave-pixel/ultima4": {
-  "key": "https://github.com/synthwave-pixel/ultima4/releases/download/v1.0.22/Ultima-IV-1.0.22-android.apk",
+  "key": "https://github.com/synthwave-pixel/ultima4/releases/download/v1.0.24/Ultima-IV-1.0.24-android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (3 of 41 MB read)",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "synthwave-pixel/ultima5": {
-  "key": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.266/Ultima-V-1.1.266-android.apk",
+  "key": "https://github.com/synthwave-pixel/ultima5/releases/download/v1.1.267/Ultima-V-1.1.267-android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (4 of 73 MB read)",
-  "checked": "2026-12-29"
+  "checked": "2027-01-01"
  },
  "taffer2645/project-pollyanna": {
   "key": "https://github.com/Taffer2645/Project-Pollyanna/releases/download/v1.0/ProjectPollyanna-android.apk",
@@ -9948,10 +10122,10 @@
   "checked": "2026-12-20"
  },
  "tangerineturtle1/faceship": {
-  "key": "https://github.com/tangerineturtle1/Faceship/releases/download/v1.1.4/FaceShip-v1.1.4-android-arm64.apk",
+  "key": "https://github.com/tangerineturtle1/Faceship/releases/download/v1.1.6/FaceShip-v1.1.6-android-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (9 of 9 MB read)",
-  "checked": "2026-12-24"
+  "why": "APK: no RetroAchievements code in its code files (18 of 18 MB read)",
+  "checked": "2027-01-01"
  },
  "tanookistudios/supermarioallstarsrecomp": {
   "key": "https://github.com/TanookiStudios/SuperMarioAllStarsRecomp/releases/download/v0.2.0/SuperMarioAllStars-Android.apk",
@@ -10038,10 +10212,10 @@
   "checked": "2026-12-11"
  },
  "team-hippodrome/diaulos": {
-  "key": "https://github.com/team-hippodrome/diaulos/releases/download/v0.0.4/diaulos-android-arm64-v0.0.4.apk",
+  "key": "https://github.com/team-hippodrome/diaulos/releases/download/v0.1.0/diaulos-android-arm64-v0.1.0.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (24 of 24 MB read)",
-  "checked": "2026-12-27"
+  "checked": "2027-01-01"
  },
  "team-hippodrome/plethron": {
   "key": "v:v1.1.1",
@@ -10050,10 +10224,10 @@
   "checked": "2026-12-28"
  },
  "team-hippodrome/stadion": {
-  "key": "https://github.com/team-hippodrome/stadion/releases/download/v0.1.0/stadion-android-arm64-v0.1.0.apk",
+  "key": "https://github.com/team-hippodrome/stadion/releases/download/v0.2.0/stadion-android-arm64-v0.2.0.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (19 of 19 MB read)",
-  "checked": "2026-12-24"
+  "why": "APK: no RetroAchievements code in its code files (26 of 26 MB read)",
+  "checked": "2027-01-01"
  },
  "teamflos/phira": {
   "key": "https://github.com/TeamFlos/phira/releases/download/v0.8.3/Phira-android-arm64-v8a-v0.8.3.apk",
@@ -10074,10 +10248,10 @@
   "checked": "2026-12-11"
  },
  "teclilla18/sonic-riders-recomp": {
-  "key": "v:v0.16.9",
+  "key": "v:v0.16.10",
   "ra": true,
   "why": "source: docs/archive/retroachievements.md",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "teguhben/fsn-remastered-android": {
   "key": "https://github.com/teguhben/fsn-remastered-android/releases/download/v3.67/fsn-v3.67-public.apk",
@@ -10092,10 +10266,10 @@
   "checked": "2026-12-22"
  },
  "templarservant/belthasarproject": {
-  "key": "https://github.com/TemplarServant/BelthasarProject/releases/download/v0.40.1-preview/Belthasar-v0.40.1-preview-android.apk",
+  "key": "https://github.com/TemplarServant/BelthasarProject/releases/download/v1.0.0/Belthasar-v1.0.0-android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (3 of 5 MB read)",
-  "checked": "2026-12-27"
+  "checked": "2027-01-01"
  },
  "tepmnthar/hopmonportandroid": {
   "key": "https://github.com/tepmnthar/HopmonPortAndroid/releases/download/v1.0.1/Hopmon-Android-1.0.1-arm64-release.apk",
@@ -10146,10 +10320,10 @@
   "checked": "2026-12-30"
  },
  "thatguymcd/dkr-r": {
-  "key": "v:Version1.0.28",
+  "key": "v:Version1.0.29",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-30"
+  "checked": "2027-01-01"
  },
  "thatguymcd/rocket-r": {
   "key": "https://github.com/ThatGuyMcd/Rocket-R/releases/download/v.1.0.1/Rocket-R-1.0.1-Android-arm64-v8a.apk",
@@ -10158,10 +10332,10 @@
   "checked": "2026-12-11"
  },
  "thconman/orredroid": {
-  "key": "https://github.com/ThConMan/OrreDROID/releases/download/v0.5.17/OrreDROID-0.5.17.apk",
+  "key": "https://github.com/ThConMan/OrreDROID/releases/download/v0.5.18/OrreDROID-0.5.18.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (55 of 62 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "the-powder-toy/the-powder-toy": {
   "key": "https://github.com/The-Powder-Toy/The-Powder-Toy/releases/download/v100.1.400/powder-v100.1.400-aarch64-android-bionic.apk",
@@ -10410,16 +10584,16 @@
   "checked": "2026-12-29"
  },
  "thewwworm/demiurges": {
-  "key": "https://github.com/TheWWWorm/Demiurges/releases/download/v0.62.0/Demiurges-0.62.0-android.apk",
+  "key": "https://github.com/TheWWWorm/Demiurges/releases/download/v0.63.0/Demiurges-0.63.0-android.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (29 of 88 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (29 of 89 MB read)",
+  "checked": "2027-01-01"
  },
  "thextech/thextech": {
   "key": "https://github.com/TheXTech/TheXTech/releases/download/v1.7.4.1/thextech-android-v1.7.4.1.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (10 of 28 MB read)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "theyellowbee/silent-hill-dualscreen": {
   "key": "https://github.com/TheYellowBee/silent-hill-dualscreen/releases/download/v1.2/SilentHill-Dualscreen-v1.2.apk",
@@ -10452,10 +10626,10 @@
   "checked": "2026-12-12"
  },
  "tidegear/chuchu-rocket-re-nyastered": {
-  "key": "v:v2026.12.24",
+  "key": "v:v2027.1.1.1",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-27"
+  "checked": "2027-01-01"
  },
  "tidegear/chuchu-rocket-universe-re-united": {
   "key": "https://github.com/TideGear/ChuChu-Rocket-Universe-Re-United/releases/download/v2026.12.30.3/ReUnited-Android-Builder-v2026.12.30.3.apk",
@@ -10524,10 +10698,10 @@
   "checked": "2026-12-24"
  },
  "tmcleroy/soulcalibur2-recomp": {
-  "key": "v:v1.4.1",
+  "key": "v:v1.5.0",
   "ra": false,
   "why": "source: no RetroAchievements code",
-  "checked": "2026-12-19"
+  "checked": "2027-01-01"
  },
  "tmcleroy/spelunkomp": {
   "key": "https://github.com/tmcleroy/spelunkomp/releases/download/v0.16.1-beta.1/Spelunkomp-android.apk",
@@ -10548,10 +10722,10 @@
   "checked": "2026-12-17"
  },
  "tokeneffortports/recompiledsteel": {
-  "key": "https://github.com/tokeneffortports/ReCompiledSteel/releases/download/v0.6.0/ReCompiledSteel-android-arm64-0.6.0.apk",
+  "key": "https://github.com/tokeneffortports/ReCompiledSteel/releases/download/v0.8.1/ReCompiledSteel-android-arm64-0.8.1.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (17 of 27 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (17 of 28 MB read)",
+  "checked": "2027-01-01"
  },
  "tomlucas1996/rimdroiddual": {
   "key": "https://github.com/TomLucas1996/RimDroidDual/releases/download/v1.1.0/RimDroidDual-1.1.0.apk",
@@ -10583,11 +10757,23 @@
   "why": "APK: no RetroAchievements code in its code files (7 of 173 MB read)",
   "checked": "2026-12-20"
  },
+ "tralalerotralala-png/castlevania-gos-android-beta": {
+  "key": "https://github.com/Tralalerotralala-png/Castlevania-GoS-Android-Beta/releases/download/v1.1.10/GoSBuilder-Android-v1.1.10-arm64.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (7 of 173 MB read)",
+  "checked": "2027-01-01"
+ },
  "travismills82/decompiled_earthbound": {
   "key": "https://github.com/travismills82/decompiled_earthbound/releases/download/v1.2.0/EarthBound-android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (2 of 2 MB read)",
   "checked": "2026-12-30"
+ },
+ "travismills82/decompiled_secret_of_mana": {
+  "key": "https://github.com/travismills82/decompiled_secret_of_mana/releases/download/v1.0.0/Secret-of-Mana-android.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (7 of 11 MB read)",
+  "checked": "2027-01-01"
  },
  "treegecko/mxt": {
   "key": "https://github.com/trEEgEcko/MxT/releases/download/v1.0.0/MXT-Superbike-v1.0.0.apk",
@@ -10608,10 +10794,10 @@
   "checked": "2026-12-28"
  },
  "troyedwardsjr/z2rs": {
-  "key": "https://github.com/troyedwardsjr/z2rs/releases/download/v0.6.0/z2rs-0.6.0-android.apk",
+  "key": "https://github.com/troyedwardsjr/z2rs/releases/download/v0.6.1/z2rs-0.6.1-android.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (25 of 48 MB read)",
-  "checked": "2026-12-11"
+  "checked": "2027-01-01"
  },
  "trygentic/damnationx": {
   "key": "https://github.com/trygentic/damnationx/releases/download/v1.6.0-beta.7/DamnationX-1.6.0-beta.7-android.apk",
@@ -10619,11 +10805,23 @@
   "why": "APK: no RetroAchievements code in its code files (53 of 112 MB read)",
   "checked": "2026-12-12"
  },
+ "trythesauceboss/gci-releases": {
+  "key": "https://github.com/TryTheSauceBoss/gci-releases/releases/download/build-5/Gotham-City-Impostors-Recompiled.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (88 of 87 MB read)",
+  "checked": "2027-01-01"
+ },
  "trythesauceboss/pokewilds-godot": {
   "key": "https://github.com/TryTheSauceBoss/Pokewilds-Godot/releases/download/v0.13/Pokewilds.-.v0.13.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (29 of 284 MB read)",
   "checked": "2026-12-29"
+ },
+ "trythesauceboss/tronevo-releases": {
+  "key": "https://github.com/TryTheSauceBoss/tronevo-releases/releases/download/build-30/TRON-Evolution-Recompiled.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (95 of 93 MB read)",
+  "checked": "2027-01-01"
  },
  "ttom795/fallout_android": {
   "key": "https://github.com/ttom795/Fallout_Android/releases/download/0.10.9/Fallout-0.10.9.apk",
@@ -10704,10 +10902,10 @@
   "checked": "2026-12-25"
  },
  "typingturtle/red_three": {
-  "key": "https://github.com/TypingTurtle/red_three/releases/download/v0.3.2/RedThree-GLRE64-android-arm64.apk",
+  "key": "https://github.com/TypingTurtle/red_three/releases/download/v0.4/RedThree-GLRE64-android-arm64.apk",
   "ra": true,
-  "why": "APK: lib/arm64-v8a/libmain.so (2 of 45 MB read)",
-  "checked": "2026-12-18"
+  "why": "APK: lib/arm64-v8a/libmain.so (3 of 50 MB read)",
+  "checked": "2027-01-01"
  },
  "tywill1027-bot/shadowrecompds": {
   "key": "https://github.com/tywill1027-bot/ShadowRecompDS/releases/download/v0.1.2/ShadowRecompDS-0.1.2.apk",
@@ -10788,16 +10986,16 @@
   "checked": "2026-12-21"
  },
  "underdecoded/gen2recomped": {
-  "key": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.9.1/Gen2Recomped-0.9.1-android.apk",
+  "key": "https://github.com/UNDERdecoded/Gen2Recomped/releases/download/v0.9.9/Gen2Recomped-0.9.9-android.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (36 of 173 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (36 of 227 MB read)",
+  "checked": "2027-01-01"
  },
  "unknuwprojects/battlerealms-zen-port-android": {
-  "key": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.8/BattleRealms-1.0.8.apk",
+  "key": "https://github.com/UnknuwProjects/BattleRealms-Zen-Port-Android/releases/download/v1.0.9/BattleRealms-1.0.9.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (105 of 118 MB read)",
-  "checked": "2026-12-29"
+  "checked": "2027-01-01"
  },
  "unknuwprojects/black-continue": {
   "key": "https://github.com/UnknuwProjects/Black-Continue/releases/download/v5.8/Black-5.8.apk",
@@ -10878,10 +11076,10 @@
   "checked": "2026-12-28"
  },
  "vcmi/vcmi": {
-  "key": "https://github.com/vcmi/vcmi/releases/download/1.8.0/VCMI-Android-arm64-v8a.apk",
+  "key": "https://github.com/vcmi/vcmi/releases/download/1.8.1/VCMI-Android-arm64-v8a.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (105 of 104 MB read)",
-  "checked": "2026-12-25"
+  "why": "APK: no RetroAchievements code in its code files (106 of 105 MB read)",
+  "checked": "2027-01-01"
  },
  "velaron/cs16-client": {
   "key": "https://github.com/Velaron/cs16-client/releases/download/continuous/CS16Client-Android.apk",
@@ -10979,6 +11177,12 @@
   "why": "APK: no RetroAchievements code in its code files (85 of 81 MB read)",
   "checked": "2026-12-29"
  },
+ "viridian-softworks/phoreverx": {
+  "key": "https://github.com/viridian-softworks/phoreverx/releases/download/v0.4.0/PhoreverX-Android.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (77 of 112 MB read)",
+  "checked": "2027-01-01"
+ },
  "virtastic/d2-web": {
   "key": "https://github.com/Virtastic/d2-web/releases/download/v0.1.104/d2-web-0.1.104-android.apk",
   "ra": false,
@@ -11070,10 +11274,10 @@
   "checked": "2026-12-11"
  },
  "vvkamivv/open-catbox-project": {
-  "key": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.9/OpenCatbox.apk",
+  "key": "https://github.com/vVKamiVv/Open-Catbox-Project/releases/download/v1.2.10/OpenCatbox.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (55 of 106 MB read)",
-  "checked": "2026-12-28"
+  "checked": "2027-01-01"
  },
  "vwing/daggerfall-unity-android": {
   "key": "https://github.com/Vwing/daggerfall-unity-android/releases/download/v1.1.1.9/dfu-mono-32bit-v1.1.1.9_mods-supported.apk",
@@ -11211,7 +11415,7 @@
   "key": null,
   "ra": null,
   "why": "file list unreadable (HTTPError)",
-  "checked": "2026-12-31"
+  "checked": "2027-01-01"
  },
  "wlfn1116/opentyrian2000-engaged": {
   "key": "https://github.com/wlfn1116/OpenTyrian2000-Engaged/releases/download/1.5.3/OpenTyrian2000-Engaged-Android.apk",
@@ -11388,10 +11592,10 @@
   "checked": "2026-12-24"
  },
  "wusel-engine/wusel-engine": {
-  "key": "https://github.com/wusel-engine/wusel-engine/releases/download/v0.5.4983/wusel-engine-0.5.4983-android.apk",
+  "key": "https://github.com/wusel-engine/wusel-engine/releases/download/v0.5.5531/wusel-engine-0.5.5531-android.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (128 of 127 MB read)",
-  "checked": "2026-12-30"
+  "why": "APK: no RetroAchievements code in its code files (130 of 129 MB read)",
+  "checked": "2027-01-01"
  },
  "wwesun2000/mikazuki-x3": {
   "key": "https://github.com/wwesun2000/mikazuki-x3/releases/download/playback-0.1.5/MikazukiX3-Android-0.1.5-test-universal.apk",
@@ -11410,6 +11614,12 @@
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (54 of 56 MB read)",
   "checked": "2026-12-31"
+ },
+ "xaicon-coder/porting-kirby-planet-robobot": {
+  "key": "https://github.com/Xaicon-coder/Porting-Kirby-Planet-Robobot/releases/download/pc-v0.1.2/PlanetPort-android.apk",
+  "ra": false,
+  "why": "APK: no RetroAchievements code in its code files (24 of 48 MB read); source: engine/third_party/recomp_achievements/include/rl_retroachievements.h (not in this release yet)",
+  "checked": "2027-01-01"
  },
  "xenophobentx/takedawn": {
   "key": "https://github.com/xenophobentx/takedawn/releases/download/v0.3.1/Takedawn-0.3.1-android-arm64.apk",
@@ -11562,10 +11772,10 @@
   "checked": "2026-12-12"
  },
  "yairm210/unciv": {
-  "key": "https://github.com/yairm210/Unciv/releases/download/5.0.11/Unciv-signed.apk",
+  "key": "https://github.com/yairm210/Unciv/releases/download/5.0.12-patch1/Unciv-signed.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (8 of 27 MB read)",
-  "checked": "2026-12-28"
+  "checked": "2027-01-01"
  },
  "yakalmighty/might-and-magic-7-duo": {
   "key": "https://github.com/yakalmighty/Might-and-Magic-7-Duo/releases/download/v0.2.6/Might-and-Magic-7D-0.2.6-arm64.apk",
@@ -11646,10 +11856,10 @@
   "checked": "2026-12-30"
  },
  "yestermester/thesimpsonsgamerecomp": {
-  "key": "https://github.com/YesterMester/TheSimpsonsGameRecomp/releases/download/v0.0.7.1/TheSimpsonsGame-Recompiled-Android-arm64.apk",
+  "key": "https://github.com/YesterMester/TheSimpsonsGameRecomp/releases/download/v0.0.7.2/TheSimpsonsGame-Recompiled-Android-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (85 of 84 MB read)",
-  "checked": "2026-12-12"
+  "why": "APK: no RetroAchievements code in its code files (87 of 85 MB read)",
+  "checked": "2027-01-01"
  },
  "yeticarus/smw-android": {
   "key": "https://github.com/yeticarus/smw-android/releases/download/v110/SMW-v110.apk",
@@ -11676,10 +11886,10 @@
   "checked": "2026-12-30"
  },
  "yifengling0/pal-saturn-recomp": {
-  "key": "https://github.com/yifengling0/pal-saturn-recomp/releases/download/v0.1.0-preview.7-mobile.1/pal-saturn-preview7-android.1-arm64-debug.apk",
+  "key": "https://github.com/yifengling0/pal-saturn-recomp/releases/download/v0.1.0-preview.8/pal-saturn-preview8-audio-test-android-arm64-debug-signed.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (14 of 14 MB read)",
-  "checked": "2026-12-12"
+  "checked": "2027-01-01"
  },
  "yorudev-ryland/wowforeverywhere": {
   "key": "https://github.com/YoruDev-Ryland/WoWForeverywhere/releases/download/v1.6.0/WoW-Foreverywhere.apk",
@@ -11724,10 +11934,10 @@
   "checked": "2026-12-12"
  },
  "yuutatsubasa/boomrecompiled": {
-  "key": "https://github.com/YuutaTsubasa/BoomRecompiled/releases/download/v0.1.11/BoomRecompiled-0.1.11-android-arm64.apk",
+  "key": "https://github.com/YuutaTsubasa/BoomRecompiled/releases/download/v0.1.12/BoomRecompiled-0.1.12-android-arm64.apk",
   "ra": false,
-  "why": "APK: no RetroAchievements code in its code files (15 of 43 MB read)",
-  "checked": "2026-12-31"
+  "why": "APK: no RetroAchievements code in its code files (14 of 43 MB read)",
+  "checked": "2027-01-01"
  },
  "yuutatsubasa/chaotixrecompiled": {
   "key": "https://github.com/YuutaTsubasa/ChaotixRecompiled/releases/download/v0.22.0/ChaotixRecompiled-0.22.0-android.apk",
@@ -11736,10 +11946,10 @@
   "checked": "2026-12-25"
  },
  "yuutatsubasa/free-riders-recompiled": {
-  "key": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.85/FreeRidersRecompiled-0.10.85-android-arm64.apk",
+  "key": "https://github.com/YuutaTsubasa/Free-Riders-Recompiled/releases/download/v0.10.86/FreeRidersRecompiled-0.10.86-android-arm64.apk",
   "ra": false,
   "why": "APK: no RetroAchievements code in its code files (94 of 104 MB read)",
-  "checked": "2026-12-29"
+  "checked": "2027-01-01"
  },
  "zackfairestar-debug/reblue-android": {
   "key": "https://github.com/zackfairestar-debug/reblue-android/releases/download/v0.7.0/reblue-android-v0.7.0-arm64.apk",
